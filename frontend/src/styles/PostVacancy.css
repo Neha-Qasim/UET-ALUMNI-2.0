@@ -1,0 +1,50 @@
+/* Login page (was the <style> block of PostVacancy.html). Loaded only while that page is open. */
+:root { --navy: #0B2F4A; --dark-navy: #08253D; --teal: #247277; --gold: #C9A45D; --cream: #F7F4EC; --light-cream: #FBFAF6; --white: #FFFFFF; --text: #263746; --border: #DED8CA; }
+* { box-sizing: border-box; }
+html { min-height: 100%; }
+body { margin: 0; min-height: 100vh; font-family: "PT Sans", Arial, sans-serif; color: var(--text); background: var(--cream); }
+#root, .login-page { min-height: 100vh; display: flex; flex-direction: column; }
+a { transition: color 0.2s ease, background-color 0.2s ease; }
+
+.uetheader { display: flex; align-items: center; gap: 28px; padding: 24px 5%; color: var(--white); background-color: var(--navy); background-image: linear-gradient(90deg, rgba(8, 37, 61, 0.88), rgba(11, 47, 74, 0.82)), url("/images/bg/header.jpg"); background-size: cover; background-position: center; background-repeat: no-repeat; border-bottom: 4px solid var(--gold); }
+.logo-container { flex: 0 0 115px; text-align: center; }
+.logoimage { display: block; width: 105px; max-width: 100%; height: auto; margin: 0 auto; }
+.headertitle { flex: 1; min-width: 0; }
+.headertitle h1 { margin: 0 0 20px; color: var(--white); font-family: "PT Serif", Georgia, serif; font-size: 27px; line-height: 1.4; font-weight: 700; }
+.headerquicklinks { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 24px; }
+.headerquicklinks a { display: inline-block; padding: 4px 0; color: var(--white); font-size: 14px; text-decoration: none; }
+.headerquicklinks a:hover, .headerquicklinks a:focus { color: var(--gold); text-decoration: underline; }
+
+.login-section { flex: 1; display: flex; align-items: center; justify-content: center; padding: 55px 20px 65px; background: var(--cream); }
+.login-card { width: 100%; max-width: 470px; padding: 36px 38px 38px; background: var(--light-cream); border: 1px solid var(--border); border-top: 5px solid var(--teal); border-radius: 8px; box-shadow: 0 8px 24px rgba(8, 37, 61, 0.09); }
+.pageheading { margin: 0 0 10px; color: var(--navy); text-align: center; font-family: "PT Serif", Georgia, serif; font-size: 30px; font-weight: 700; }
+.login-subtitle { margin: 0 0 30px; color: #65717A; text-align: center; font-size: 14px; line-height: 1.6; }
+.form-group { margin-bottom: 22px; }
+.form-group label { display: block; margin-bottom: 8px; color: var(--navy); font-size: 15px; font-weight: 700; }
+.form-control { display: block; width: 100%; min-height: 45px; padding: 10px 13px; border: 1px solid var(--border); border-radius: 5px; background: var(--white); color: var(--text); font-family: inherit; font-size: 15px; }
+.form-control:focus { border-color: var(--teal); outline: 2px solid rgba(36, 114, 119, 0.18); outline-offset: 1px; }
+.login-button { width: 100%; min-height: 47px; padding: 11px 16px; border: 1px solid var(--navy); border-radius: 5px; background: var(--navy); color: var(--white); font-family: inherit; font-size: 16px; font-weight: 700; cursor: pointer; transition: background-color 0.2s ease; }
+.login-button:hover, .login-button:focus { background: var(--teal); border-color: var(--teal); }
+
+.uetfooter { padding: 24px 20px; background: var(--dark-navy); color: var(--white); border-top: 4px solid var(--gold); }
+.bottomfooter ul { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 12px 30px; margin: 0; padding: 0; list-style: none; text-align: center; }
+.bottomfooter li { color: var(--white); font-size: 14px; line-height: 1.6; }
+.bottomfooter a { color: var(--white); text-decoration: none; }
+.bottomfooter a:hover, .bottomfooter a:focus { color: var(--gold); text-decoration: underline; }
+
+@media (max-width: 767px) {
+  .uetheader { flex-direction: column; gap: 18px; padding: 22px 18px; text-align: center; }
+  .logo-container { flex-basis: auto; }
+  .logoimage { width: 95px; }
+  .headertitle h1 { margin-bottom: 15px; font-size: 22px; }
+  .headerquicklinks { justify-content: center; gap: 8px 18px; }
+  .headerquicklinks a { font-size: 13px; }
+  .login-section { padding: 38px 16px 45px; }
+  .login-card { padding: 29px 22px 32px; }
+  .pageheading { font-size: 27px; }
+  .bottomfooter ul { flex-direction: column; gap: 9px; }
+}
+@media (max-width: 380px) {
+  .headertitle h1 { font-size: 20px; }
+  .login-card { padding: 25px 17px; }
+}

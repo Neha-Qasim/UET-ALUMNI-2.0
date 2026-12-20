@@ -1,0 +1,28 @@
+/* Alumni Association Elections 2026 page */
+.elections-page { background-color: #F7F4EC; padding: 35px 0 50px; min-height: 400px; }
+.elections-page .pagesectionheading { color: #0B2F4A; font-weight: 700; margin: 0 0 12px; line-height: 1.4; }
+.elections-intro { max-width: 800px; margin: 0 auto 28px; text-align: center; color: #555; font-size: 16px; line-height: 1.8; }
+.elections-table-wrapper { background-color: #FFFFFF; border: 1px solid #e4dfd2; border-top: 4px solid #247277; border-radius: 6px; padding: 20px; box-shadow: 0 3px 12px rgba(11, 47, 74, 0.07); }
+.elections-table { width: 100%; margin-bottom: 0; background-color: #FFFFFF; }
+.elections-table thead th { background-color: #0B2F4A; color: #FFFFFF; font-size: 15px; font-weight: 700; padding: 15px 12px !important; vertical-align: middle !important; border-bottom: 3px solid #C9A45D !important; }
+.elections-table tbody td { padding: 16px 12px !important; vertical-align: middle !important; color: #333; font-size: 15px; line-height: 1.6; overflow-wrap: anywhere; }
+.elections-table tbody tr:nth-child(even) { background-color: #F7F4EC; }
+.elections-table tbody tr:hover { background-color: #eaf2f0; }
+.elections-table .serial-column { width: 80px; text-align: center; font-weight: 700; color: #0B2F4A; }
+.elections-table .download-column { width: 150px; text-align: center; }
+.elections-table .document-title { font-weight: 600; color: #0B2F4A; }
+.elections-table .btn-download { display: inline-block; background-color: #247277; color: #FFFFFF; border: 1px solid #247277; border-radius: 4px; padding: 8px 15px; font-weight: 700; text-decoration: none; white-space: nowrap; transition: background-color 0.2s ease, border-color 0.2s ease; }
+.elections-table .btn-download:hover, .elections-table .btn-download:focus { background-color: #0B2F4A; border-color: #0B2F4A; color: #FFFFFF; text-decoration: none; }
+.elections-table .btn-download .fa { margin-right: 5px; }
+.elections-note { margin-top: 20px; padding: 15px 18px; background-color: #FFFFFF; border-left: 4px solid #C9A45D; border-radius: 4px; color: #444; font-size: 14px; line-height: 1.8; }
+.elections-note .fa { color: #247277; margin-right: 6px; }
+
+@media (max-width: 767px) {
+  .elections-page { padding: 25px 0 35px; }
+  .elections-page .pagesectionheading { font-size: 25px; }
+  .elections-table-wrapper { padding: 10px; }
+  .elections-table thead th, .elections-table tbody td { padding: 10px 8px !important; font-size: 13px; }
+  .elections-table .serial-column { width: 45px; }
+  .elections-table .download-column { width: 100px; }
+  .elections-table .btn-download { padding: 7px 9px; font-size: 12px; }
+}

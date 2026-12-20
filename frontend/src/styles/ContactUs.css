@@ -1,0 +1,21 @@
+/* Contact Us page */
+.contact-page { background-color: #F7F4EC; padding: 35px 0 50px; min-height: 400px; }
+.contact-page .pagesectionheading { color: #0B2F4A; font-weight: 700; margin: 0 0 12px; }
+.contact-intro { text-align: center; color: #555; font-size: 16px; line-height: 1.7; max-width: 750px; margin: 0 auto 30px; }
+.contact-card { background-color: #FFFFFF; border: 1px solid #e4dfd2; border-top: 4px solid #247277; border-radius: 6px; padding: 25px; margin-bottom: 25px; min-height: 245px; box-shadow: 0 3px 12px rgba(11, 47, 74, 0.07); }
+.contact-card h3 { color: #0B2F4A; font-size: 22px; font-weight: 700; margin: 0 0 18px; }
+.contact-card h3 .fa { color: #247277; margin-right: 8px; }
+.contact-card p, .contact-card address { color: #444; font-size: 15px; line-height: 1.9; overflow-wrap: anywhere; }
+.contact-card a { color: #247277; overflow-wrap: anywhere; }
+.contact-card a:hover, .contact-card a:focus { color: #0B2F4A; text-decoration: underline; }
+.contact-role { display: block; color: #247277; font-weight: 700; margin-bottom: 12px; }
+.contact-detail { margin-bottom: 10px; }
+.contact-detail .fa { color: #C9A45D; width: 22px; text-align: center; margin-right: 5px; }
+.contact-note { background-color: #FFFFFF; border-left: 4px solid #C9A45D; border-radius: 4px; padding: 18px 22px; margin-top: 3px; color: #444; font-size: 15px; line-height: 1.8; }
+.contact-note strong { color: #0B2F4A; }
+
+@media (max-width: 767px) {
+  .contact-page { padding: 25px 0 35px; }
+  .contact-card { min-height: auto; padding: 20px; }
+  .contact-page .pagesectionheading { font-size: 27px; }
+}

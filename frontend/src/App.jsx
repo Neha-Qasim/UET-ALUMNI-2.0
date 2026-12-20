@@ -5,13 +5,21 @@ import AboutPage from './pages/AboutPage.jsx';
 import EventsPage from './pages/EventsPage.jsx';
 import EventDetailsPage from './pages/EventDetailsPage.jsx';
 import FAQsPage from './pages/FAQsPage.jsx';
-import NotFoundPage from './pages/NotFoundPage.jsx';
+import ExecutiveCommittee from './pages/ExecutiveCommittee.jsx';
+import SuccessStories from './pages/SuccessStories.jsx';
+import GenerousContributions from './pages/GenerousContributions.jsx';
+import ContactUs from './pages/ContactUs.jsx';
+import Elections from './pages/Alumni-Association-Elections-2026.jsx';
+import Examinations from './pages/Examinations.jsx';
+import PostVacancy from './pages/PostVacancy.jsx';
 
 // Each <Route> says: "when the address bar shows this path, show this page".
 // All pages are drawn inside <Layout> (header + footer).
 function App() {
   return (
     <Routes>
+      <Route path="/examinations" element={<Examinations />} />
+<Route path="/post-vacancy" element={<PostVacancy />} />
       <Route element={<Layout />}>
         <Route path="/" element={<HomePage />} />
         <Route path="/about" element={<AboutPage />} />
@@ -20,7 +28,11 @@ function App() {
         <Route path="/events/:slug" element={<EventDetailsPage />} />
         <Route path="/faqs" element={<FAQsPage />} />
         {/* Pages of the other team members will be added here */}
-        <Route path="*" element={<NotFoundPage />} />
+        <<Route path="/executive-committee" element={<ExecutiveCommittee />} />
+<Route path="/success-stories" element={<S />} />
+<Route path="/generous-contributions" element={<GenerousContributions />} />
+<Route path="/contact-us" element={<ContactUs />} />
+<Route path="/alumni-association-elections-2026" element={<Alumni-Association-Elections-2026/>} />
       </Route>
     </Routes>
   );

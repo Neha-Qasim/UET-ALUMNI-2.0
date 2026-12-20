@@ -1,0 +1,58 @@
+/* SUCCESS STORIES - single source of truth (the copy inside the HTML <style> was removed) */
+.success-stories-page { background: #FBFAF6; padding: 40px 0 55px; }
+.success-stories-page .stories-heading { color: #0B2F4A; font-size: 36px; font-weight: 700; text-align: center; margin: 0 0 15px; }
+.success-stories-page .stories-intro { color: #304353; font-size: 16px; line-height: 1.8; text-align: center; max-width: 780px; margin: 0 auto 40px; }
+
+.success-stories-page .story-column { margin-bottom: 30px; display: flex; }
+.success-stories-page .story-card { width: 100%; height: 100%; min-height: 390px; background: #FFFFFF; border: 1px solid #DDD8CA; border-radius: 10px; overflow: hidden; box-shadow: 0 4px 14px rgba(11, 47, 74, 0.08); display: flex; flex-direction: column; transition: transform 0.25s ease, box-shadow 0.25s ease; }
+.success-stories-page .story-card:hover { transform: translateY(-5px); box-shadow: 0 9px 22px rgba(11, 47, 74, 0.15); }
+.success-stories-page .story-image-wrap { width: 100%; height: 280px; padding: 15px; background: #F7F4EC; border-bottom: 3px solid #C9A45D; display: flex; align-items: center; justify-content: center; overflow: hidden; }
+.success-stories-page .story-image { display: block; width: 100%; height: 100%; object-fit: contain; object-position: center; }
+.success-stories-page .story-card-body { padding: 22px; display: flex; flex-direction: column; align-items: flex-start; flex: 1; gap: 18px; }
+.success-stories-page .story-name { color: #0B2F4A; font-size: 23px; font-weight: 700; line-height: 1.4; margin: 0; }
+.success-stories-page .story-description { color: #304353; font-size: 15px; line-height: 1.75; margin: 0; }
+.success-stories-page .story-read-more { display: inline-block; align-self: flex-start; margin-top: auto; padding: 10px 20px; color: #FFFFFF; background: #247477; border: 1px solid #247477; border-radius: 5px; font-size: 14px; font-weight: 700; cursor: pointer; transition: background 0.2s ease, border-color 0.2s ease; }
+.success-stories-page .story-read-more .fa { margin-left: 7px; }
+.success-stories-page .story-read-more:hover, .success-stories-page .story-read-more:focus { color: #FFFFFF; background: #08253D; border-color: #08253D; outline: none; }
+
+/* Alumni profile modal */
+.story-detail-modal.show-modal { display: block; overflow-y: auto; }   /* shown from React state instead of bootstrap.js */
+.story-detail-modal .modal-content { border: 0; border-radius: 10px; overflow: hidden; box-shadow: 0 10px 35px rgba(0, 0, 0, 0.2); }
+.story-detail-modal .modal-header { background: #0B2F4A; color: #FFFFFF; padding: 20px 25px; border-bottom: 4px solid #C9A45D; }
+.story-detail-modal .modal-title { color: #FFFFFF; font-size: 25px; font-weight: 700; line-height: 1.4; padding-right: 25px; }
+.story-detail-modal .modal-header .close { color: #FFFFFF; opacity: 0.9; font-size: 30px; text-shadow: none; }
+.story-detail-modal .modal-header .close:hover { color: #C9A45D; opacity: 1; }
+.story-detail-modal .modal-body { padding: 25px; background: #FFFFFF; }
+.story-detail-modal .detail-image-wrap { text-align: center; margin-bottom: 22px; }
+.story-detail-modal .detail-image { display: inline-block; max-width: 100%; width: auto; height: 220px; object-fit: contain; border-radius: 5px; }
+.story-detail-modal .detail-description { color: #304353; font-size: 16px; line-height: 1.9; white-space: pre-line; overflow-wrap: break-word; margin: 0; }
+.story-detail-modal .modal-footer { background: #FBFAF6; border-top: 1px solid #DDD8CA; padding: 15px 25px; }
+.story-detail-modal .close-detail-button { color: #FFFFFF; background: #247477; border: 1px solid #247477; border-radius: 5px; padding: 9px 20px; font-weight: 700; cursor: pointer; transition: background 0.2s ease; }
+.story-detail-modal .close-detail-button:hover { color: #FFFFFF; background: #08253D; border-color: #08253D; }
+
+@media (max-width: 991px) {
+  .success-stories-page .story-image-wrap { height: 230px; }
+  .success-stories-page .story-card { min-height: auto; }
+  .success-stories-page .story-name { font-size: 21px; }
+  .success-stories-page .story-card-body { padding: 18px; }
+}
+@media (max-width: 767px) {
+  .success-stories-page { padding: 28px 10px 35px; }
+  .success-stories-page .stories-heading { font-size: 29px; }
+  .success-stories-page .stories-intro { font-size: 15px; margin-bottom: 28px; }
+  .success-stories-page .story-image-wrap { height: 260px; }
+  .success-stories-page .story-card { min-height: 0; }
+  .success-stories-page .story-name { font-size: 22px; }
+  .story-detail-modal .modal-dialog { margin: 12px; }
+  .story-detail-modal .modal-header { padding: 16px 18px; }
+  .story-detail-modal .modal-title { font-size: 22px; }
+  .story-detail-modal .modal-body { padding: 18px; }
+  .story-detail-modal .detail-image { height: 190px; }
+  .story-detail-modal .detail-description { font-size: 15px; line-height: 1.8; }
+}
+@media (max-width: 480px) {
+  .success-stories-page .story-image-wrap { height: 240px; }
+  .success-stories-page .story-card-body { padding: 18px; }
+  .success-stories-page .story-name { font-size: 21px; }
+  .success-stories-page .story-read-more { padding: 9px 16px; }
+}

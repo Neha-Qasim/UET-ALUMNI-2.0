@@ -1232,12 +1232,12 @@
       },
       {
         "text": "Examinations",
-        "url": "/Examinations.html",
+        "url": "/examinations",
         "newTab": false
       },
       {
         "text": "Posts Vacant",
-        "url": "/PostVacancy.html",
+        "url": "/post-vacancy",
         "newTab": false
       }
     ],

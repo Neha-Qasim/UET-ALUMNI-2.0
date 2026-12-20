@@ -1,0 +1,82 @@
+/* Three small rules that the original event pages got from the main UET stylesheet
+   (cssuetauto/style.css and reset.css). We copied only these, not the whole file. */
+.content_fullwidth {
+  float: left;
+  width: 100%;
+  padding: 20px 0px 0px 0px;
+}
+
+.features_sec42.two {
+  float: left;
+  width: 100%;
+  text-align: left;
+  padding: 0px;
+  background-color: #fff;
+  border-top: 0px solid #e0e0e0;
+  border-bottom: 0px solid #e0e0e0;
+}
+
+.divider_dashed2 {
+  float: left;
+  width: 100%;
+  margin: 59px 0px;
+  border-top: 1px dotted #d7d7d7;
+}
+
+/* The original event pages did NOT load "uetcommonstyle.css", but our React app loads it for the
+   other pages. It gives the picture list a blue gradient, so we switch that off here.
+   (Each event's own rules in eventPages.css come later and still win.) */
+[class*="event-page-"] .eventdetailsulimages {
+  display: block;
+  padding: 0;
+  margin: 0;
+  background: none;
+}
+[class*="event-page-"] .eventdetailsulimages li {
+  padding: 0;
+}
+[class*="event-page-"] .eventdetailsulimages li img {
+  float: none;
+}
+
+/* Basic text styles. The original event pages used the main UET stylesheet
+   (Open Sans body text, Roboto headings), the other pages use alumni.css.
+   These rules give the event pages back their original text look. */
+[class*="event-page-"] {
+  font-family: "Open Sans", sans-serif;
+  font-size: 14px;
+  line-height: 23px;
+  color: #727272;
+}
+[class*="event-page-"] h1, [class*="event-page-"] h2, [class*="event-page-"] h3,
+[class*="event-page-"] h4, [class*="event-page-"] h5, [class*="event-page-"] h6 {
+  font-family: Roboto, sans-serif;
+}
+[class*="event-page-"] h3 {
+  font-size: 27px;
+  line-height: 30px;
+  font-weight: 400;
+  color: #272727;
+  margin: 0 0 18px;
+}
+[class*="event-page-"] h4 {
+  font-size: 22px;
+  line-height: 25px;
+  font-weight: 400;
+  color: #272727;
+  margin: 0 0 18px;
+}
+[class*="event-page-"] p {
+  font-size: 14px;
+  line-height: 23px;
+}
+[class*="event-page-"] .container {
+  padding-left: 0;
+  padding-right: 0;
+}
+@media (min-width: 1200px) {
+  [class*="event-page-"] .container {
+    width: 1170px;
+    max-width: none;
+  }
+}

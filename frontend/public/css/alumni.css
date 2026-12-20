@@ -1,0 +1,1891 @@
+:root {
+    --themebgcolor: #0F3171;
+}
+
+/******************************* Layout CSS ****************************/
+html,
+body {
+    margin: 0;
+    min-height: 100%;
+}
+
+body {
+    background-color: white !important;
+    font-family: "PT Sans", 'Helvetica Neue', Helvetica, sans-serif !important;
+    font-size: 18px;
+    line-height: 1.5;
+    color: #333333;
+}
+
+.wrapperdiv {
+    margin: 0 auto;
+    overflow: hidden;
+    /*min-height: 90%;
+    padding-bottom: 10%;*/
+}
+
+.uetheader {
+    width: 100%;
+    margin: 0px 0 0;
+    background-image: url(../images/bg/header.jpg?d=2);
+    background-repeat: no-repeat;
+    background-size: cover;
+    padding-top: 0.5em;
+    padding-bottom: 0.5em;
+    color: white;
+    min-height: 138px;
+}
+
+.navbar-brand img {
+    width: 100px;
+}
+
+.headertitle {}
+
+.headertitle h2 {
+    margin: 0px;
+    padding: 0 0 0 1em;
+    font-weight: bolder;
+    font-size: 35px;
+    font-family: sans-serif, "Helvetica Neue", "Lucida Grande", Arial;
+    font-stretch: expanded;
+}
+
+.uetheader .logoimage {
+    padding-left: 1em;
+}
+
+.uetfooter {
+    background-color: var(--themebgcolor);
+    padding: 20px;
+    color: white;
+    bottom: 0;
+    margin-top: 55px;
+}
+
+footer {
+    background-color: #555;
+    color: white;
+    padding: 15px;
+}
+
+.footerlinkitems {
+    border-left: solid 1px dimgray;
+}
+
+.uetfooter .footerlinkitems h3 {
+    margin: 0 !important;
+    padding: 0 !important;
+    padding-bottom: 5px !important;
+    font-stretch: ultra-condensed;
+    font-variant-caps: all-petite-caps;
+    font-stretch: ultra-condensed;
+    border-bottom: solid 1px dimgray;
+    font-weight: bold;
+    color: aliceblue;
+}
+
+.uetfooter .footerlinkitems ul {
+    margin: 0 !important;
+    padding: 1em 0 0 0 !important;
+}
+
+.uetfooter .footerlinkitems ul li {
+    margin: 0 !important;
+    padding-bottom: 0.5em;
+    list-style: none;
+    font-size: 14px;
+}
+
+.uetfooter .footerlinkitems ul li a,
+.uetfooter .footerlinkitems ul li a:link {
+    color: lightsteelblue;
+}
+
+.socialiconscontainer {
+    margin-bottom: 30px;
+    padding-bottom: 20px;
+    border-bottom: solid 1px whitesmoke;
+    font-size: 14px;
+}
+
+.socialiconsmain {
+    padding-left: 20px;
+}
+
+.socialiconsmain li {
+    border: solid 1px white;
+    width: 40px;
+    height: 40px;
+    display: inline-block;
+    text-align: center;
+    line-height: 50px;
+}
+
+.socialiconsmain li a,
+.socialiconsmain li a:link {
+    color: white;
+}
+
+.maincontent {
+    /*box-shadow: 0 5px 20px 0 cornflowerblue, 0 13px 24px -11px rgba(1, 1, 23, 0.60);*/
+    min-height: 60vh;
+}
+
+.pageheading {
+    font-weight: 700;
+    font-size: 3em;
+    color: #333333;
+    padding-bottom: 0px !important;
+    padding: 20px;
+    margin-bottom: 0px;
+}
+
+.pagecontent {
+    line-height: 2;
+    text-align: justify;
+    padding: 10px;
+    padding-left: 20px;
+}
+
+.content ol {
+    padding-left: 20px;
+}
+
+.content p {
+    padding-left: 30px;
+}
+
+.ulfancy {
+    padding-left: 40px;
+}
+
+.ulfancy li {
+    background-color: green;
+    color: white;
+    list-style-type: none;
+    padding: 10px;
+    margin: 10px;
+    font-weight: bold;
+}
+
+.imgdiv {
+    margin: 0 auto;
+    display: inline-block;
+    text-align: center;
+    width: 100%;
+}
+
+.ulimages {
+    margin-top: 40px;
+    text-align: center;
+    display: inline-block;
+    float: none;
+}
+
+.ulimages li {
+    background-color: whitesmoke;
+    list-style-type: none;
+    padding: 10px;
+    margin: 10px;
+    border-radius: 20px;
+}
+
+.ulimages li img {
+    width: 200px;
+}
+
+.ulimages li span {
+    display: inline-block;
+    font-weight: bold;
+    padding-top: 20px;
+}
+
+.ulimages li a,
+.ulimages li a:link {
+    word-break: break-word;
+}
+
+/******************************* *  Main Menu Separator ********************************/
+.menudiv {
+    background-color: var(--alumni-navy);
+    padding: 0;
+    border-top: 1px solid rgba(255, 255, 255, 0.12);
+    border-bottom: 3px solid var(--alumni-gold);
+}
+
+.menudiv .navbar {
+    margin: 0;
+    min-height: 54px;
+    border: none;
+    border-radius: 0;
+    background: transparent;
+}
+
+.menudiv .navbar-collapse {
+    padding-left: 0;
+    padding-right: 0;
+}
+
+/* Center the complete navigation */
+.menudiv .navbar-nav {
+    float: none;
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    margin: 0 auto;
+}
+
+/* Navigation items */
+.menudiv .navbar-nav>li {
+    float: none;
+    margin: 0;
+}
+
+/* Navigation links */
+.menudiv .navbar-nav>li>a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 54px;
+    padding: 0 14px;
+    color: #ffffff !important;
+    background-color: transparent !important;
+    font-family: "PT Sans", sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+    border-top: 3px solid transparent;
+    border-bottom: 3px solid transparent;
+    transition: all 0.2s ease;
+}
+
+/* Hover */
+.menudiv .navbar-nav>li>a:hover,
+.menudiv .navbar-nav>li>a:focus {
+    color: var(--alumni-gold) !important;
+    background-color: rgba(255, 255, 255, 0.06) !important;
+    border-top-color: transparent;
+    border-bottom-color: var(--alumni-gold);
+}
+
+/* Active page */
+.menudiv .navbar-nav>.active>a,
+.menudiv .navbar-nav>.active>a:hover,
+.menudiv .navbar-nav>.active>a:focus {
+    color: var(--alumni-gold) !important;
+    background-color: rgba(255, 255, 255, 0.08) !important;
+    border-bottom: 3px solid var(--alumni-gold);
+}
+
+/* Remove Bootstrap's old dropdown appearance */
+.menudiv .dropdown-menu {
+    border: none;
+    border-radius: 0 0 6px 6px;
+    margin-top: 0;
+    padding: 5px 0;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.18);
+}
+
+.menudiv .dropdown-menu>li>a {
+    color: var(--alumni-navy);
+    padding: 10px 18px;
+    font-size: 14px;
+}
+
+.menudiv .dropdown-menu>li>a:hover {
+    color: var(--alumni-teal);
+    background-color: var(--alumni-cream);
+}
+
+
+/********************************  Main Menu Separator ********************************/
+/******************************** Some Common Css Classes ********************************/
+.nomargin {
+    margin: 0 !important;
+}
+
+.nopadding {
+    padding: 0px !important;
+}
+
+.noleftpadding {
+    padding-left: 0px !important;
+}
+
+.norightpadding {
+    padding-right: 0px !important;
+}
+
+.oneemtoppadding {
+    padding-top: 1em !important;
+}
+
+.blinktext {
+    color: red;
+}
+
+.border {
+    border: solid 1px blue;
+}
+
+.topborder {
+    border-top: solid 2px gray;
+}
+
+.twolinebottomborder {
+    border-bottom: double 1px black;
+}
+
+.left {
+    float: left;
+}
+
+.right {
+    float: right;
+}
+
+.center {
+    text-align: center;
+}
+
+.inline {
+    display: inline !important;
+}
+
+.block {
+    display: block !important;
+}
+
+.inlinkblock {
+    display: inline-block !important;
+}
+
+.fancycircle {
+    border-radius: 50%;
+    width: 20px;
+    height: 20px;
+    display: inline-block;
+    margin-right: 5px;
+}
+
+.clearboth {
+    clear: both;
+}
+
+h2 i,
+h3 i {
+    margin-right: 10px;
+}
+
+/******************************** Some Common Css Classes ********************************/
+
+/*************************************Main Page**************************************/
+.mainpagesection {
+    padding: 60px 0px;
+    /*border: solid 1px green;*/
+    /*background: linear-gradient(to right,white,aliceblue,lightblue,whitesmoke);*/
+}
+
+.sectionheading {
+    font-size: 50px;
+    font-weight: bold;
+    color: darkblue;
+    font-family: cursive;
+}
+
+/******* Alumni Numbers ******/
+#alumni-numbers {
+    background-color: #F3F1EC;
+}
+
+/*.alumninumbers {
+    margin: 10px;
+}*/
+.alumninumbersinner {
+    margin: 5px;
+    padding: 20px 7px;
+    background-color: ivory;
+    border-radius: 5px;
+    box-shadow: 0px 5px 15px rgb(0 35 10 / 30%);
+    color: darkblue;
+    text-align: center;
+    height: 154px;
+}
+
+.alumninumbersinner h4 {
+    text-align: center;
+    font-weight: bold;
+    font-size: 3em;
+    color: darkgreen;
+    font-family: math;
+}
+
+.alumninumbersinner span {
+    text-align: center;
+    font-weight: bold;
+    font-size: 1em;
+}
+
+/******* Alumni Association History ******/
+#alumni-association-history {
+    background-image: url(../images/uet-bg.jpg?d=6);
+    background-color: whitesmoke;
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 100%;
+    height: 768px;
+}
+
+#alumni-association-history .sectionheading {
+    color: white;
+}
+
+.associationhistoryinner {
+    padding: 30px;
+    border-radius: 20px;
+}
+
+.associationhistoryinner p {
+    /*background: linear-gradient(to right,lightblue, white);*/
+    font-weight: bold;
+    font-size: 20px;
+    color: white;
+    line-height: 1.3;
+}
+
+/******* Alumni Events ******/
+#alumni-events {
+    background-color: #e0ded9;
+}
+
+.alumnieventsinner {
+    margin: 5px;
+    padding: 20px 7px;
+    border-radius: 5px;
+    text-align: center;
+    box-shadow: 0px 5px 15px rgb(0 35 10 / 30%);
+    height: 380px;
+}
+
+.alumnieventsinner .imagediv {}
+
+.alumnieventsinner .imagediv img {
+    max-width: 100%;
+}
+
+.alumnieventsinner .eventheadingdiv h3 {
+    text-align: center;
+    font-weight: bold;
+    font-size: 1em;
+    color: darkgreen;
+}
+
+.eventheadingdiv .eventdatediv {
+    text-align: center;
+    font-weight: bold;
+    background-color: darkblue;
+    color: white;
+    padding: 10px;
+}
+
+/*
+.member {
+    background: #e6eafb;
+    padding: 20px;
+    margin-bottom: 50px;
+    text-align: center;
+    display: inline-block;
+    box-shadow: 0 5px 20px 0 cornflowerblue, 0 13px 24px -11px rgba(1, 1, 23, 0.60);
+}
+.memberimg {
+    border-radius: 50%;
+}
+.member h2 {
+    font-size: 1.5em;
+    font-weight: bold;
+}
+.member h3 {
+    font-style: italic;
+    font-size: 1.2em;
+    font-weight: bold;
+}
+.member p {
+    text-align: justify;
+    line-height: 2;
+}
+ */
+
+.question span {
+    color: darkblue;
+    font-weight: bold;
+}
+
+.answer {
+    display: inline-block;
+    /*margin-bottom: 25px;*/
+}
+
+/******* Alumni Donations ******/
+#alumni-donations {
+    background-color: white;
+}
+
+.alumnidonationsinner h4 {
+    text-align: center;
+    font-weight: bold;
+    font-size: 16px;
+    color: darkgreen;
+    font-family: math;
+}
+
+/*************************************Main Page**************************************/
+/************************************* Other Pages **********************************/
+.pagesection {
+    background: linear-gradient(#f9f9f9, whitesmoke, white);
+}
+
+.pagesectionheading {
+    padding: 40px 0px;
+    font-size: 50px;
+    font-weight: bold;
+    color: darkblue;
+    font-family: cursive;
+}
+
+/******* Alumni Events ******/
+.uaaobjectives ul {}
+
+.uaaobjectives ul li {
+    color: darkblue;
+    font-size: 20px;
+}
+
+/******* FAQa ******/
+#faqpage .panel-title>a {
+    font-weight: bold;
+    color: darkblue;
+}
+
+/************************************* Other Pages **********************************/
+/*************************************Team Page**************************************/
+/* On small screens, set height to 'auto' for sidenav and grid */
+@media (min-width: 768px) {
+    .navbar-nav {
+        float: none;
+        margin: 0 auto;
+        display: table;
+        table-layout: fixed;
+        height: auto;
+    }
+}
+
+@media screen and (max-width: 767px) {
+    .navbar-brand {
+        float: none;
+    }
+
+    .sidenav {
+        height: auto;
+        padding: 15px;
+    }
+
+    .row.content {
+        height: auto;
+    }
+}
+
+
+/* =========================================================
+   UPDATED ALUMNI HOME PAGE
+   ========================================================= */
+
+:root {
+    --alumni-navy: #0d2f4a;
+    --alumni-navy-dark: #08253d;
+    --alumni-teal: #247477;
+    --alumni-teal-dark: #1b5e61;
+    --alumni-gold: #c9a45d;
+    --alumni-gold-dark: #aa8748;
+    --alumni-cream: #f7f4ec;
+    --alumni-cream-light: #fbfaf6;
+    --alumni-white: #ffffff;
+    --alumni-text: #304353;
+    --alumni-border: #e2ddd1;
+}
+
+/* Inline CSS moved into this existing CSS file */
+.header-logo-column {
+    height: 120px;
+}
+
+.slider-container {
+    max-width: 1600px;
+    display: inline;
+    float: none;
+}
+
+.development-disclaimer {
+    padding: 60px;
+    background-color: yellow;
+    display: none;
+}
+
+.social-title {
+    float: left;
+    padding-top: 7px;
+}
+
+.social-list-container {
+    float: left;
+}
+
+.facebook-bg {
+    background-color: #3b5999;
+}
+
+.linkedin-bg {
+    background-color: #0a66c2;
+}
+
+.instagram-bg {
+    background-color: #517fa4;
+}
+
+.twitter-bg {
+    background-color: #000;
+}
+
+.footer-copyright {
+    padding-top: 60px;
+}
+
+/* Requested color scheme */
+body {
+    background-color: var(--alumni-cream-light) !important;
+    color: var(--alumni-text);
+}
+
+.sectionheading {
+    color: var(--alumni-navy) !important;
+    font-family: "PT Serif", Georgia, serif !important;
+}
+
+/* Keep the existing top-header background exactly as it is.
+   Only the navigation text color is adjusted. */
+.uetheader .navbar-default .navbar-nav>li>a {
+    color: var(--alumni-navy);
+}
+
+.uetheader .navbar-default .navbar-nav>li>a:hover,
+.uetheader .navbar-default .navbar-nav>li>a:focus {
+    color: var(--alumni-teal);
+}
+
+/* ==================== HISTORY ==================== */
+#alumni-association-history {
+    background-image:
+        linear-gradient(rgba(8, 37, 61, .72), rgba(8, 37, 61, .72)),
+        url(../images/uet-bg.jpg?d=6);
+    background-color: var(--alumni-navy);
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: auto;
+    min-height: 520px;
+    padding: 55px 0;
+}
+
+#alumni-association-history .sectionheading {
+    color: var(--alumni-white) !important;
+}
+
+.associationhistoryinner {
+    padding: 0;
+    border-radius: 0;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.history-intro {
+    background: rgba(255, 255, 255, .96);
+    border-left: 5px solid var(--alumni-gold);
+    border-radius: 6px;
+    padding: 22px 28px;
+    margin-bottom: 18px;
+}
+
+.history-intro p {
+    color: var(--alumni-navy) !important;
+    font-size: 19px !important;
+    line-height: 1.65 !important;
+    font-weight: 700 !important;
+    margin: 0;
+}
+
+.history-paragraphs {
+    background: rgba(8, 37, 61, .88);
+    border: 1px solid rgba(255, 255, 255, .2);
+    border-radius: 6px;
+    padding: 24px 28px;
+}
+
+.history-paragraphs p {
+    color: rgba(255, 255, 255, .92) !important;
+    font-size: 16px !important;
+    line-height: 1.75 !important;
+    font-weight: 400 !important;
+    margin: 0 0 16px;
+}
+
+.history-paragraphs p:last-child {
+    margin-bottom: 0;
+}
+
+/* ==================== ALUMNI REUNIONS ==================== */
+#alumni-events {
+    background-color: var(--alumni-white);
+    padding: 50px 0;
+}
+
+#alumni-events .sectionheading {
+    margin-bottom: 30px;
+}
+
+#alumni-events .reunion-grid {
+    display: flex;
+}
+
+#alumni-events .reunion-grid>div {
+    display: flex;
+}
+
+#alumni-events .alumnieventsinner {
+    width: 100%;
+    margin: 5px;
+    padding: 0 0 18px;
+    border: 1px solid var(--alumni-border);
+    border-radius: 7px;
+    background-color: var(--alumni-cream-light);
+    box-shadow: 0 4px 15px rgba(13, 47, 74, .08);
+    height: auto;
+    overflow: hidden;
+    transition: transform .2s ease, box-shadow .2s ease;
+}
+
+#alumni-events .alumnieventsinner:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 9px 24px rgba(13, 47, 74, .14);
+}
+
+#alumni-events .alumnieventsinner .imagediv {
+    height: 190px;
+    overflow: hidden;
+}
+
+#alumni-events .alumnieventsinner .imagediv img {
+    width: 100%;
+    height: 100%;
+    max-width: none;
+    object-fit: cover;
+    display: block;
+}
+
+#alumni-events .eventheadingdiv {
+    padding: 0 18px;
+}
+
+#alumni-events .eventheadingdiv h3 {
+    color: var(--alumni-navy) !important;
+    font-family: "PT Serif", Georgia, serif;
+    font-size: 21px;
+    margin: 17px 0 12px;
+}
+
+#alumni-events .eventheadingdiv .eventdatediv {
+    background-color: transparent;
+    color: var(--alumni-teal);
+    padding: 0 18px;
+    font-size: 13px;
+    text-align: left;
+    font-weight: 700;
+}
+
+#alumni-events .btn-primary {
+    background-color: var(--alumni-gold);
+    border-color: var(--alumni-gold);
+    color: var(--alumni-navy);
+}
+
+#alumni-events .btn-primary:hover,
+#alumni-events .btn-primary:focus {
+    background-color: var(--alumni-gold-dark);
+    border-color: var(--alumni-gold-dark);
+    color: var(--alumni-white);
+}
+
+/* ==================== STATISTICS ==================== */
+#alumni-numbers {
+    background-color: var(--alumni-cream);
+    padding: 50px 0;
+}
+
+#alumni-numbers .sectionheading {
+    margin-bottom: 15px;
+}
+
+#alumni-numbers .container>.col-lg-12:first-child p {
+    max-width: 850px;
+    margin: 0 auto 28px;
+    text-align: center;
+    color: #5b6b77;
+    line-height: 1.7;
+}
+
+#alumni-numbers .statistics-grid {
+    display: flex;
+}
+
+#alumni-numbers .statistics-grid>div {
+    display: flex;
+}
+
+#alumni-numbers .alumninumbersinner {
+    width: 100%;
+    margin: 5px;
+    padding: 20px 12px;
+    background-color: var(--alumni-white);
+    border: 1px solid var(--alumni-border);
+    border-radius: 7px;
+    box-shadow: 0 4px 15px rgba(13, 47, 74, .07);
+    color: var(--alumni-navy);
+    height: 154px;
+}
+
+#alumni-numbers .alumninumbersinner h4 {
+    color: var(--alumni-navy) !important;
+    font-family: "PT Serif", Georgia, serif !important;
+    font-size: 2.8em;
+    margin: 0 0 7px;
+}
+
+#alumni-numbers .alumninumbersinner span {
+    color: #5b6b77;
+    font-size: 14px;
+}
+
+/* ==================== DONATIONS ==================== */
+#alumni-donations {
+    background-color: var(--alumni-white);
+    padding: 50px 0;
+}
+
+#alumni-donations .sectionheading {
+    margin-bottom: 25px;
+}
+
+#alumni-donations .alumnidonationsinner {
+    background-color: var(--alumni-navy);
+    border-radius: 7px;
+    padding: 28px 35px;
+    color: rgba(255, 255, 255, .88);
+    box-shadow: 0 6px 20px rgba(13, 47, 74, .12);
+}
+
+#alumni-donations .alumnidonationsinner h4 {
+    text-align: left;
+    font-family: "PT Sans", sans-serif;
+    font-size: 15px;
+    color: var(--alumni-white);
+    border-top: 1px solid rgba(255, 255, 255, .16);
+    padding-top: 10px;
+    margin-top: 10px;
+}
+
+#alumni-donations .alumnidonationsinner h4:first-of-type {
+    margin-top: 18px;
+}
+
+/* ==================== SMALLER FOOTER ==================== */
+.uetfooter {
+    background-color: var(--alumni-navy-dark);
+    padding: 20px 0 10px;
+    margin-top: 25px;
+}
+
+.uetfooter .socialiconscontainer {
+    margin-bottom: 12px;
+}
+
+.uetfooter .footerlinkitems {
+    border-left-color: rgba(255, 255, 255, .18);
+}
+
+.uetfooter .footerlinkitems h3,
+.uetfooter h2 {
+    color: var(--alumni-white);
+}
+
+.uetfooter a {
+    color: rgba(255, 255, 255, .82);
+}
+
+.uetfooter a:hover {
+    color: var(--alumni-gold);
+}
+
+.uetfooter .footer-copyright {
+    border-top: 1px solid rgba(255, 255, 255, .16);
+    margin-top: 15px;
+    padding-top: 12px;
+}
+
+/* Responsive */
+@media screen and (max-width: 767px) {
+
+    #alumni-events .reunion-grid,
+    #alumni-numbers .statistics-grid {
+        display: block;
+    }
+
+    #alumni-events .reunion-grid>div,
+    #alumni-numbers .statistics-grid>div {
+        display: block;
+        margin-bottom: 15px;
+    }
+
+    #alumni-events .alumnieventsinner {
+        margin-left: 0;
+        margin-right: 0;
+    }
+
+    #alumni-association-history {
+        min-height: 0;
+        padding: 40px 0;
+    }
+
+    .history-intro,
+    .history-paragraphs {
+        padding: 20px;
+    }
+
+    #alumni-donations .alumnidonationsinner {
+        padding: 22px;
+    }
+}
+
+/* =========================================================
+   ALUMNI PAGE REQUESTED VISUAL UPDATES
+   ========================================================= */
+
+:root {
+    --alumni-navy: #0b2f4a;
+    --alumni-navy-dark: #08253d;
+    --alumni-teal: #247477;
+    --alumni-teal-dark: #1c5e61;
+    --alumni-gold: #c9a45d;
+    --alumni-gold-dark: #aa8748;
+    --alumni-cream: #f7f4ec;
+    --alumni-cream-light: #fbfaf6;
+    --alumni-white: #ffffff;
+    --alumni-text: #304353;
+    --alumni-border: #ddd8ca;
+}
+
+/* Existing inline styles moved to this CSS file */
+.header-logo-column {
+    height: 120px;
+}
+
+.slider-container {
+    max-width: 1600px;
+    display: inline;
+    float: none;
+}
+
+.development-disclaimer {
+    padding: 60px;
+    background-color: yellow;
+    display: none;
+}
+
+/* ==================== TOP NAVIGATION ==================== */
+/* The original header background image remains unchanged. */
+.uetheader {
+    background-color: #f8f5ed;
+}
+
+.uetheader .navbar-default {
+    background-color: #f8f5ed;
+    border-bottom: 1px solid #d9c9a8;
+}
+
+.uetheader .navbar-default .navbar-nav>li>a {
+    color: var(--alumni-navy) !important;
+    font-weight: 600;
+    background-color: transparent !important;
+}
+
+.uetheader .navbar-default .navbar-nav>li>a:hover,
+.uetheader .navbar-default .navbar-nav>li>a:focus {
+    color: var(--alumni-teal) !important;
+    background-color: transparent !important;
+}
+
+.uetheader .navbar-default .navbar-nav>.active>a,
+.uetheader .navbar-default .navbar-nav>.active>a:hover,
+.uetheader .navbar-default .navbar-nav>.active>a:focus {
+    color: var(--alumni-navy) !important;
+    background-color: transparent !important;
+}
+
+.uetheader .navbar-default .navbar-nav>.active>a:after {
+    background-color: var(--alumni-gold) !important;
+}
+
+.uetheader .navbar-default .navbar-toggle {
+    border-color: var(--alumni-gold);
+}
+
+.uetheader .navbar-default .navbar-toggle .icon-bar {
+    background-color: var(--alumni-navy);
+}
+
+/* ==================== CAROUSEL / HISTORY DIVIDER ==================== */
+.carousel-history-divider {
+    height: 12px;
+    background-color: var(--alumni-gold);
+    border-top: 3px solid var(--alumni-teal);
+    border-bottom: 3px solid var(--alumni-navy);
+}
+
+/* ==================== HISTORY ==================== */
+#alumni-association-history {
+    background-color: var(--alumni-navy);
+    background-image:
+        linear-gradient(rgba(8, 37, 61, .78), rgba(8, 37, 61, .78)),
+        url(../images/uet-bg.jpg?d=6);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    height: auto;
+    min-height: 0;
+    padding: 55px 0 60px;
+}
+
+#alumni-association-history .sectionheading {
+    color: var(--alumni-white) !important;
+    margin-bottom: 30px;
+}
+
+.associationhistoryinner {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 0;
+}
+
+.history-content {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.history-intro {
+    background-color: var(--alumni-white);
+    border-left: 6px solid var(--alumni-gold);
+    border-radius: 7px;
+    padding: 22px 30px;
+    box-shadow: 0 5px 18px rgba(0, 0, 0, .16);
+}
+
+.history-intro p {
+    color: var(--alumni-navy) !important;
+    font-size: 18px !important;
+    line-height: 1.65 !important;
+    font-weight: 600 !important;
+    margin: 0;
+}
+
+.history-paragraphs {
+    background-color: rgba(8, 37, 61, .95);
+    border: 1px solid rgba(255, 255, 255, .24);
+    border-radius: 7px;
+    padding: 25px 30px;
+    box-shadow: 0 5px 18px rgba(0, 0, 0, .18);
+}
+
+.history-paragraphs p {
+    color: rgba(255, 255, 255, .93) !important;
+    font-size: 15.5px !important;
+    line-height: 1.75 !important;
+    font-weight: 400 !important;
+    margin: 0 0 16px;
+    text-align: left;
+}
+
+.history-paragraphs p:last-child {
+    margin-bottom: 0;
+}
+
+/* ==================== ALUMNI REUNIONS ==================== */
+#alumni-events {
+    background-color: var(--alumni-cream-light);
+    padding: 55px 0 60px;
+}
+
+#alumni-events .sectionheading {
+    color: var(--alumni-navy) !important;
+    margin-bottom: 32px;
+}
+
+#alumni-events .centered-reunion-row {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    float: none;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+#alumni-events .centered-reunion-row>div {
+    display: flex;
+    justify-content: center;
+}
+
+#alumni-events .alumnieventsinner {
+    width: 100%;
+    max-width: 340px;
+    margin: 0 auto;
+    padding: 0 0 18px;
+    border: 1px solid var(--alumni-border);
+    border-radius: 8px;
+    background-color: var(--alumni-white);
+    box-shadow: 0 5px 18px rgba(13, 47, 74, .10);
+    height: auto;
+    overflow: hidden;
+    transition: transform .2s ease, box-shadow .2s ease;
+}
+
+#alumni-events .alumnieventsinner:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 9px 25px rgba(13, 47, 74, .16);
+}
+
+#alumni-events .alumnieventsinner .imagediv {
+    height: 180px;
+    overflow: hidden;
+}
+
+#alumni-events .alumnieventsinner .imagediv img {
+    width: 100%;
+    height: 100%;
+    max-width: none;
+    object-fit: cover;
+    display: block;
+}
+
+#alumni-events .eventheadingdiv {
+    padding: 0 18px;
+    text-align: center;
+}
+
+#alumni-events .eventheadingdiv h3 {
+    color: var(--alumni-navy) !important;
+    font-family: "PT Serif", Georgia, serif;
+    font-size: 20px;
+    margin: 17px 0 10px;
+}
+
+#alumni-events .eventdatediv {
+    color: var(--alumni-teal) !important;
+    font-size: 13px;
+    text-align: center !important;
+    font-weight: 600;
+    padding: 0 18px;
+}
+
+#alumni-events .btn-primary {
+    background-color: var(--alumni-gold);
+    border-color: var(--alumni-gold);
+    color: var(--alumni-navy);
+    border-radius: 5px;
+}
+
+#alumni-events .btn-primary:hover,
+#alumni-events .btn-primary:focus {
+    background-color: var(--alumni-gold-dark);
+    border-color: var(--alumni-gold-dark);
+    color: var(--alumni-white);
+}
+
+/* ==================== STATISTICS ==================== */
+#alumni-numbers {
+    background-color: var(--alumni-white);
+    padding: 50px 0 55px;
+}
+
+#alumni-numbers .sectionheading {
+    margin-bottom: 15px;
+}
+
+#alumni-numbers .container>.col-lg-12:first-child p {
+    max-width: 850px;
+    margin: 0 auto 28px;
+    text-align: center;
+    color: #5b6b77;
+    line-height: 1.7;
+}
+
+#alumni-numbers .statistics-grid {
+    display: flex;
+    justify-content: center;
+}
+
+#alumni-numbers .statistics-grid>div {
+    display: flex;
+}
+
+#alumni-numbers .alumninumbersinner {
+    width: 100%;
+    margin: 5px;
+    padding: 20px 12px;
+    background-color: var(--alumni-cream);
+    border: 1px solid var(--alumni-border);
+    border-radius: 7px;
+    box-shadow: 0 4px 15px rgba(13, 47, 74, .07);
+    color: var(--alumni-navy);
+    height: 150px;
+}
+
+#alumni-numbers .alumninumbersinner h4 {
+    color: var(--alumni-navy) !important;
+    font-family: "PT Serif", Georgia, serif !important;
+    font-size: 2.6em;
+    margin: 0 0 7px;
+}
+
+#alumni-numbers .alumninumbersinner span {
+    color: #5b6b77;
+    font-size: 14px;
+}
+
+/* ==================== DONATIONS ==================== */
+/* Donations section */
+#alumni-donations {
+    background-color: var(--alumni-cream);
+    padding: 55px 0 60px;
+}
+
+/* Donations heading */
+#alumni-donations .sectionheading {
+    display: block;
+    width: 100%;
+    text-align: center;
+    color: var(--alumni-navy);
+    margin: 0 0 30px;
+}
+
+/* Center the donation card */
+#alumni-donations .alumnidonationsinner {
+    float: none;
+    width: 100%;
+    max-width: 1100px;
+    box-sizing: border-box;
+    margin: 0 auto;
+    padding: 30px 40px;
+
+    background-color: var(--alumni-navy);
+    border: 1px solid rgba(201, 164, 93, 0.35);
+    border-radius: 8px;
+    box-shadow: 0 6px 20px rgba(13, 47, 74, 0.14);
+
+    color: rgba(255, 255, 255, 0.92);
+    text-align: center;
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+/* Introductory paragraph */
+#alumni-donations .alumnidonationsinner p {
+    margin: 0 auto 25px;
+    text-align: center;
+}
+
+/* Bank information */
+#alumni-donations .alumnidonationsinner h4 {
+    max-width: 650px;
+    margin: 14px auto 0;
+    padding: 12px 0 0;
+
+    border-top: 1px solid rgba(255, 255, 255, 0.16);
+
+    color: #ffffff;
+    text-align: center;
+    font-family: "PT Sans", sans-serif;
+    font-size: 15px;
+    font-weight: 600;
+    line-height: 1.5;
+}
+
+/* First bank line */
+#alumni-donations .alumnidonationsinner h4:first-of-type {
+    margin-top: 22px;
+}
+
+/* Event Card */
+.alumnieventsinner {
+    background: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 10px;
+    overflow: hidden;
+    margin-bottom: 30px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Card Hover Effect */
+.alumnieventsinner:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 22px rgba(0, 0, 0, 0.15);
+}
+
+/* Image Container */
+.alumnieventsinner .imagediv {
+    width: 100%;
+    height: 230px;
+    overflow: hidden;
+    background: #f2f4f7;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Event Image */
+.alumnieventsinner .imagediv img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+    object-position: center;
+    margin: 0 auto;
+    transition: transform 0.4s ease;
+}
+
+/* Image Zoom on Hover */
+.alumnieventsinner:hover .imagediv img {
+    transform: scale(1.05);
+}
+
+/* Event Title Area */
+.alumnieventsinner .eventheadingdiv {
+    padding: 15px 16px 8px;
+    min-height: 95px;
+}
+
+.alumnieventsinner .eventheadingdiv h3 {
+    font-size: 18px;
+    line-height: 1.5;
+    font-weight: 700;
+    color: #263746;
+    margin: 0;
+}
+
+/* Event Date */
+.alumnieventsinner .eventdatediv {
+    padding: 0 16px 18px;
+    color: #6b7280;
+    font-size: 14px;
+}
+
+/* Remove Default Link Styling */
+.pagesection a {
+    text-decoration: none;
+}
+
+.pagesection a:hover,
+.pagesection a:focus {
+    text-decoration: none;
+}
+
+
+
+/* ==================== COMPACT FOOTER ==================== */
+.uetfooter {
+    background-color: var(--alumni-navy-dark);
+    padding: 16px 0 7px;
+    margin-top: 0;
+}
+
+.uetfooter>.container:first-child>.row {
+    display: flex;
+    align-items: flex-start;
+    margin: 0;
+}
+
+.uetfooter .footer-contact-column,
+.uetfooter .compact-footer-column {
+    padding-top: 0;
+    padding-bottom: 0;
+    min-height: 0;
+}
+
+.uetfooter .footer-contact-column h3,
+.uetfooter .compact-footer-column h3 {
+    color: var(--alumni-white);
+    font-size: 14px;
+    margin: 0 0 7px;
+}
+
+.uetfooter .footer-contact-column address,
+.uetfooter .compact-footer-column ul {
+    margin: 0;
+    font-size: 11px;
+    line-height: 1.45;
+}
+
+.uetfooter .compact-footer-column {
+    border-left: 1px solid rgba(255, 255, 255, .18);
+    padding-left: 25px;
+}
+
+.uetfooter .compact-footer-column li {
+    margin-bottom: 2px;
+}
+
+.uetfooter .footer-contact-column a,
+.uetfooter .compact-footer-column a {
+    color: rgba(255, 255, 255, .82);
+}
+
+.uetfooter .footer-contact-column a:hover,
+.uetfooter .compact-footer-column a:hover {
+    color: var(--alumni-gold);
+}
+
+.uetfooter .footer-copyright {
+    border-top: 1px solid rgba(255, 255, 255, .16);
+    margin-top: 10px;
+    padding-top: 7px !important;
+    font-size: 10px;
+}
+
+/* Event Card */
+.alumnieventsinner {
+    background: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 10px;
+    overflow: hidden;
+    margin-bottom: 30px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Card Hover Effect */
+.alumnieventsinner:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 22px rgba(0, 0, 0, 0.15);
+}
+
+/* Image Container */
+.alumnieventsinner .imagediv {
+    width: 100%;
+    height: 230px;
+    overflow: hidden;
+    background: #f2f4f7;
+}
+
+/* Event Image */
+.alumnieventsinner .imagediv img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+    object-position: center;
+    transition: transform 0.4s ease;
+}
+
+/* Image Zoom on Hover */
+.alumnieventsinner:hover .imagediv img {
+    transform: scale(1.05);
+}
+
+/* Event Title Area */
+.alumnieventsinner .eventheadingdiv {
+    padding: 15px 16px 8px;
+    min-height: 95px;
+}
+
+.alumnieventsinner .eventheadingdiv h3 {
+    font-size: 18px;
+    line-height: 1.5;
+    font-weight: 700;
+    color: #263746;
+    margin: 0;
+}
+
+/* Event Date */
+.alumnieventsinner .eventdatediv {
+    padding: 0 16px 18px;
+    color: #6b7280;
+    font-size: 14px;
+}
+
+/* Remove Default Link Styling */
+.pagesection a {
+    text-decoration: none;
+}
+
+.pagesection a:hover,
+.pagesection a:focus {
+    text-decoration: none;
+}
+
+/* =====================================
+   ABOUT PAGE - REFINED STYLING
+===================================== */
+
+.about-page {
+    background-color: #F7F8FA;
+    padding: 35px 0 50px;
+}
+
+/* Main Page Heading */
+.about-page .pagesectionheading {
+    color: #0B2F4A;
+    font-size: 30px;
+    font-weight: 700;
+    text-align: left;
+    margin: 5px 0 12px;
+    padding-bottom: 15px;
+    border-bottom: 1px solid #D9E0E5;
+    letter-spacing: 0.3px;
+}
+
+.about-divider {
+    width: 70px;
+    height: 4px;
+    background-color: #C9A45D;
+    margin-top: -16px;
+    margin-bottom: 30px;
+    position: relative;
+}
+
+/* Main Content Area */
+.about-content {
+    background-color: #FFFFFF;
+    padding: 30px 35px;
+    border: 1px solid #E3E7EB;
+    border-radius: 4px;
+    box-shadow: 0 2px 8px rgba(11, 47, 74, 0.04);
+}
+
+/* Section Headings */
+.about-content h3 {
+    color: #0B2F4A;
+    font-size: 21px;
+    font-weight: 700;
+    line-height: 1.4;
+    margin-top: 30px;
+    margin-bottom: 15px;
+    padding-left: 12px;
+    border-left: 4px solid #247477;
+}
+
+.about-content h3:first-child {
+    margin-top: 0;
+}
+
+/* Paragraph Styling */
+.about-content p {
+    color: #414B55;
+    font-size: 16px;
+    line-height: 1.85;
+    text-align: justify;
+    margin: 0 0 17px;
+}
+
+/* Objectives List */
+.about-objectives {
+    background-color: #F7F9FA;
+    border: 1px solid #E2E8EC;
+    border-left: 4px solid #C9A45D;
+    padding: 20px 25px 20px 42px;
+    margin: 18px 0 28px;
+    border-radius: 3px;
+}
+
+.about-objectives li {
+    color: #414B55;
+    font-size: 15.5px;
+    line-height: 1.8;
+    padding-left: 5px;
+    margin-bottom: 12px;
+}
+
+.about-objectives li:last-child {
+    margin-bottom: 0;
+}
+
+.about-objectives li::marker {
+    color: #247477;
+}
+
+/* Subtle Text Selection */
+.about-content p::selection,
+.about-content li::selection {
+    background-color: #DCEBE9;
+    color: #0B2F4A;
+}
+
+/* Tablet and Mobile Layout */
+@media (max-width: 767px) {
+    .about-page {
+        padding: 20px 0 30px;
+    }
+
+    .about-page .pagesectionheading {
+        font-size: 26px;
+    }
+
+    .about-divider {
+        margin-bottom: 22px;
+    }
+
+    .about-content {
+        padding: 22px 18px;
+    }
+
+    .about-content h3 {
+        font-size: 19px;
+        margin-top: 25px;
+        margin-bottom: 12px;
+    }
+
+    .about-content p {
+        font-size: 15px;
+        line-height: 1.8;
+        text-align: left;
+    }
+
+    .about-objectives {
+        padding: 18px 18px 18px 35px;
+    }
+
+    .about-objectives li {
+        font-size: 15px;
+        line-height: 1.75;
+    }
+}
+
+/* FAQ page styling */
+#faqpage {
+    background-color: #F7F4EC;
+    padding: 35px 0 45px;
+}
+
+/* Main heading */
+#faqpage .pagesectionheading {
+    color: #0B2F4A;
+    font-family: 'PT Sans', sans-serif;
+    font-weight: 700;
+    margin-bottom: 30px;
+    padding-bottom: 15px;
+    border-bottom: 3px solid #C9A45D;
+}
+
+/* FAQ accordion panels */
+#faqpage .panel {
+    border: 1px solid #D9E1E5;
+    border-radius: 4px;
+    box-shadow: none;
+    margin-bottom: 12px;
+    overflow: hidden;
+}
+
+/* FAQ question */
+#faqpage .panel-heading {
+    background: #FFFFFF;
+    background-image: none;
+    padding: 0;
+    border-bottom: 1px solid #E4E9EC;
+}
+
+#faqpage .panel-title a {
+    display: block;
+    padding: 16px 18px;
+    color: #0B2F4A;
+    font-family: 'PT Sans', sans-serif;
+    font-size: 16px;
+    font-weight: 700;
+    text-decoration: none;
+    line-height: 1.5;
+}
+
+/* Hover and keyboard focus */
+#faqpage .panel-title a:hover,
+#faqpage .panel-title a:focus {
+    background-color: #F0F5F5;
+    color: #247477;
+    text-decoration: none;
+}
+
+/* Expanded answer */
+#faqpage .panel-body {
+    background-color: #FFFFFF;
+    color: #333333;
+    padding: 20px;
+    font-family: 'PT Sans', sans-serif;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+#faqpage .panel-body p {
+    margin-bottom: 15px;
+}
+
+#faqpage .panel-body li {
+    margin-bottom: 8px;
+}
+
+/* Email links */
+#faqpage .panel-body a[href^="mailto:"] {
+    color: #247477 !important;
+    font-weight: 700;
+    text-decoration: underline;
+    overflow-wrap: anywhere;
+}
+
+#faqpage .panel-body a[href^="mailto:"]:hover {
+    color: #0B2F4A !important;
+}
+
+
+/* Mobile */
+@media screen and (max-width: 767px) {
+    .menudiv .navbar-header {
+        min-height: 54px;
+    }
+
+    .menudiv .navbar-toggle {
+        margin-top: 10px;
+        margin-right: 15px;
+        border: 1px solid var(--alumni-gold);
+        border-radius: 4px;
+        background-color: transparent;
+    }
+
+    .menudiv .navbar-toggle:hover,
+    .menudiv .navbar-toggle:focus {
+        background-color: rgba(255, 255, 255, 0.08);
+    }
+
+    .menudiv .navbar-toggle .icon-bar {
+        background-color: #ffffff;
+    }
+
+    .menudiv .navbar-nav {
+        display: block;
+        width: 100%;
+    }
+
+    .menudiv .navbar-nav>li>a {
+        justify-content: flex-start;
+        min-height: 48px;
+        padding: 0 20px;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    .menudiv .navbar-nav>li>a:hover,
+    .menudiv .navbar-nav>li>a:focus {
+        border-bottom-color: var(--alumni-gold);
+    }
+
+    #alumni-events .centered-reunion-row,
+    #alumni-numbers .statistics-grid {
+        display: block;
+    }
+
+    #alumni-events .centered-reunion-row>div,
+    #alumni-numbers .statistics-grid>div {
+        display: block;
+        margin-bottom: 18px;
+    }
+
+    #alumni-events .alumnieventsinner {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    #alumni-donations {
+        padding: 40px 15px;
+    }
+
+    #alumni-donations .alumnidonationsinner {
+        width: 100%;
+        padding: 25px 20px;
+    }
+
+    #alumni-donations .alumnidonationsinner h4 {
+        font-size: 14px;
+    }
+
+    .alumnieventsinner .imagediv {
+        height: 220px;
+    }
+
+    .alumnieventsinner .eventheadingdiv {
+        min-height: auto;
+    }
+
+    .event-listing>.last-event {
+        margin-left: 33.333333%;
+        margin-right: 0;
+        clear: both;
+    }
+
+    .about-page {
+        padding: 15px 0 30px;
+    }
+
+    .about-page .pagesectionheading {
+        font-size: 26px;
+    }
+
+    .about-content h3 {
+        font-size: 20px;
+        margin-top: 24px;
+    }
+
+    .about-content p,
+    .about-objectives li {
+        font-size: 15px;
+        line-height: 1.8;
+    }
+
+    #faqpage {
+        padding: 25px 0 30px;
+    }
+
+    #faqpage .pagesectionheading {
+        font-size: 24px;
+    }
+
+    #faqpage .panel-title a {
+        padding: 13px 14px;
+        font-size: 15px;
+    }
+
+    #faqpage .panel-body {
+        padding: 15px;
+    }
+
+    .uetfooter>.container:first-child>.row {
+        display: block;
+    }
+
+    .uetfooter .compact-footer-column {
+        border-left: none;
+        border-top: 1px solid rgba(255, 255, 255, .18);
+        margin-top: 12px;
+        padding: 12px 15px 0;
+    }
+}

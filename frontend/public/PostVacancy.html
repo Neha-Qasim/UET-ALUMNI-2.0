@@ -1,0 +1,439 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Login | University of Engineering and Technology, Taxila</title>
+
+    <link href="https://fonts.googleapis.com/css?family=PT+Sans:400,700|PT+Serif:400,700" rel="stylesheet">
+
+    <style>
+        :root {
+            --navy: #0B2F4A;
+            --dark-navy: #08253D;
+            --teal: #247277;
+            --gold: #C9A45D;
+            --cream: #F7F4EC;
+            --light-cream: #FBFAF6;
+            --white: #FFFFFF;
+            --text: #263746;
+            --border: #DED8CA;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        html {
+            min-height: 100%;
+        }
+
+        body {
+            margin: 0;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            font-family: "PT Sans", Arial, sans-serif;
+            color: var(--text);
+            background: var(--cream);
+        }
+
+        a {
+            transition: color 0.2s ease, background-color 0.2s ease;
+        }
+
+        /* ================= HEADER ================= */
+
+        .uetheader {
+            display: flex;
+            align-items: center;
+            gap: 28px;
+            padding: 24px 5%;
+            color: var(--white);
+            background-color: var(--navy);
+            background-image:
+                linear-gradient(
+                    90deg,
+                    rgba(8, 37, 61, 0.88),
+                    rgba(11, 47, 74, 0.82)
+                ),
+                url("images/bg/header.jpg");
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            border-bottom: 4px solid var(--gold);
+        }
+
+        .logo-container {
+            flex: 0 0 115px;
+            text-align: center;
+        }
+
+        .logoimage {
+            display: block;
+            width: 105px;
+            max-width: 100%;
+            height: auto;
+            margin: 0 auto;
+        }
+
+        .headertitle {
+            flex: 1;
+            min-width: 0;
+        }
+
+        .headertitle h1 {
+            margin: 0 0 20px;
+            color: var(--white);
+            font-family: "PT Serif", Georgia, serif;
+            font-size: 27px;
+            line-height: 1.4;
+            font-weight: 700;
+        }
+
+        .headerquicklinks {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 8px 24px;
+        }
+
+        .headerquicklinks a {
+            display: inline-block;
+            padding: 4px 0;
+            color: var(--white);
+            font-size: 14px;
+            text-decoration: none;
+        }
+
+        .headerquicklinks a:hover,
+        .headerquicklinks a:focus {
+            color: var(--gold);
+            text-decoration: underline;
+        }
+
+        /* ================= LOGIN SECTION ================= */
+
+        .login-section {
+            flex: 1;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 55px 20px 65px;
+            background: var(--cream);
+        }
+
+        .login-card {
+            width: 100%;
+            max-width: 470px;
+            padding: 36px 38px 38px;
+            background: var(--light-cream);
+            border: 1px solid var(--border);
+            border-top: 5px solid var(--teal);
+            border-radius: 8px;
+            box-shadow: 0 8px 24px rgba(8, 37, 61, 0.09);
+        }
+
+        .pageheading {
+            margin: 0 0 10px;
+            color: var(--navy);
+            text-align: center;
+            font-family: "PT Serif", Georgia, serif;
+            font-size: 30px;
+            font-weight: 700;
+        }
+
+        .login-subtitle {
+            margin: 0 0 30px;
+            color: #65717A;
+            text-align: center;
+            font-size: 14px;
+            line-height: 1.6;
+        }
+
+        .form-group {
+            margin-bottom: 22px;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            color: var(--navy);
+            font-size: 15px;
+            font-weight: 700;
+        }
+
+        .form-control {
+            display: block;
+            width: 100%;
+            min-height: 45px;
+            padding: 10px 13px;
+            border: 1px solid var(--border);
+            border-radius: 5px;
+            background: var(--white);
+            color: var(--text);
+            font-family: inherit;
+            font-size: 15px;
+        }
+
+        .form-control:focus {
+            border-color: var(--teal);
+            outline: 2px solid rgba(36, 114, 119, 0.18);
+            outline-offset: 1px;
+        }
+
+        .login-button {
+            width: 100%;
+            min-height: 47px;
+            padding: 11px 16px;
+            border: 1px solid var(--navy);
+            border-radius: 5px;
+            background: var(--navy);
+            color: var(--white);
+            font-family: inherit;
+            font-size: 16px;
+            font-weight: 700;
+            cursor: pointer;
+            transition: background-color 0.2s ease;
+        }
+
+        .login-button:hover,
+        .login-button:focus {
+            background: var(--teal);
+            border-color: var(--teal);
+        }
+
+        /* ================= FOOTER ================= */
+
+        .uetfooter {
+            padding: 24px 20px;
+            background: var(--dark-navy);
+            color: var(--white);
+            border-top: 4px solid var(--gold);
+        }
+
+        .bottomfooter ul {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            align-items: center;
+            gap: 12px 30px;
+            margin: 0;
+            padding: 0;
+            list-style: none;
+            text-align: center;
+        }
+
+        .bottomfooter li {
+            color: var(--white);
+            font-size: 14px;
+            line-height: 1.6;
+        }
+
+        .bottomfooter a {
+            color: var(--white);
+            text-decoration: none;
+        }
+
+        .bottomfooter a:hover,
+        .bottomfooter a:focus {
+            color: var(--gold);
+            text-decoration: underline;
+        }
+
+        /* ================= RESPONSIVE DESIGN ================= */
+
+        @media (max-width: 767px) {
+            .uetheader {
+                flex-direction: column;
+                gap: 18px;
+                padding: 22px 18px;
+                text-align: center;
+            }
+
+            .logo-container {
+                flex-basis: auto;
+            }
+
+            .logoimage {
+                width: 95px;
+            }
+
+            .headertitle h1 {
+                margin-bottom: 15px;
+                font-size: 22px;
+            }
+
+            .headerquicklinks {
+                justify-content: center;
+                gap: 8px 18px;
+            }
+
+            .headerquicklinks a {
+                font-size: 13px;
+            }
+
+            .login-section {
+                padding: 38px 16px 45px;
+            }
+
+            .login-card {
+                padding: 29px 22px 32px;
+            }
+
+            .pageheading {
+                font-size: 27px;
+            }
+
+            .bottomfooter ul {
+                flex-direction: column;
+                gap: 9px;
+            }
+        }
+
+        @media (max-width: 380px) {
+            .headertitle h1 {
+                font-size: 20px;
+            }
+
+            .login-card {
+                padding: 25px 17px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- UNIVERSITY HEADER -->
+    <header class="uetheader">
+
+        <div class="logo-container">
+            <a href="/" aria-label="UET Taxila homepage">
+                <img
+                    class="logoimage"
+                    src="images/Logos/uettaxila_logo.png"
+                    alt="University of Engineering and Technology Taxila logo">
+            </a>
+        </div>
+
+        <div class="headertitle">
+
+            <h1>University of Engineering and Technology, Taxila</h1>
+
+            <nav class="headerquicklinks" aria-label="University quick links">
+
+                <a
+                    href="http://erp.uettaxila.edu.pk/"
+                    target="_blank"
+                    rel="noopener noreferrer">
+                    ERP Application
+                </a>
+
+                <a
+                    href="https://aka.ms/devtoolsforteaching"
+                    target="_blank"
+                    rel="noopener noreferrer">
+                    Licensed Software
+                </a>
+
+                <a
+                    href="http://helpdesk.uettaxila.edu.pk/"
+                    target="_blank"
+                    rel="noopener noreferrer">
+                    Help Desk
+                </a>
+
+                <a
+                    href="https://portal.microsoftonline.com/default.aspx"
+                    target="_blank"
+                    rel="noopener noreferrer">
+                    Office 365 Email
+                </a>
+
+            </nav>
+        </div>
+
+    </header>
+
+    <!-- LOGIN FORM -->
+    <main class="login-section">
+
+        <section class="login-card" aria-labelledby="login-heading">
+
+            <h2 class="pageheading" id="login-heading">Login</h2>
+
+            <p class="login-subtitle">
+                University of Engineering and Technology, Taxila
+            </p>
+
+            <form
+                action="/Account/Login?ReturnUrl=%2fRegistrarOffice%2fPostsVacant"
+                method="post">
+
+                <!--
+                    For a real server-side login, include the valid
+                    anti-forgery token generated by the server.
+                -->
+
+                <div class="form-group">
+                    <label for="Email">Email</label>
+
+                    <input
+                        class="form-control"
+                        id="Email"
+                        name="Email"
+                        type="email"
+                        placeholder="Enter your email"
+                        autocomplete="username"
+                        required>
+                </div>
+
+                <div class="form-group">
+                    <label for="Password">Password</label>
+
+                    <input
+                        class="form-control"
+                        id="Password"
+                        name="Password"
+                        type="password"
+                        placeholder="Enter your password"
+                        autocomplete="current-password"
+                        required>
+                </div>
+
+                <div class="form-group">
+                    <button type="submit" class="login-button">
+                        Login
+                    </button>
+                </div>
+
+            </form>
+
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="uetfooter">
+
+        <div class="bottomfooter">
+            <ul>
+                <li>
+                    &copy; 2026 University of Engineering and Technology, Taxila.
+                </li>
+
+                <li>
+                    <a href="https://web.uettaxila.edu.pk/ContactUs/">
+                        Contact Us
+                    </a>
+                </li>
+            </ul>
+        </div>
+
+    </footer>
+
+</body>
+</html>

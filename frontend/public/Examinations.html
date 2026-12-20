@@ -1,0 +1,1217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Examinations | University of Engineering and Technology, Taxila</title>
+
+    <link rel="stylesheet" href="/cssuetauto/reset.css">
+    <link rel="stylesheet" href="/cssuetauto/style.css?s=11">
+    <link rel="stylesheet" href="/cssuetauto/uetautomated.css?s=6">
+    <link rel="stylesheet" href="/cssuetauto/font-awesome/css/font-awesome.min.css">
+    <!-- FIX: Font Awesome 4.7.0 from CDN so the social icons always load -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link rel="stylesheet" href="/cssuetauto/responsive-leyouts.css">
+    <link rel="stylesheet" href="/cssuetauto/animations/css/animations.min.css">
+    <link rel="stylesheet" href="/cssuetauto/mainmenu/stickytwo.css?s=2">
+    <link rel="stylesheet" href="/cssuetauto/mainmenu/bootstrap.min.css">
+    <link rel="stylesheet" href="/cssuetauto/mainmenu/demo.css?a=1">
+    <link rel="stylesheet" href="/cssuetauto/mainmenu/menu.css">
+    <link rel="stylesheet" href="/cssuetauto/slidepanel/slidepanel.css">
+    <link rel="stylesheet" href="/cssuetauto/carousel/flexslider.css">
+    <link rel="stylesheet" href="/cssuetauto/carousel/skin.css">
+    <link rel="stylesheet" href="/cssuetauto/lightbox/jquery.fancybox.css">
+
+    <link href="https://fonts.googleapis.com/css?family=Open+Sans:400,600,700|Raleway:400,600,700&display=swap"
+          rel="stylesheet">
+
+    <style>
+        :root {
+            --exam-navy: #0B2F4A;
+            --exam-dark-navy: #08253D;
+            --exam-teal: #247277;
+            --exam-gold: #C9A45D;
+            --exam-cream: #F7F4EC;
+            --exam-light-cream: #FBFAF6;
+            --exam-white: #FFFFFF;
+            --exam-text: #304353;
+            --exam-border: #DDD8CA;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            margin: 0;
+            background: var(--exam-light-cream) !important;
+            color: var(--exam-text);
+            font-family: "Open Sans", Arial, sans-serif;
+            font-size: 15px;
+            line-height: 1.7;
+        }
+
+        a {
+            transition: color 0.2s ease, background-color 0.2s ease;
+        }
+
+        /* ==================== HEADER ==================== */
+
+        .uetheader {
+            width: 100%;
+            padding: 18px 0;
+            background-color: var(--exam-navy);
+            background-image: url("images/bg/header.jpg");
+            background-repeat: no-repeat;
+            background-position: center;
+            background-size: cover;
+        }
+
+        .uetheader > .container {
+            width: 100%;
+            max-width: 1170px;
+        }
+
+        .header-main-row {
+            display: flex;
+            flex-wrap: nowrap;
+            align-items: center;
+        }
+
+        .header-logo-column {
+            display: flex;
+            flex: 0 0 16.666667%;
+            max-width: 16.666667%;
+            align-items: center;
+        }
+
+        .uetheader .navbar-brand {
+            display: inline-flex;
+            align-items: center;
+            float: none;
+            height: auto;
+            margin: 0;
+            padding: 8px 0;
+        }
+
+        .uetheader .navbar-brand img {
+            display: block;
+            width: auto;
+            max-width: 110px;
+            max-height: 110px;
+            height: auto;
+            object-fit: contain;
+        }
+
+        .header-right-column {
+            display: flex;
+            flex: 0 0 83.333333%;
+            max-width: 83.333333%;
+            flex-direction: column;
+            align-items: stretch;
+            min-width: 0;
+        }
+
+        /* University title stays LEFT-aligned */
+        .uetheader .headertitle {
+            width: 100%;
+            margin: 0 0 15px;
+            text-align: left;
+        }
+
+        .uetheader .headertitle h2 {
+            margin: 0;
+            color: var(--exam-white);
+            font-family: "Raleway", Arial, sans-serif;
+            font-size: 27px;
+            font-weight: 700;
+            line-height: 1.4;
+            text-align: left;
+        }
+
+        /* Quick links stay RIGHT-aligned */
+        .header-quick-links {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-end;
+            gap: 9px;
+            width: 100%;
+        }
+
+        .header-links-row {
+            display: flex;
+            flex-wrap: nowrap;
+            justify-content: flex-end;
+            align-items: center;
+            gap: 10px;
+            width: 100%;
+        }
+
+        .header-quick-links a {
+            display: inline-flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 36px;
+            padding: 7px 13px;
+            color: var(--exam-white) !important;
+            background: rgba(8, 37, 61, 0.45);
+            border: 1px solid rgba(255, 255, 255, 0.5);
+            border-radius: 4px;
+            font-size: 12px;
+            font-weight: 600;
+            line-height: 1.4;
+            text-align: center;
+            text-decoration: none;
+            white-space: nowrap;
+        }
+
+        .header-quick-links a:hover,
+        .header-quick-links a:focus {
+            color: var(--exam-white) !important;
+            background: var(--exam-teal);
+            border-color: var(--exam-gold);
+        }
+
+        /* ==================== MAIN NAVIGATION ==================== */
+
+        .menudiv {
+            padding: 0;
+            background: var(--exam-cream) !important;
+            border-top: 1px solid var(--exam-border);
+            border-bottom: 3px solid var(--exam-gold);
+        }
+
+        .menudiv .container,
+        .menudiv .navbar,
+        .menudiv .navbar-collapse {
+            background: var(--exam-cream) !important;
+        }
+
+        .menudiv .navbar {
+            min-height: 54px;
+            margin: 0;
+            border: none !important;
+            border-radius: 0;
+        }
+
+        .menudiv .navbar-collapse {
+            padding-right: 0;
+            padding-left: 0;
+        }
+
+        .menudiv .navbar-nav {
+            display: flex;
+            float: none;
+            flex-direction: row;
+            flex-wrap: nowrap;
+            justify-content: center;
+            align-items: stretch;
+            width: 100%;
+            margin: 0;
+            padding: 0;
+            list-style: none !important;
+        }
+
+        .menudiv .navbar-nav > li {
+            display: block;
+            float: none;
+            margin: 0;
+            padding: 0;
+            list-style: none !important;
+        }
+
+        .menudiv .navbar-nav > li::before,
+        .menudiv .navbar-nav > li::after {
+            display: none !important;
+            content: none !important;
+        }
+
+        .menudiv .navbar-nav > li > a {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 54px;
+            padding: 0 9px;
+            color: var(--exam-navy) !important;
+            background: transparent !important;
+            border-bottom: 3px solid transparent;
+            font-size: 12px;
+            font-weight: 600;
+            text-align: center;
+            text-decoration: none;
+            white-space: nowrap;
+        }
+
+        .menudiv .navbar-nav > li > a:hover,
+        .menudiv .navbar-nav > li > a:focus,
+        .menudiv .navbar-nav > li.active > a {
+            color: var(--exam-teal) !important;
+            background: rgba(36, 114, 119, 0.06) !important;
+            border-bottom-color: var(--exam-gold);
+        }
+
+        .menudiv .navbar-toggle {
+            float: right;
+            margin: 10px 0;
+            border: 1px solid var(--exam-navy);
+            border-radius: 4px;
+            background: transparent;
+        }
+
+        .menudiv .navbar-toggle .icon-bar {
+            background: var(--exam-navy);
+        }
+
+        /* Hide text but retain accessible button label */
+        .menudiv .navbar-toggle .sr-only {
+            display: none !important;
+        }
+
+        /* ==================== PAGE CONTENT ==================== */
+
+        .content_fullwidth {
+            padding: 32px 0 45px;
+            background: var(--exam-light-cream);
+        }
+
+        .exam-page-container {
+            width: 100%;
+            max-width: 1170px;
+            padding: 0 15px;
+            margin: 0 auto;
+        }
+
+        .page_title2 {
+            margin: 0 0 28px;
+            padding: 19px 25px;
+            background: var(--exam-navy);
+            border-left: 6px solid var(--exam-gold);
+            border-radius: 6px;
+            box-shadow: 0 4px 14px rgba(8, 37, 61, 0.09);
+        }
+
+        .page_title2 h3 {
+            margin: 0;
+            color: var(--exam-white);
+            font-family: "Raleway", Arial, sans-serif;
+            font-size: 29px;
+            font-weight: 700;
+            line-height: 1.35;
+        }
+
+        .exam-layout {
+            display: grid;
+            grid-template-columns: minmax(0, 2fr) minmax(250px, 0.95fr);
+            gap: 24px;
+            align-items: start;
+        }
+
+        .exam-main-cards,
+        .exam-sidebar {
+            display: grid;
+            gap: 20px;
+            min-width: 0;
+        }
+
+        .exam-card {
+            padding: 24px;
+            background: var(--exam-white);
+            border: 1px solid var(--exam-border);
+            border-top: 4px solid var(--exam-teal);
+            border-radius: 10px;
+            box-shadow: 0 5px 17px rgba(8, 37, 61, 0.055);
+        }
+
+        .exam-card h3,
+        .exam-values h3,
+        .exam-notice h3 {
+            margin: 0;
+            font-family: "Raleway", Arial, sans-serif;
+            font-size: 21px;
+            font-weight: 700;
+            line-height: 1.4;
+        }
+
+        .exam-card h3,
+        .exam-notice h3 {
+            color: var(--exam-navy);
+        }
+
+        .exam-card hr,
+        .exam-values hr,
+        .exam-notice hr {
+            margin: 13px 0 16px;
+            border: 0;
+            border-top: 1px solid var(--exam-border);
+        }
+
+        .exam-card p {
+            margin: 0;
+            color: var(--exam-text);
+            font-size: 15px;
+            line-height: 1.85;
+        }
+
+        .exam-objectives {
+            margin: 0;
+            padding-left: 23px;
+        }
+
+        .exam-objectives li {
+            list-style-type: disc;
+            padding: 5px 0 5px 2px;
+            color: var(--exam-text);
+            line-height: 1.7;
+        }
+
+        .exam-objectives li::marker {
+            color: var(--exam-teal);
+        }
+
+        /* ==================== OUR VALUES ==================== */
+
+        .exam-values {
+            padding: 24px;
+            background: var(--exam-navy);
+            border: 1px solid rgba(201, 164, 93, 0.55);
+            border-top: 4px solid var(--exam-gold);
+            border-radius: 10px;
+            box-shadow: 0 5px 17px rgba(8, 37, 61, 0.12);
+        }
+
+        .exam-values h3 {
+            color: var(--exam-white);
+        }
+
+        .exam-values hr {
+            border-top-color: rgba(255, 255, 255, 0.2);
+        }
+
+        .exam-values-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 8px 14px;
+        }
+
+        .exam-values ul {
+            margin: 0;
+            padding-left: 20px;
+        }
+
+        .exam-values li {
+            padding: 5px 0;
+            color: rgba(255, 255, 255, 0.92);
+            list-style-type: disc;
+            line-height: 1.6;
+        }
+
+        .exam-values li::marker {
+            color: var(--exam-gold);
+        }
+
+        /* ==================== NOTICE ==================== */
+
+        .exam-notice {
+            padding: 24px;
+            background: var(--exam-cream);
+            border: 1px solid rgba(201, 164, 93, 0.8);
+            border-left: 5px solid var(--exam-gold);
+            border-radius: 10px;
+        }
+
+        .exam-notice hr {
+            border-top-color: rgba(11, 47, 74, 0.16);
+        }
+
+        .exam-notice a {
+            display: inline-block;
+            color: var(--exam-teal);
+            font-size: 15px;
+            font-weight: 700;
+            line-height: 1.7;
+            text-decoration: none;
+            overflow-wrap: anywhere;
+        }
+
+        .exam-notice a:hover,
+        .exam-notice a:focus {
+            color: var(--exam-dark-navy);
+            text-decoration: underline;
+        }
+
+        /* ==================== FOOTER ==================== */
+
+        .uetfooter {
+            width: 100%;
+            margin: 0;
+            padding: 45px 0 20px;
+            color: var(--exam-white);
+            background: var(--exam-dark-navy);
+            border-top: 4px solid var(--exam-gold);
+        }
+
+        .uetfooter > .container:first-child {
+            width: 100%;
+            max-width: 1170px;
+            margin: 0 auto;
+            padding-right: 15px;
+            padding-left: 15px;
+        }
+
+        .uetfooter > .container:first-child > .row {
+            display: flex;
+            flex-direction: row;
+            flex-wrap: nowrap;
+            align-items: stretch;
+            margin-right: -15px;
+            margin-left: -15px;
+        }
+
+        .uetfooter .footer-contact-column,
+        .uetfooter .compact-footer-column,
+        .uetfooter .footer-social-column {
+            display: block;
+            float: none;
+            flex: 0 0 25%;
+            width: 25%;
+            max-width: 25%;
+            min-width: 0;
+            min-height: 190px;
+            margin: 0;
+            padding: 8px 22px 20px;
+            text-align: center;
+        }
+
+        .uetfooter .footerlinkitems,
+        .uetfooter .footer-social-column {
+            border-left: 1px solid rgba(255, 255, 255, 0.2);
+        }
+
+        .uetfooter .footer-contact-column h3,
+        .uetfooter .compact-footer-column h3,
+        .uetfooter .footer-social-column h3 {
+            display: block;
+            margin: 0 0 20px;
+            padding: 0 0 12px;
+            color: var(--exam-white);
+            font-family: "Raleway", Arial, sans-serif;
+            font-size: 19px;
+            font-weight: 700;
+            line-height: 1.4;
+            text-align: center;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.25);
+        }
+
+        .uetfooter .footer-contact-column address {
+            margin: 0;
+            color: rgba(255, 255, 255, 0.9);
+            font-size: 14px;
+            font-style: normal;
+            line-height: 2.1;
+            text-align: center;
+            overflow-wrap: anywhere;
+        }
+
+        .uetfooter .footer-contact-column a,
+        .uetfooter .footer-contact-column a:link,
+        .uetfooter .footer-contact-column a:visited {
+            color: var(--exam-white);
+            text-decoration: none;
+            overflow-wrap: anywhere;
+        }
+
+        .uetfooter .footer-contact-column a:hover {
+            color: var(--exam-gold);
+            text-decoration: underline;
+        }
+
+        .uetfooter .footerlinkitems ul {
+            display: block;
+            margin: 0 !important;
+            padding: 0 !important;
+            text-align: center;
+            list-style: none !important;
+        }
+
+        .uetfooter .footerlinkitems ul li {
+            display: block;
+            float: none;
+            margin: 0 0 12px !important;
+            padding: 0 !important;
+            font-size: 14px;
+            line-height: 1.8;
+            text-align: center;
+            list-style: none !important;
+        }
+
+        .uetfooter .footerlinkitems ul li::before,
+        .uetfooter .footerlinkitems ul li::after {
+            display: none !important;
+            content: none !important;
+        }
+
+        .uetfooter .footerlinkitems ul li a,
+        .uetfooter .footerlinkitems ul li a:link,
+        .uetfooter .footerlinkitems ul li a:visited {
+            display: inline-block;
+            color: rgba(255, 255, 255, 0.9);
+            text-decoration: none;
+            overflow-wrap: anywhere;
+        }
+
+        .uetfooter .footerlinkitems ul li a:hover {
+            color: var(--exam-gold);
+            text-decoration: underline;
+        }
+
+        /* Font Awesome 4 social icons from the original stylesheet */
+        .uetfooter .socialiconsmain {
+            display: flex !important;
+            flex-direction: row;
+            flex-wrap: wrap;
+            justify-content: center;
+            align-items: center;
+            gap: 12px;
+            margin: 0 !important;
+            padding: 5px 0 0 !important;
+            list-style: none !important;
+        }
+
+        .uetfooter .socialiconsmain li {
+            display: flex !important;
+            float: none;
+            align-items: center;
+            justify-content: center;
+            flex: 0 0 42px;
+            width: 42px;
+            height: 42px;
+            margin: 0 !important;
+            padding: 0 !important;
+            border: 1px solid rgba(255, 255, 255, 0.35);
+            border-radius: 5px;
+            list-style: none !important;
+            line-height: 1;
+        }
+
+        .uetfooter .socialiconsmain li a {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 100%;
+            height: 100%;
+            color: var(--exam-white) !important;
+            text-decoration: none;
+        }
+
+        .uetfooter .socialiconsmain li a:hover {
+            color: var(--exam-gold) !important;
+        }
+
+        .uetfooter .socialiconsmain li i {
+            display: inline-block;
+            font-family: FontAwesome;
+            font-size: 19px;
+            font-style: normal;
+            font-weight: normal;
+            line-height: 1;
+        }
+
+        .uetfooter > .container:last-child {
+            width: 100%;
+            max-width: 1170px;
+            margin: 15px auto 0;
+        }
+
+        .uetfooter .footer-copyright {
+            display: block;
+            float: none;
+            width: 100%;
+            margin: 0;
+            padding: 18px 15px 0 !important;
+            color: rgba(255, 255, 255, 0.8);
+            font-size: 13px;
+            line-height: 1.8;
+            text-align: center !important;
+            border-top: 1px solid rgba(255, 255, 255, 0.2);
+        }
+
+        /* ==================== RESPONSIVE ==================== */
+
+        @media (max-width: 1199px) {
+            .menudiv .navbar-nav > li > a {
+                padding-right: 7px;
+                padding-left: 7px;
+                font-size: 11px;
+            }
+
+            .header-quick-links a {
+                padding-right: 9px;
+                padding-left: 9px;
+            }
+        }
+
+        @media (max-width: 991px) {
+            .uetheader .headertitle h2 {
+                font-size: 22px;
+            }
+
+            .header-links-row {
+                gap: 6px;
+            }
+
+            .header-quick-links a {
+                padding: 7px 8px;
+                font-size: 11px;
+            }
+
+            .exam-layout {
+                grid-template-columns: minmax(0, 1.6fr) minmax(230px, 1fr);
+                gap: 18px;
+            }
+
+            .exam-card,
+            .exam-values,
+            .exam-notice {
+                padding: 20px;
+            }
+
+            .menudiv .navbar-nav {
+                flex-wrap: wrap;
+            }
+
+            .menudiv .navbar-nav > li > a {
+                min-height: 44px;
+                padding: 0 9px;
+            }
+
+            /* Two footer columns on tablet */
+            .uetfooter > .container:first-child > .row {
+                flex-wrap: wrap;
+            }
+
+            .uetfooter .footer-contact-column,
+            .uetfooter .compact-footer-column,
+            .uetfooter .footer-social-column {
+                flex: 0 0 50%;
+                width: 50%;
+                max-width: 50%;
+                min-height: 200px;
+                padding: 15px 25px 25px;
+            }
+
+            .uetfooter .footer-social-column,
+            .uetfooter .compact-footer-column:nth-child(3) {
+                border-left: none;
+            }
+        }
+
+        @media (max-width: 767px) {
+            .header-main-row {
+                flex-direction: column;
+                flex-wrap: wrap;
+                align-items: center;
+            }
+
+            .header-logo-column,
+            .header-right-column {
+                flex: 0 0 100%;
+                width: 100%;
+                max-width: 100%;
+            }
+
+            .header-logo-column {
+                justify-content: center;
+            }
+
+            .uetheader .headertitle {
+                margin: 10px 0 16px;
+                text-align: left;
+            }
+
+            .uetheader .headertitle h2 {
+                font-size: 21px;
+                text-align: left;
+            }
+
+            .header-right-column {
+                align-items: stretch;
+            }
+
+            .header-quick-links {
+                align-items: stretch;
+            }
+
+            .header-links-row {
+                display: grid;
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+                justify-content: stretch;
+                gap: 8px;
+            }
+
+            .header-quick-links a {
+                width: 100%;
+                min-height: 40px;
+                padding: 7px;
+                white-space: normal;
+                overflow-wrap: anywhere;
+            }
+
+            .menudiv .navbar-header {
+                min-height: 54px;
+            }
+
+            .menudiv .navbar-toggle {
+                margin-right: 0;
+            }
+
+            .menudiv .navbar-collapse {
+                padding-right: 0;
+                padding-left: 0;
+            }
+
+            .menudiv .navbar-nav {
+                display: block;
+                width: 100%;
+            }
+
+            .menudiv .navbar-nav > li {
+                display: block;
+                width: 100%;
+            }
+
+            .menudiv .navbar-nav > li > a {
+                display: flex;
+                justify-content: flex-start;
+                min-height: 45px;
+                padding: 10px 18px;
+                text-align: left;
+                white-space: normal;
+                border-bottom: 1px solid var(--exam-border);
+            }
+
+            .content_fullwidth {
+                padding: 24px 0 32px;
+            }
+
+            .page_title2 {
+                margin-bottom: 20px;
+                padding: 17px 19px;
+            }
+
+            .page_title2 h3 {
+                font-size: 24px;
+            }
+
+            .exam-layout {
+                grid-template-columns: 1fr;
+                gap: 18px;
+            }
+
+            .exam-main-cards,
+            .exam-sidebar {
+                gap: 16px;
+            }
+
+            .exam-card h3,
+            .exam-values h3,
+            .exam-notice h3 {
+                font-size: 20px;
+            }
+
+            /* One centered footer column per row on mobile */
+            .uetfooter {
+                padding-top: 30px;
+            }
+
+            .uetfooter > .container:first-child > .row {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .uetfooter .footer-contact-column,
+            .uetfooter .compact-footer-column,
+            .uetfooter .footer-social-column {
+                flex: 0 0 100%;
+                width: 100%;
+                max-width: 100%;
+                min-height: auto;
+                margin: 0;
+                padding: 25px 15px;
+                text-align: center;
+                border-left: none;
+                border-bottom: 1px solid rgba(255, 255, 255, 0.18);
+            }
+
+            .uetfooter .footer-contact-column h3,
+            .uetfooter .compact-footer-column h3,
+            .uetfooter .footer-social-column h3 {
+                margin-bottom: 18px;
+            }
+
+            .uetfooter .footerlinkitems ul li {
+                margin-bottom: 10px !important;
+            }
+
+            .uetfooter .footer-copyright {
+                padding-top: 18px !important;
+                text-align: center !important;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .exam-page-container {
+                padding-right: 12px;
+                padding-left: 12px;
+            }
+
+            .exam-values-grid {
+                grid-template-columns: 1fr 1fr;
+                gap: 5px;
+            }
+        }
+    </style>
+
+    <script src="/jsuetauto/universal/jquery.js"></script>
+    <script src="/jsuetauto/masterslider/jquery.easing.min.js"></script>
+    <script src="/jsuetauto/mainmenu/bootstrap.min.js"></script>
+    <script src="/jsuetauto/scrolltotop/totop.js"></script>
+    <script src="/jsuetauto/tabs/assets/js/responsive-tabs.min.js"></script>
+    <script src="/jsuetauto/accordion/custom.js"></script>
+</head>
+
+<body>
+
+    <!-- ==================== HEADER ==================== -->
+
+    <header class="uetheader">
+        <div class="container">
+            <div class="row header-main-row">
+
+                <!-- University Logo -->
+                <div class="col-sm-2 col-xs-12 header-logo-column">
+                    <a class="navbar-brand" href="https://web.uettaxila.edu.pk/">
+                        <img src="images/Logos/uettaxila_logo.png"
+                             alt="University of Engineering and Technology, Taxila">
+                    </a>
+                </div>
+
+                <!-- University Title and Quick Links -->
+                <div class="col-sm-10 col-xs-12 header-right-column">
+
+                    <div class="headertitle">
+                        <h2>University of Engineering and Technology, Taxila</h2>
+                    </div>
+
+                    <div class="header-quick-links">
+
+                        <div class="header-links-row">
+                            <a href="http://amsys.uettaxila.edu.pk/"
+                               target="_blank" rel="noopener noreferrer">AMSYS</a>
+
+                            <a href="http://erp.uettaxila.edu.pk/"
+                               target="_blank" rel="noopener noreferrer">ERP</a>
+
+                            <a href="https://aka.ms/devtoolsforteaching"
+                               target="_blank" rel="noopener noreferrer">Software</a>
+
+                            <a href="http://helpdesk.uettaxila.edu.pk/"
+                               target="_blank" rel="noopener noreferrer">Help</a>
+                        </div>
+
+                        <div class="header-links-row">
+                            <a href="https://outlook.office.com/mail/"
+                               target="_blank" rel="noopener noreferrer">Mail</a>
+
+                            <a href="https://web.uettaxila.edu.pk/ITservices"
+                               target="_blank" rel="noopener noreferrer">IT Services</a>
+
+                            <a href="Alumni/index.html">Alumni</a>
+
+                            <a href="https://library-koha.uettaxila.edu.pk:9016/"
+                               target="_blank" rel="noopener noreferrer">Library iPortal</a>
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </header>
+
+    <!-- ==================== MAIN NAVIGATION ==================== -->
+
+    <div class="menudiv">
+        <div class="container">
+            <nav class="navbar navbar-default" role="navigation">
+
+                <div class="navbar-header">
+                    <button type="button"
+                            class="navbar-toggle collapsed"
+                            data-toggle="collapse"
+                            data-target="#uetMainMenu"
+                            aria-label="Open navigation menu"
+                            aria-expanded="false">
+                        <span class="sr-only">Open navigation menu</span>
+                        <span class="icon-bar"></span>
+                        <span class="icon-bar"></span>
+                        <span class="icon-bar"></span>
+                    </button>
+                </div>
+
+                <div class="collapse navbar-collapse" id="uetMainMenu">
+                    <ul class="nav navbar-nav">
+
+                        <li>
+                            <a href="https://web.uettaxila.edu.pk/">Home</a>
+                        </li>
+
+                        <li>
+                            <a href="https://web.uettaxila.edu.pk/Examinations.aspx#">About</a>
+                        </li>
+
+                        <li>
+                            <a href="https://web.uettaxila.edu.pk/#">Admissions</a>
+                        </li>
+
+                        <li>
+                            <a href="https://web.uettaxila.edu.pk/Examinations.aspx#">Academics</a>
+                        </li>
+
+                        <li>
+                            <a href="https://web.uettaxila.edu.pk/Examinations.aspx#">Research</a>
+                        </li>
+
+                        <li>
+                            <a href="https://web.uettaxila.edu.pk/Examinations.aspx#">Students</a>
+                        </li>
+
+                        <li>
+                            <a href="https://web.uettaxila.edu.pk/Examinations.aspx#">Advertisements</a>
+                        </li>
+
+                        <li>
+                            <a href="https://web.uettaxila.edu.pk/Examinations.aspx#">Projects</a>
+                        </li>
+
+                        <li>
+                            <a href="https://web.uettaxila.edu.pk/Examinations.aspx#">Main Sites</a>
+                        </li>
+
+                        <li class="active">
+                            <a href="Examinations.html" aria-current="page">Examinations</a>
+                        </li>
+
+                        <li>
+                            <a href="https://web.uettaxila.edu.pk/Examinations.aspx#">Contact</a>
+                        </li>
+
+                        <li>
+                            <a href="https://web.uettaxila.edu.pk/RTI">RTI</a>
+                        </li>
+
+                        <li>
+                            <a href="https://web.uettaxila.edu.pk/Home/Downloads">Downloads</a>
+                        </li>
+
+                    </ul>
+                </div>
+            </nav>
+        </div>
+    </div>
+
+    <!-- ==================== EXAMINATIONS CONTENT ==================== -->
+
+    <main class="content_fullwidth">
+        <div class="exam-page-container">
+
+            <div class="page_title2">
+                <h3>Examinations</h3>
+            </div>
+
+            <div class="exam-layout">
+
+                <!-- Main Content -->
+                <div class="exam-main-cards">
+
+                    <section class="exam-card">
+                        <h3>Vision</h3>
+                        <hr>
+                        <p>
+                            To provide excellence in academic credentials and examination related services.
+                        </p>
+                    </section>
+
+                    <section class="exam-card">
+                        <h3>Mission</h3>
+                        <hr>
+                        <p>
+                            To meet the requirements of HEC and PEC up to the level of satisfaction with accuracy,
+                            transparency and confidentiality within desired time.
+                        </p>
+                    </section>
+
+                    <section class="exam-card">
+                        <h3>Objectives</h3>
+                        <hr>
+                        <ul class="exam-objectives">
+                            <li>To implement reliable and credible examination system</li>
+                            <li>To establish error free examination system</li>
+                            <li>To maintain high level quality standards</li>
+                            <li>To make the announcements of results automated and Create user friendly environment</li>
+                        </ul>
+                    </section>
+
+                </div>
+
+                <!-- Sidebar -->
+                <aside class="exam-sidebar">
+
+                    <section class="exam-values">
+                        <h3>Our Values:</h3>
+                        <hr>
+
+                        <div class="exam-values-grid">
+                            <ul>
+                                <li>Impartiality</li>
+                                <li>Integrity</li>
+                                <li>Accuracy</li>
+                            </ul>
+
+                            <ul>
+                                <li>Transparency</li>
+                                <li>Credibility</li>
+                                <li>Secrecy</li>
+                            </ul>
+                        </div>
+                    </section>
+
+                    <section class="exam-notice">
+                        <h3>Notice:</h3>
+                        <hr>
+
+                        <a href="/PageContents/Examinations/examination_degree_notice.jpg"
+                           target="_blank"
+                           rel="noopener noreferrer">
+                            Notice to Receive Degrees
+                        </a>
+                    </section>
+
+                </aside>
+            </div>
+        </div>
+    </main>
+
+    <!-- ==================== FOOTER ==================== -->
+
+    <footer class="uetfooter">
+
+        <div class="container">
+            <div class="row">
+
+                <!-- Contact Us -->
+                <div class="col-lg-3 col-md-3 col-sm-6 col-xs-12 footer-contact-column">
+                    <h3>Contact Us</h3>
+                    <address>
+                        Deputy Director (Alumni)<br>
+                        Email:
+                        <a href="../cdn-cgi/l/email-protection"
+                           class="__cf_email__"
+                           data-cfemail="7b1a170e1615123b0e1e0f0f1a0312171a551e1f0e550b10">[email&#160;protected]</a><br>
+                        Phone: +92-51-9047-444
+                    </address>
+                </div>
+
+                <!-- Quick Links -->
+                <div class="col-lg-3 col-md-3 col-sm-6 col-xs-12 footerlinkitems compact-footer-column">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li>
+                            <a href="Convocations/Convocations.html">Convocations</a>
+                        </li>
+                        <li><a href="Examinations.html">Examinations</a></li>
+                        <li><a href="PostVacancy.html">Posts Vacant</a></li>
+                    </ul>
+                </div>
+
+                <!-- External Links -->
+                <div class="col-lg-3 col-md-3 col-sm-6 col-xs-12 footerlinkitems compact-footer-column">
+                    <h3>External Links</h3>
+                    <ul>
+                        <li>
+                            <a href="https://hec.gov.pk/english/Pages/Home.aspx"
+                               target="_blank" rel="noopener noreferrer">HEC</a>
+                        </li>
+                        <li>
+                            <a href="https://www.pec.org.pk/"
+                               target="_blank" rel="noopener noreferrer">PEC</a>
+                        </li>
+                        <li>
+                            <a href="https://www.peef.org.pk/"
+                               target="_blank" rel="noopener noreferrer">PEEF</a>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Official Social Media -->
+                <div class="col-lg-3 col-md-3 col-sm-6 col-xs-12 footer-social-column">
+                    <h3>Connect with Us</h3>
+                    <ul class="socialiconsmain">
+                        <li style="background-color:#3b5999;">
+                            <a href="https://www.facebook.com/profile.php?id=61554737883281"
+                               target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+                                <i class="fa fa-facebook"></i>
+                            </a>
+                        </li>
+                        <li style="background-color:#0a66c2;">
+                            <a href="https://www.linkedin.com/company/uettaxilaofficial/"
+                               target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+                                <i class="fa fa-linkedin"></i>
+                            </a>
+                        </li>
+                        <li style="background-color:#517fa4;">
+                            <a href="https://www.instagram.com/uettaxilaofficial"
+                               target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+                                <i class="fa fa-instagram"></i>
+                            </a>
+                        </li>
+                        <li style="background-color:#000;">
+                            <a href="https://x.com/uettofficial"
+                               target="_blank" rel="noopener noreferrer" aria-label="X">
+                                <i class="fa fa-twitter"></i>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- Copyright -->
+        <div class="container">
+            <div class="row center footer-copyright">
+                © 2026 University of Engineering and Technology, Taxila.
+            </div>
+        </div>
+
+    </footer>
+
+    <!-- ==================== SCRIPTS ==================== -->
+
+    <script>
+        $(document).ready(function () {
+            if ($("#licertification").length) {
+                $("#licertification").show();
+            }
+        });
+    </script>
+
+    <script src="/cdn-cgi/scripts/7d0fa10a/cloudflare-static/rocket-loader.min.js"
+            data-cf-settings="92190cdf8fe2a2b87c20aad0-|49"
+            defer></script>
+
+</body>
+</html>

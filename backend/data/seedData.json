@@ -1,0 +1,1329 @@
+{
+  "home": {
+    "slides": [
+      {
+        "image": "/images/Alumni/MainSlider/Homecoming-Week-Poster-Alumni-2026.jpg",
+        "alt": "Alumni Reunion 2026",
+        "title": "Alumni Reunion 2026",
+        "link": "#",
+        "linkTitle": "Alumni Reunion 2026"
+      },
+      {
+        "image": "/images/Alumni/MainSlider/All-Deans-Chairman-Meeting-Worthy-Vice-Chancellor-and-President-Alumni-Association-for-Alumni-Reunion-Planning.jpg",
+        "alt": "All deans, chairman's meeting with Worthy Vice Chancellor and President alumni Association on 23.1.2026 for alumni reunion planning",
+        "title": "All deans, chairman 's meeting with Worthy Vice Chancellor and President alumni Association on 23.1.2026 for alumni reunion planning",
+        "link": "https://web.uettaxila.edu.pk/NewsDetails/All-deans,-chairman's-meeting-with-Worthy-Vice-Chancellor-and-President-alumni-Association-on-23.1.2026-for-alumni-reunion-planning",
+        "linkTitle": "All deans, chairman's meeting with Worthy Vice Chancellor and President alumni Association on 23.1.2026 for alumni reunion planning"
+      },
+      {
+        "image": "/images/Alumni/MainSlider/Alumni-Association-UET-Taxila-Hosts-Iftar-Dinner-for-Hostel-Students.jpg",
+        "alt": "Alumni Association UET Taxila Hosts Iftar Dinner for Hostel Students",
+        "title": "Alumni Association UET Taxila Hosts Iftar Dinner for Hostel Students",
+        "link": "https://web.uettaxila.edu.pk/EventDetails/Alumni-Association-UET-Taxila-Hosts-Iftar-Dinner-for-Hostel-Students",
+        "linkTitle": "Alumni Association UET Taxila Hosts Iftar Dinner for Hostel Students"
+      },
+      {
+        "image": "/images/Alumni/MainSlider/Golden-Jubilee-Celebrations-of-UET-Taxila.jpg",
+        "alt": "Golden Jubilee Celebrations of UET Taxila",
+        "title": "Golden Jubilee Celebrations of UET Taxila",
+        "link": "https://web.uettaxila.edu.pk/Golden-Jubilee-Celebrations-Of-UET-Taxila",
+        "linkTitle": "Golden Jubilee Celebrations of UET Taxila"
+      },
+      {
+        "image": "/images/Alumni/MainSlider/3rd-meeting-of-Alumni-Association-Executive-Committee.jpg",
+        "alt": "3rd meeting of Alumni Association Executive Committee",
+        "title": "3rd meeting of Alumni Association Executive Committee",
+        "link": "",
+        "linkTitle": ""
+      },
+      {
+        "image": "/images/Alumni/MainSlider/3rd-Alumni-Reunion-Collage.jpg",
+        "alt": "3rd Alumni Reunion",
+        "title": "3rd Alumni Reunion",
+        "link": "",
+        "linkTitle": ""
+      },
+      {
+        "image": "/images/Alumni/MainSlider/6th-Alumni-Reunion-Collage.jpg",
+        "alt": "6th Alumni Reunion",
+        "title": "6th Alumni Reunion",
+        "link": "",
+        "linkTitle": ""
+      },
+      {
+        "image": "/images/Alumni/MainSlider/7th-Alumni-Reunion-Collage.jpg",
+        "alt": "7th Alumni Reunion",
+        "title": "7th Alumni Reunion",
+        "link": "",
+        "linkTitle": ""
+      },
+      {
+        "image": "/images/Alumni/MainSlider/Visit-of-Overseas-Alumni.jpg",
+        "alt": "Visit of Overseas Alumni",
+        "title": "Visit of Overseas Alumni",
+        "link": "",
+        "linkTitle": ""
+      }
+    ],
+    "history": {
+      "heading": "History",
+      "intro": "The Alumni Association of UET Taxila is a dynamic link between UET Taxila graduates and University. The Alumni Association's mission is \"To encourage, in partnership with the University, a lifelong relationship between alumni association and their university\".",
+      "paragraphs": [
+        "The Association, a separate society being established under the society Act , makes its home at UET Taxila campus.",
+        "On behalf of the Alumni Association, Alumni staff will work to deliver quality events, services, and communications aimed to stimulate interest, cultivate involvement in the prosperity of the university, and inspire feelings of loyalty and pride among Alumni and current students.",
+        "It is independent organization being established under the societies act and its council will be elected as per procedure of society act. The Association can serve you in several ways.",
+        "We keep you up-to-date with and connected to the University of Engineering Taxila wherever you live through this website. Alumni will publish online magazine which will be circulated free of charge to all Alumni members."
+      ]
+    },
+    "reunionsHeading": "Alumni Reunions",
+    "featuredEventSlugs": [
+      "7th-Alumni-Reunion",
+      "6th-Alumni-Reunion",
+      "5th-Alumni-Reunion"
+    ],
+    "viewAllText": "View All",
+    "statistics": {
+      "heading": "Statistics",
+      "intro": "Alumni Assocation is Aiming to Promote a strong relationship between the alumni and the university. Strengthening bonds of fellowship and cooperation between the alumni & Fostering the sense of loyalty among the alumni towards their university",
+      "items": [
+        {
+          "number": "13000 +",
+          "label": "Active Alumni Profiles"
+        },
+        {
+          "number": "29",
+          "label": "Countries"
+        },
+        {
+          "number": "20",
+          "label": "Industrial Sectors"
+        },
+        {
+          "number": "05",
+          "label": "Alumni Association Regional Chapters"
+        }
+      ]
+    },
+    "donations": {
+      "heading": "Donations",
+      "intro": "Alumni Association UET Taxila has an official bank account. All kind of donations and financial support can be deposited in it.",
+      "details": [
+        "Bank: HBL UET Taxila",
+        "Account No: 19157900193503",
+        "Title of account: ALUMNI ASSOCIATION UET TAXILA"
+      ]
+    },
+    "disclaimer": "Disclaimer: This Page is Under Development. The Information on it is just for testing purposes."
+  },
+  "about": {
+    "pageTitle": "About the Alumni Association",
+    "sections": [
+      {
+        "heading": "Introduction",
+        "className": "",
+        "paragraphs": [
+          "The UET Taxila Alumni Association (UAA) was established in 2006 by Prof. Dr. M.A. Kamal with the aim of strengthening the relationship between UET Taxila and its graduates. The Association provides a common platform for alumni to share their experiences, exchange ideas and contribute to the development of their university.",
+          "The Association seeks to maintain effective communication among graduates and between alumni and the University. Its website provides information about alumni events and activities and helps graduates remain connected with their institution."
+        ],
+        "items": []
+      },
+      {
+        "heading": "Role and Activities",
+        "className": "",
+        "paragraphs": [
+          "UAA encourages experienced graduates to share their professional knowledge with current students and recent graduates. In collaboration with the Placement Office, the Association supports activities such as seminars, career guidance and job-related events.",
+          "These activities provide opportunities for students to learn from alumni experiences, develop professional connections and gain a better understanding of their future careers."
+        ],
+        "items": []
+      },
+      {
+        "heading": "Vision and Mission",
+        "className": "",
+        "paragraphs": [
+          "The Association aims to build a strong and active alumni community that contributes to the academic, professional and institutional development of UET Taxila. By bringing together graduates from different fields, it promotes cooperation, knowledge sharing and lasting relationships with the University."
+        ],
+        "items": []
+      },
+      {
+        "heading": "Objectives of the Association",
+        "className": "objectives-heading",
+        "paragraphs": [
+          "The main objectives of the UET Taxila Alumni Association are:"
+        ],
+        "items": [
+          "Promote strong and lasting relationships between UET Taxila and its alumni.",
+          "Support the University's academic, administrative, cultural and extracurricular development.",
+          "Maintain an effective alumni database and keep its records up to date.",
+          "Generate financial resources to support the University and its programs."
+        ]
+      },
+      {
+        "heading": "Alumni and the University",
+        "className": "",
+        "paragraphs": [
+          "Graduates remain an important part of the UET Taxila community. Through reunions, university events and professional engagement, the Alumni Association encourages graduates to maintain their connection with the institution and contribute to its continued progress."
+        ],
+        "items": []
+      }
+    ]
+  },
+  "events": [
+    {
+      "title": "Alumni Association UET Taxila Hosts Iftar Dinner for Hostel Students",
+      "slug": "Alumni-Association-UET-Taxila-Hosts-Iftar-Dinner-for-Hostel-Students",
+      "eventDate": "2025-03-16",
+      "location": "MP Hall and Fatima Hall, UET Taxila",
+      "category": "Alumni",
+      "coverImage": "/Events/2025/Alumni/Alumni-Association-UET-Taxila-Hosts-Iftar-Dinner-for-Hostel-Students/Alumni-Association-UET-Taxila-Hosts-Iftar-Dinner-for-Hostel-Students.jpg",
+      "detailsHeading": "Alumni Association UET Taxila Hosts Iftar Dinner for Hostel Students",
+      "detailsHeadingClass": "event-card-title",
+      "content": [
+        {
+          "type": "summary",
+          "items": [
+            {
+              "label": "EVENT DATE",
+              "value": "March 16, 2025"
+            },
+            {
+              "label": "VENUE",
+              "value": "MP Hall and Fatima Hall, UET Taxila"
+            },
+            {
+              "label": "ATTENDANCE",
+              "value": "Over 600 students"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The Alumni Association of the University of Engineering and Technology (UET) Taxila organized a memorable Iftar dinner on March 16, 2025, for hostel students. The event aimed to create lasting memories for final-semester students while encouraging them to stay connected with their alma mater after graduation."
+        },
+        {
+          "type": "subheading",
+          "className": "",
+          "text": "Event Highlights"
+        },
+        {
+          "type": "paragraph",
+          "text": "The gathering welcomed over 600 male and female students at MP Hall and Fatima Hall on the university campus. The Vice Chancellor and Registrar also attended the event, joining students and members of the university community to celebrate the spirit of Ramadan."
+        },
+        {
+          "type": "subheading",
+          "className": "",
+          "text": "Distinguished Guests and Organizers"
+        },
+        {
+          "type": "paragraph",
+          "text": "The event was hosted by key members of the Executive Management of the Alumni Association, including Prof. Dr. Mumtaz Ahmad Kamal, Prof. Dr. Riffat Asim Pasha, Prof. Dr. Adnan Habib, and Engr. Musaib Qureshi. Chairpersons of academic and administrative departments also attended the gathering."
+        },
+        {
+          "type": "subheading",
+          "className": "",
+          "text": "A Message of Giving Back"
+        },
+        {
+          "type": "paragraph",
+          "text": "In his address, the President of the Alumni Association, Prof. Dr. Mumtaz Ahmad Kamal, emphasized the importance of giving back to the university. He encouraged students to contribute to the institution's development and actively participate in Alumni Association activities."
+        },
+        {
+          "type": "paragraph",
+          "text": "Prof. Dr. Kamal also acknowledged the university administration's efforts in providing land for the construction of an Alumni Center. The center is envisioned as a lasting symbol of alumni affection for their alma mater and a place that strengthens connections between graduates and the university."
+        },
+        {
+          "type": "subheading",
+          "className": "",
+          "text": "Strengthening Alumni Connections"
+        },
+        {
+          "type": "paragraph",
+          "text": "The Iftar dinner provided an opportunity for students, alumni, and university officials to come together during Ramadan. The event reinforced the values of community, continued engagement, and giving back to the institution that shaped the academic and professional journeys of its graduates."
+        }
+      ],
+      "galleryHeading": "Event Gallery",
+      "galleryHeadingTag": "h3",
+      "gallerySubheading": "Moments from the Alumni Association Iftar Dinner",
+      "galleryItemClass": "",
+      "galleryImages": [
+        {
+          "thumbnail": "/Events/2025/Alumni/Alumni-Association-UET-Taxila-Hosts-Iftar-Dinner-for-Hostel-Students/thumbnails/01.jpg",
+          "fullImage": "/Events/2025/Alumni/Alumni-Association-UET-Taxila-Hosts-Iftar-Dinner-for-Hostel-Students/images/01.jpg",
+          "alt": "Alumni Association Iftar Dinner - Photo 1"
+        },
+        {
+          "thumbnail": "/Events/2025/Alumni/Alumni-Association-UET-Taxila-Hosts-Iftar-Dinner-for-Hostel-Students/thumbnails/02.jpg",
+          "fullImage": "/Events/2025/Alumni/Alumni-Association-UET-Taxila-Hosts-Iftar-Dinner-for-Hostel-Students/images/02.jpg",
+          "alt": "Alumni Association Iftar Dinner - Photo 2"
+        },
+        {
+          "thumbnail": "/Events/2025/Alumni/Alumni-Association-UET-Taxila-Hosts-Iftar-Dinner-for-Hostel-Students/thumbnails/03.jpg",
+          "fullImage": "/Events/2025/Alumni/Alumni-Association-UET-Taxila-Hosts-Iftar-Dinner-for-Hostel-Students/images/03.jpg",
+          "alt": "Alumni Association Iftar Dinner - Photo 3"
+        },
+        {
+          "thumbnail": "/Events/2025/Alumni/Alumni-Association-UET-Taxila-Hosts-Iftar-Dinner-for-Hostel-Students/thumbnails/04.jpg",
+          "fullImage": "/Events/2025/Alumni/Alumni-Association-UET-Taxila-Hosts-Iftar-Dinner-for-Hostel-Students/images/04.jpg",
+          "alt": "Alumni Association Iftar Dinner - Photo 4"
+        },
+        {
+          "thumbnail": "/Events/2025/Alumni/Alumni-Association-UET-Taxila-Hosts-Iftar-Dinner-for-Hostel-Students/thumbnails/05.jpg",
+          "fullImage": "/Events/2025/Alumni/Alumni-Association-UET-Taxila-Hosts-Iftar-Dinner-for-Hostel-Students/images/05.jpg",
+          "alt": "Alumni Association Iftar Dinner - Photo 5"
+        },
+        {
+          "thumbnail": "/Events/2025/Alumni/Alumni-Association-UET-Taxila-Hosts-Iftar-Dinner-for-Hostel-Students/thumbnails/06.jpg",
+          "fullImage": "/Events/2025/Alumni/Alumni-Association-UET-Taxila-Hosts-Iftar-Dinner-for-Hostel-Students/images/06.jpg",
+          "alt": "Alumni Association Iftar Dinner - Photo 6"
+        },
+        {
+          "thumbnail": "/Events/2025/Alumni/Alumni-Association-UET-Taxila-Hosts-Iftar-Dinner-for-Hostel-Students/thumbnails/08.jpg",
+          "fullImage": "/Events/2025/Alumni/Alumni-Association-UET-Taxila-Hosts-Iftar-Dinner-for-Hostel-Students/images/08.jpg",
+          "alt": "Alumni Association Iftar Dinner - Photo 8"
+        }
+      ]
+    },
+    {
+      "title": "3rd meeting of Alumni Association Executive Committee",
+      "slug": "3rd-meeting-of-Alumni-Association-Executive-Committee",
+      "eventDate": "2024-11-20",
+      "location": "",
+      "category": "Alumni",
+      "coverImage": "/Events/2024/Alumni/3rd-meeting-of-Alumni-Association-Executive-Committee/3rd-meeting-of-Alumni-Association-Executive-Committee.jpg",
+      "detailsHeading": "3rd Meeting of Alumni Association Executive Committee",
+      "detailsHeadingClass": "event-card-title",
+      "content": [
+        {
+          "type": "highlight",
+          "label": "Alumni Association | UET Taxila",
+          "text": "A gathering focused on alumni engagement, institutional development, and strengthening the relationship between graduates and their university."
+        },
+        {
+          "type": "paragraph",
+          "text": "The 3rd meeting of the Alumni Association Executive Committee brought together members to discuss matters related to the association's activities, future plans, and continued engagement with the University of Engineering and Technology, Taxila."
+        },
+        {
+          "type": "subheading",
+          "className": "",
+          "text": "Discussion and Collaboration"
+        },
+        {
+          "type": "paragraph",
+          "text": "Executive committee meetings provide an opportunity for members to exchange ideas, review ongoing initiatives, and discuss ways to strengthen the alumni community. Such discussions help maintain communication between graduates and the university while encouraging cooperation on matters of mutual interest."
+        },
+        {
+          "type": "subheading",
+          "className": "",
+          "text": "Strengthening Alumni Connections"
+        },
+        {
+          "type": "paragraph",
+          "text": "The Alumni Association plays an important role in maintaining lasting connections between UET Taxila and its graduates. Through continued communication, collaborative activities, and alumni participation, the association can help foster a strong sense of belonging and support the university's development."
+        },
+        {
+          "type": "subheading",
+          "className": "",
+          "text": "Looking Ahead"
+        },
+        {
+          "type": "paragraph",
+          "text": "The meeting reflects the importance of collective planning and active participation in alumni affairs. Continued collaboration between committee members and the university community can help build meaningful opportunities for networking, engagement, and institutional progress."
+        },
+        {
+          "type": "paragraph",
+          "text": "The photographs below capture moments from the meeting and provide a visual record of the Alumni Association's activities at UET Taxila."
+        }
+      ],
+      "galleryHeading": "Meeting Gallery",
+      "galleryHeadingTag": "h3",
+      "gallerySubheading": "Highlights from the 3rd Alumni Association Executive Committee Meeting",
+      "galleryItemClass": "",
+      "galleryImages": [
+        {
+          "thumbnail": "/Events/2024/Alumni/3rd-meeting-of-Alumni-Association-Executive-Committee/thumbnails/01.jpg",
+          "fullImage": "",
+          "alt": "Executive Committee Meeting - Photo 1"
+        },
+        {
+          "thumbnail": "/Events/2024/Alumni/3rd-meeting-of-Alumni-Association-Executive-Committee/thumbnails/02.jpg",
+          "fullImage": "",
+          "alt": "Executive Committee Meeting - Photo 2"
+        },
+        {
+          "thumbnail": "/Events/2024/Alumni/3rd-meeting-of-Alumni-Association-Executive-Committee/thumbnails/03.jpg",
+          "fullImage": "",
+          "alt": "Executive Committee Meeting - Photo 3"
+        },
+        {
+          "thumbnail": "/Events/2024/Alumni/3rd-meeting-of-Alumni-Association-Executive-Committee/thumbnails/04.jpg",
+          "fullImage": "",
+          "alt": "Executive Committee Meeting - Photo 4"
+        },
+        {
+          "thumbnail": "/Events/2024/Alumni/3rd-meeting-of-Alumni-Association-Executive-Committee/thumbnails/05.jpg",
+          "fullImage": "",
+          "alt": "Executive Committee Meeting - Photo 5"
+        },
+        {
+          "thumbnail": "/Events/2024/Alumni/3rd-meeting-of-Alumni-Association-Executive-Committee/thumbnails/06.jpg",
+          "fullImage": "",
+          "alt": "Executive Committee Meeting - Photo 6"
+        },
+        {
+          "thumbnail": "/Events/2024/Alumni/3rd-meeting-of-Alumni-Association-Executive-Committee/thumbnails/07.jpg",
+          "fullImage": "",
+          "alt": "Executive Committee Meeting - Photo 7"
+        },
+        {
+          "thumbnail": "/Events/2024/Alumni/3rd-meeting-of-Alumni-Association-Executive-Committee/thumbnails/08.jpg",
+          "fullImage": "",
+          "alt": "Executive Committee Meeting - Photo 8"
+        },
+        {
+          "thumbnail": "/Events/2024/Alumni/3rd-meeting-of-Alumni-Association-Executive-Committee/thumbnails/09.jpg",
+          "fullImage": "",
+          "alt": "Executive Committee Meeting - Photo 9"
+        },
+        {
+          "thumbnail": "/Events/2024/Alumni/3rd-meeting-of-Alumni-Association-Executive-Committee/thumbnails/10.jpg",
+          "fullImage": "",
+          "alt": "Executive Committee Meeting - Photo 10"
+        },
+        {
+          "thumbnail": "/Events/2024/Alumni/3rd-meeting-of-Alumni-Association-Executive-Committee/thumbnails/11.jpg",
+          "fullImage": "",
+          "alt": "Executive Committee Meeting - Photo 11"
+        },
+        {
+          "thumbnail": "/Events/2024/Alumni/3rd-meeting-of-Alumni-Association-Executive-Committee/thumbnails/12.jpg",
+          "fullImage": "",
+          "alt": "Executive Committee Meeting - Photo 12"
+        }
+      ]
+    },
+    {
+      "title": "Delegation of 1st batch of Civil Alumni visited UET Taxila",
+      "slug": "Delegation-of-1st-batch-of-Civil-Alumni-visited-UET-Taxila",
+      "eventDate": "2023-12-09",
+      "location": "",
+      "category": "Alumni",
+      "coverImage": "/Events/2023/Alumni/Delegation-of-1st-batch-of-Civil-Alumni-visited-UET-Taxila/Delegation-of-1st-batch-of-Civil-Alumni-visited-UET-Taxila.jpg",
+      "detailsHeading": "Delegation of 1st Batch of Civil Alumni Visited UET Taxila",
+      "detailsHeadingClass": "event-main-title",
+      "content": [
+        {
+          "type": "label",
+          "text": "Alumni Visit | December 9, 2023"
+        },
+        {
+          "type": "subheading",
+          "className": "",
+          "text": "Reconnecting with Our Alma Mater"
+        },
+        {
+          "type": "paragraph",
+          "text": "UET Taxila welcomed a delegation of approximately 20–25 alumni from the first batch of Civil Engineering graduates, including overseas members. The delegation was accompanied by the President of the Alumni Association, Prof. Dr. Mumtaz Ahmed Kamal."
+        },
+        {
+          "type": "paragraph",
+          "text": "The visit was hosted by the Honorable Vice Chancellor of UET Taxila and arranged by the Alumni Office. During their visit, the alumni revisited their department and had the opportunity to reconnect with the university and memories of their student days."
+        },
+        {
+          "type": "paragraph",
+          "text": "The gathering also included a dinner at Q-Hall and a visit to the proposed site for the construction of the Alumni Office. The delegates expressed their willingness to support the university in its future needs, reflecting the continued connection between alumni and their alma mater."
+        }
+      ],
+      "galleryHeading": "Event Highlights",
+      "galleryHeadingTag": "h4",
+      "gallerySubheading": "A glimpse of the alumni delegation's visit to UET Taxila. Click any photograph to view it in full size.",
+      "galleryItemClass": "",
+      "galleryImages": [
+        {
+          "thumbnail": "/Events/2023/Alumni/Delegation-of-1st-batch-of-Civil-Alumni-visited-UET-Taxila/thumbnails/01.jpg",
+          "fullImage": "",
+          "alt": "Civil alumni delegation visit photograph 1"
+        },
+        {
+          "thumbnail": "/Events/2023/Alumni/Delegation-of-1st-batch-of-Civil-Alumni-visited-UET-Taxila/thumbnails/02.jpg",
+          "fullImage": "",
+          "alt": "Civil alumni delegation visit photograph 2"
+        },
+        {
+          "thumbnail": "/Events/2023/Alumni/Delegation-of-1st-batch-of-Civil-Alumni-visited-UET-Taxila/thumbnails/03.jpg",
+          "fullImage": "",
+          "alt": "Civil alumni delegation visit photograph 3"
+        },
+        {
+          "thumbnail": "/Events/2023/Alumni/Delegation-of-1st-batch-of-Civil-Alumni-visited-UET-Taxila/thumbnails/04.jpg",
+          "fullImage": "",
+          "alt": "Civil alumni delegation visit photograph 4"
+        }
+      ]
+    },
+    {
+      "title": "7th Alumni Reunion",
+      "slug": "7th-Alumni-Reunion",
+      "eventDate": "2023-02-23",
+      "location": "",
+      "category": "Alumni",
+      "coverImage": "/Events/2023/Alumni/7th-Alumni-Reunion/7th-Alumni-Reunion.jpg",
+      "detailsHeading": "About The 7th Alumni Reunion",
+      "detailsHeadingClass": "event-card-title",
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "The 7th Alumni Reunion of the University of Engineering and Technology, Taxila brought together alumni, faculty members, and distinguished guests to celebrate their shared connection with the university."
+        },
+        {
+          "type": "paragraph",
+          "text": "The reunion provided an opportunity for graduates to reconnect with their former classmates, meet faculty members, and share their experiences and achievements. The event also highlighted the strong relationship between UET Taxila and its alumni community."
+        },
+        {
+          "type": "paragraph",
+          "text": "The gathering was filled with memorable moments, meaningful interactions, and celebrations, creating an enjoyable experience for everyone who attended."
+        }
+      ],
+      "galleryHeading": "Event Gallery",
+      "galleryHeadingTag": "h3",
+      "gallerySubheading": "A collection of memorable moments from the 7th Alumni Reunion. Click any image to view it in full size.",
+      "galleryItemClass": "col-md-3 col-sm-6 col-xs-12",
+      "galleryImages": [
+        {
+          "thumbnail": "/Events/2023/Alumni/7th-Alumni-Reunion/thumbnails/01.jpg",
+          "fullImage": "",
+          "alt": "7th Alumni Reunion - Image 01"
+        },
+        {
+          "thumbnail": "/Events/2023/Alumni/7th-Alumni-Reunion/thumbnails/02.jpg",
+          "fullImage": "",
+          "alt": "7th Alumni Reunion - Image 02"
+        },
+        {
+          "thumbnail": "/Events/2023/Alumni/7th-Alumni-Reunion/thumbnails/03.jpg",
+          "fullImage": "",
+          "alt": "7th Alumni Reunion - Image 03"
+        },
+        {
+          "thumbnail": "/Events/2023/Alumni/7th-Alumni-Reunion/thumbnails/04.jpg",
+          "fullImage": "",
+          "alt": "7th Alumni Reunion - Image 04"
+        },
+        {
+          "thumbnail": "/Events/2023/Alumni/7th-Alumni-Reunion/thumbnails/05.jpg",
+          "fullImage": "",
+          "alt": "7th Alumni Reunion - Image 05"
+        },
+        {
+          "thumbnail": "/Events/2023/Alumni/7th-Alumni-Reunion/thumbnails/06.jpg",
+          "fullImage": "",
+          "alt": "7th Alumni Reunion - Image 06"
+        },
+        {
+          "thumbnail": "/Events/2023/Alumni/7th-Alumni-Reunion/thumbnails/07.jpg",
+          "fullImage": "",
+          "alt": "7th Alumni Reunion - Image 07"
+        },
+        {
+          "thumbnail": "/Events/2023/Alumni/7th-Alumni-Reunion/thumbnails/08.jpg",
+          "fullImage": "",
+          "alt": "7th Alumni Reunion - Image 08"
+        },
+        {
+          "thumbnail": "/Events/2023/Alumni/7th-Alumni-Reunion/thumbnails/09.jpg",
+          "fullImage": "",
+          "alt": "7th Alumni Reunion - Image 09"
+        },
+        {
+          "thumbnail": "/Events/2023/Alumni/7th-Alumni-Reunion/thumbnails/10.jpg",
+          "fullImage": "",
+          "alt": "7th Alumni Reunion - Image 10"
+        },
+        {
+          "thumbnail": "/Events/2023/Alumni/7th-Alumni-Reunion/thumbnails/11.jpg",
+          "fullImage": "",
+          "alt": "7th Alumni Reunion - Image 11"
+        },
+        {
+          "thumbnail": "/Events/2023/Alumni/7th-Alumni-Reunion/thumbnails/12.jpg",
+          "fullImage": "",
+          "alt": "7th Alumni Reunion - Image 12"
+        },
+        {
+          "thumbnail": "/Events/2023/Alumni/7th-Alumni-Reunion/thumbnails/13.jpg",
+          "fullImage": "",
+          "alt": "7th Alumni Reunion - Image 13"
+        },
+        {
+          "thumbnail": "/Events/2023/Alumni/7th-Alumni-Reunion/thumbnails/14.jpg",
+          "fullImage": "",
+          "alt": "7th Alumni Reunion - Image 14"
+        },
+        {
+          "thumbnail": "/Events/2023/Alumni/7th-Alumni-Reunion/thumbnails/15.jpg",
+          "fullImage": "",
+          "alt": "7th Alumni Reunion - Image 15"
+        }
+      ]
+    },
+    {
+      "title": "6th Alumni Reunion",
+      "slug": "6th-Alumni-Reunion",
+      "eventDate": "2017-04-15",
+      "location": "UET Taxila main campus",
+      "category": "Alumni",
+      "coverImage": "/Events/2017/Alumni/6th-Alumni-Reunion/6th-Alumni-Reunion.jpg",
+      "detailsHeading": "About the 6th Alumni Reunion",
+      "detailsHeadingClass": "event-card-title",
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "The 6th Alumni Reunion of the University of Engineering and Technology (UET), Taxila, was held on Saturday, April 15, 2017, at the university's main campus. The event brought together more than 1,000 alumni, faculty members, and distinguished guests to celebrate their connection with the university."
+        },
+        {
+          "type": "paragraph",
+          "text": "The reunion provided an opportunity for former students to reconnect with their classmates and teachers, share their professional experiences, and revisit their memories of university life."
+        },
+        {
+          "type": "subheading",
+          "className": "event-section-title",
+          "text": "Distinguished Guests"
+        },
+        {
+          "type": "paragraph",
+          "text": "The event was attended by Vice Chancellor Prof. Dr. Niaz Ahmad Akhtar. Engr. Hafeezullah K. Niazi participated as the Guest of Honour. Other distinguished attendees included Dr. Nabeel Hayat of NESCOM and Prof. Dr. Mumtaz Ahmed Kamal."
+        },
+        {
+          "type": "subheading",
+          "className": "event-section-title",
+          "text": "Awards and Recognition"
+        },
+        {
+          "type": "paragraph",
+          "text": "The reunion recognized the achievements and contributions of alumni. The awards and recognition segment highlighted the professional accomplishments of former students and their continued association with UET Taxila."
+        },
+        {
+          "type": "subheading",
+          "className": "event-section-title",
+          "text": "Plans for the Alumni Center"
+        },
+        {
+          "type": "paragraph",
+          "text": "The event also highlighted plans for establishing an Alumni Center to strengthen connections between graduates and the university. The proposed center aimed to provide a dedicated space for alumni interaction, networking, and future activities."
+        },
+        {
+          "type": "subheading",
+          "className": "event-section-title",
+          "text": "Lunch and Recreational Activities"
+        },
+        {
+          "type": "paragraph",
+          "text": "The reunion concluded with lunch and a friendly cricket match, giving participants more opportunities to socialize, renew friendships, and celebrate their shared memories of UET Taxila."
+        }
+      ],
+      "galleryHeading": "Event Gallery",
+      "galleryHeadingTag": "h3",
+      "gallerySubheading": "Explore memorable moments from the 6th Alumni Reunion held at UET Taxila in 2017. Click any photograph to view it in full size.",
+      "galleryItemClass": "col-md-3 col-sm-6 col-xs-12",
+      "galleryImages": [
+        {
+          "thumbnail": "/Events/2017/Alumni/6th-Alumni-Reunion/thumbnails/01.jpg",
+          "fullImage": "",
+          "alt": "6th Alumni Reunion - Photo 01"
+        },
+        {
+          "thumbnail": "/Events/2017/Alumni/6th-Alumni-Reunion/thumbnails/02.jpg",
+          "fullImage": "",
+          "alt": "6th Alumni Reunion - Photo 02"
+        },
+        {
+          "thumbnail": "/Events/2017/Alumni/6th-Alumni-Reunion/thumbnails/03.jpg",
+          "fullImage": "",
+          "alt": "6th Alumni Reunion - Photo 03"
+        },
+        {
+          "thumbnail": "/Events/2017/Alumni/6th-Alumni-Reunion/thumbnails/04.jpg",
+          "fullImage": "",
+          "alt": "6th Alumni Reunion - Photo 04"
+        },
+        {
+          "thumbnail": "/Events/2017/Alumni/6th-Alumni-Reunion/thumbnails/05.jpg",
+          "fullImage": "",
+          "alt": "6th Alumni Reunion - Photo 05"
+        },
+        {
+          "thumbnail": "/Events/2017/Alumni/6th-Alumni-Reunion/thumbnails/06.jpg",
+          "fullImage": "",
+          "alt": "6th Alumni Reunion - Photo 06"
+        },
+        {
+          "thumbnail": "/Events/2017/Alumni/6th-Alumni-Reunion/thumbnails/07.jpg",
+          "fullImage": "",
+          "alt": "6th Alumni Reunion - Photo 07"
+        },
+        {
+          "thumbnail": "/Events/2017/Alumni/6th-Alumni-Reunion/thumbnails/08.jpg",
+          "fullImage": "",
+          "alt": "6th Alumni Reunion - Photo 08"
+        },
+        {
+          "thumbnail": "/Events/2017/Alumni/6th-Alumni-Reunion/thumbnails/09.jpg",
+          "fullImage": "",
+          "alt": "6th Alumni Reunion - Photo 09"
+        },
+        {
+          "thumbnail": "/Events/2017/Alumni/6th-Alumni-Reunion/thumbnails/10.jpg",
+          "fullImage": "",
+          "alt": "6th Alumni Reunion - Photo 10"
+        },
+        {
+          "thumbnail": "/Events/2017/Alumni/6th-Alumni-Reunion/thumbnails/11.jpg",
+          "fullImage": "",
+          "alt": "6th Alumni Reunion - Photo 11"
+        },
+        {
+          "thumbnail": "/Events/2017/Alumni/6th-Alumni-Reunion/thumbnails/12.jpg",
+          "fullImage": "",
+          "alt": "6th Alumni Reunion - Photo 12"
+        },
+        {
+          "thumbnail": "/Events/2017/Alumni/6th-Alumni-Reunion/thumbnails/13.jpg",
+          "fullImage": "",
+          "alt": "6th Alumni Reunion - Photo 13"
+        },
+        {
+          "thumbnail": "/Events/2017/Alumni/6th-Alumni-Reunion/thumbnails/14.jpg",
+          "fullImage": "",
+          "alt": "6th Alumni Reunion - Photo 14"
+        },
+        {
+          "thumbnail": "/Events/2017/Alumni/6th-Alumni-Reunion/thumbnails/15.jpg",
+          "fullImage": "",
+          "alt": "6th Alumni Reunion - Photo 15"
+        },
+        {
+          "thumbnail": "/Events/2017/Alumni/6th-Alumni-Reunion/thumbnails/16.jpg",
+          "fullImage": "",
+          "alt": "6th Alumni Reunion - Photo 16"
+        },
+        {
+          "thumbnail": "/Events/2017/Alumni/6th-Alumni-Reunion/thumbnails/17.jpg",
+          "fullImage": "",
+          "alt": "6th Alumni Reunion - Photo 17"
+        },
+        {
+          "thumbnail": "/Events/2017/Alumni/6th-Alumni-Reunion/thumbnails/18.jpg",
+          "fullImage": "",
+          "alt": "6th Alumni Reunion - Photo 18"
+        }
+      ]
+    },
+    {
+      "title": "5th Alumni Reunion",
+      "slug": "5th-Alumni-Reunion",
+      "eventDate": "2017-01-14",
+      "location": "Royal Palm Golf & Country Club, Lahore",
+      "category": "Alumni",
+      "coverImage": "/Events/2017/Alumni/5th-Alumni-Reunion/5th-Alumni-Reunion.jpg",
+      "detailsHeading": "About the 5th Alumni Reunion",
+      "detailsHeadingClass": "event-card-title",
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "The 5th Reunion of UET Taxila Alumni was held on Saturday, January 14, 2017, at the Royal Palm Golf & Country Club in Lahore. The event brought together senior alumni from the sessions of 1975–1981 for a memorable evening."
+        },
+        {
+          "type": "paragraph",
+          "text": "The main objective was to bring the university's senior-most alumni onto the Alumni Association forum and encourage their active participation in achieving the association's objectives. The reunion marked an important step in reconnecting experienced graduates from the pioneering batches of UET Taxila."
+        },
+        {
+          "type": "subheading",
+          "className": "event-section-title",
+          "text": "Alumni Association Elections"
+        },
+        {
+          "type": "paragraph",
+          "text": "A new executive body of the Alumni Association was elected during the event. Members appreciated the efforts of the association's President, Prof. Dr. Mumtaz Ahmed Kamal, and re-elected him for another three-year term."
+        },
+        {
+          "type": "paragraph",
+          "text": "The elected office-bearers included:"
+        },
+        {
+          "type": "list",
+          "items": [
+            {
+              "label": "President:",
+              "text": "Prof. Dr. Mumtaz Ahmed Kamal"
+            },
+            {
+              "label": "Vice President:",
+              "text": "Engr. Muhammad Khalid Sheikh (76-CE-36)"
+            },
+            {
+              "label": "Joint Secretary:",
+              "text": "Engr. Najmus Saqib Rehmani (81-ME-55)"
+            },
+            {
+              "label": "Finance Secretary:",
+              "text": "Prof. Dr. Aftab Ahmad"
+            },
+            {
+              "label": "General Secretary:",
+              "text": "Prof. Dr. Tahir Nadeem Malik"
+            },
+            {
+              "label": "Executive Member from Taxila:",
+              "text": "Prof. Dr. Adeel Akram"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "It was also decided that the General Secretary, Finance Secretary, and one Executive Member would be elected from among the university's faculty members. The remaining positions would be filled through elections held every three years."
+        },
+        {
+          "type": "subheading",
+          "className": "event-section-title",
+          "text": "Regional Alumni Chapters"
+        },
+        {
+          "type": "paragraph",
+          "text": "To strengthen networking among graduates, four regional chapters were declared. Focal persons were nominated to coordinate with the Alumni Association and promote alumni engagement in their respective cities."
+        },
+        {
+          "type": "list",
+          "items": [
+            {
+              "label": "Islamabad:",
+              "text": "Engr. Abdul Qadeer, Engr. Musaib Qureshi, Engr. Tariq Rashid, and Engr. Khalid Zia Cheema"
+            },
+            {
+              "label": "Lahore:",
+              "text": "Engr. Wajahat Saeed Rana, Engr. Bilal Karimi, and Engr. Haji Aftab"
+            },
+            {
+              "label": "Multan:",
+              "text": "Engr. Ibrahim Baig, Engr. Nasir, and Engr. Rana Asif"
+            },
+            {
+              "label": "Faisalabad:",
+              "text": "Engr. Hafiz Ramzan and Engr. Sardar Masood"
+            }
+          ]
+        },
+        {
+          "type": "subheading",
+          "className": "event-section-title",
+          "text": "Future Initiatives and Scholarships"
+        },
+        {
+          "type": "paragraph",
+          "text": "Prof. Dr. Mumtaz Ahmed Kamal thanked the participants for attending and shared information about the association's new initiatives. He also appealed to financially well-established alumni to contribute to the university's endowment fund."
+        },
+        {
+          "type": "paragraph",
+          "text": "The fund would support deserving students and provide merit-based scholarships, helping expand educational opportunities for students at UET Taxila."
+        }
+      ],
+      "galleryHeading": "Memories of the 5th Alumni Reunion",
+      "galleryHeadingTag": "h3",
+      "gallerySubheading": "Explore moments from the alumni gathering in Lahore. Click any image to view it in full size.",
+      "galleryItemClass": "col-md-3 col-sm-6 col-xs-12",
+      "galleryImages": [
+        {
+          "thumbnail": "/Events/2017/Alumni/5th-Alumni-Reunion/thumbnails/01.jpg",
+          "fullImage": "",
+          "alt": "5th Alumni Reunion photo 01"
+        },
+        {
+          "thumbnail": "/Events/2017/Alumni/5th-Alumni-Reunion/thumbnails/02.jpg",
+          "fullImage": "",
+          "alt": "5th Alumni Reunion photo 02"
+        },
+        {
+          "thumbnail": "/Events/2017/Alumni/5th-Alumni-Reunion/thumbnails/03.jpg",
+          "fullImage": "",
+          "alt": "5th Alumni Reunion photo 03"
+        },
+        {
+          "thumbnail": "/Events/2017/Alumni/5th-Alumni-Reunion/thumbnails/04.jpg",
+          "fullImage": "",
+          "alt": "5th Alumni Reunion photo 04"
+        },
+        {
+          "thumbnail": "/Events/2017/Alumni/5th-Alumni-Reunion/thumbnails/05.jpg",
+          "fullImage": "",
+          "alt": "5th Alumni Reunion photo 05"
+        },
+        {
+          "thumbnail": "/Events/2017/Alumni/5th-Alumni-Reunion/thumbnails/07.jpg",
+          "fullImage": "",
+          "alt": "5th Alumni Reunion photo 07"
+        },
+        {
+          "thumbnail": "/Events/2017/Alumni/5th-Alumni-Reunion/thumbnails/08.jpg",
+          "fullImage": "",
+          "alt": "5th Alumni Reunion photo 08"
+        },
+        {
+          "thumbnail": "/Events/2017/Alumni/5th-Alumni-Reunion/thumbnails/09.jpg",
+          "fullImage": "",
+          "alt": "5th Alumni Reunion photo 09"
+        },
+        {
+          "thumbnail": "/Events/2017/Alumni/5th-Alumni-Reunion/thumbnails/10.jpg",
+          "fullImage": "",
+          "alt": "5th Alumni Reunion photo 10"
+        },
+        {
+          "thumbnail": "/Events/2017/Alumni/5th-Alumni-Reunion/thumbnails/12.jpg",
+          "fullImage": "",
+          "alt": "5th Alumni Reunion photo 12"
+        },
+        {
+          "thumbnail": "/Events/2017/Alumni/5th-Alumni-Reunion/thumbnails/13.jpg",
+          "fullImage": "",
+          "alt": "5th Alumni Reunion photo 13"
+        },
+        {
+          "thumbnail": "/Events/2017/Alumni/5th-Alumni-Reunion/thumbnails/14.jpg",
+          "fullImage": "",
+          "alt": "5th Alumni Reunion photo 14"
+        },
+        {
+          "thumbnail": "/Events/2017/Alumni/5th-Alumni-Reunion/thumbnails/15.jpg",
+          "fullImage": "",
+          "alt": "5th Alumni Reunion photo 15"
+        },
+        {
+          "thumbnail": "/Events/2017/Alumni/5th-Alumni-Reunion/thumbnails/16.jpg",
+          "fullImage": "",
+          "alt": "5th Alumni Reunion photo 16"
+        },
+        {
+          "thumbnail": "/Events/2017/Alumni/5th-Alumni-Reunion/thumbnails/17.jpg",
+          "fullImage": "",
+          "alt": "5th Alumni Reunion photo 17"
+        },
+        {
+          "thumbnail": "/Events/2017/Alumni/5th-Alumni-Reunion/thumbnails/18.jpg",
+          "fullImage": "",
+          "alt": "5th Alumni Reunion photo 18"
+        },
+        {
+          "thumbnail": "/Events/2017/Alumni/5th-Alumni-Reunion/thumbnails/19.jpg",
+          "fullImage": "",
+          "alt": "5th Alumni Reunion photo 19"
+        },
+        {
+          "thumbnail": "/Events/2017/Alumni/5th-Alumni-Reunion/thumbnails/20.jpg",
+          "fullImage": "",
+          "alt": "5th Alumni Reunion photo 20"
+        },
+        {
+          "thumbnail": "/Events/2017/Alumni/5th-Alumni-Reunion/thumbnails/21.jpg",
+          "fullImage": "",
+          "alt": "5th Alumni Reunion photo 21"
+        },
+        {
+          "thumbnail": "/Events/2017/Alumni/5th-Alumni-Reunion/thumbnails/22.jpg",
+          "fullImage": "",
+          "alt": "5th Alumni Reunion photo 22"
+        },
+        {
+          "thumbnail": "/Events/2017/Alumni/5th-Alumni-Reunion/thumbnails/23.jpg",
+          "fullImage": "",
+          "alt": "5th Alumni Reunion photo 23"
+        },
+        {
+          "thumbnail": "/Events/2017/Alumni/5th-Alumni-Reunion/thumbnails/24.jpg",
+          "fullImage": "",
+          "alt": "5th Alumni Reunion photo 24"
+        },
+        {
+          "thumbnail": "/Events/2017/Alumni/5th-Alumni-Reunion/thumbnails/25.jpg",
+          "fullImage": "",
+          "alt": "5th Alumni Reunion photo 25"
+        },
+        {
+          "thumbnail": "/Events/2017/Alumni/5th-Alumni-Reunion/thumbnails/26.jpg",
+          "fullImage": "",
+          "alt": "5th Alumni Reunion photo 26"
+        },
+        {
+          "thumbnail": "/Events/2017/Alumni/5th-Alumni-Reunion/thumbnails/27.jpg",
+          "fullImage": "",
+          "alt": "5th Alumni Reunion photo 27"
+        },
+        {
+          "thumbnail": "/Events/2017/Alumni/5th-Alumni-Reunion/thumbnails/28.jpg",
+          "fullImage": "",
+          "alt": "5th Alumni Reunion photo 28"
+        },
+        {
+          "thumbnail": "/Events/2017/Alumni/5th-Alumni-Reunion/thumbnails/29.jpg",
+          "fullImage": "",
+          "alt": "5th Alumni Reunion photo 29"
+        },
+        {
+          "thumbnail": "/Events/2017/Alumni/5th-Alumni-Reunion/thumbnails/30.jpg",
+          "fullImage": "",
+          "alt": "5th Alumni Reunion photo 30"
+        },
+        {
+          "thumbnail": "/Events/2017/Alumni/5th-Alumni-Reunion/thumbnails/31.jpg",
+          "fullImage": "",
+          "alt": "5th Alumni Reunion photo 31"
+        }
+      ]
+    },
+    {
+      "title": "3rd Alumni Reunion",
+      "slug": "3rd-Alumni-Reunion",
+      "eventDate": "2014-04-26",
+      "location": "Avari, Lahore",
+      "category": "Alumni",
+      "coverImage": "/Events/2014/Alumni/3rd-Alumni-Reunion/3rd-Alumni-Reunion.jpg",
+      "detailsHeading": "About the 3rd Alumni Reunion",
+      "detailsHeadingClass": "event-card-title",
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "The 3rd Reunion of UET Taxila Alumni was organized on Saturday, April 26, 2014, at Avari, Lahore. More than 350 alumni of UET Taxila, representing batches from the first onward, participated in the memorable evening. The objective was to facilitate communication and networking between alumni and their alma mater and to establish mutually beneficial relationships among the university, its graduates, and other stakeholders in academic, professional, and social sectors."
+        },
+        {
+          "type": "paragraph",
+          "text": "The reunion was an important step taken by the Alumni Association to connect experienced senior alumni with junior graduates. Industrialists and executive officers from leading companies across Pakistan were invited to participate. Five gold medals based on merit were announced by CEOs of various leading industries in Pakistan. Regional coordinators were also nominated to promote further networking in coordination with the UET Alumni Association."
+        },
+        {
+          "type": "subheading",
+          "className": "event-section-title",
+          "text": "Alumni Association Initiatives"
+        },
+        {
+          "type": "paragraph",
+          "text": "President of the Alumni Association, Prof. Dr. Mumtaz Ahmed Kamal, appreciated the team's efforts in organizing a successful gathering. He introduced new programs for the association and requested financial assistance from well-established alumni for the university endowment fund. The fund would support deserving students and provide merit-based scholarships."
+        },
+        {
+          "type": "subheading",
+          "className": "event-section-title",
+          "text": "Distinguished Guests"
+        },
+        {
+          "type": "paragraph",
+          "text": "General Muhammad Akram Khan, Vice Chancellor of UET Lahore, attended as the guest of honour. He emphasized the important role of alumni in supporting their alma mater and appreciated UET Taxila's efforts to reconnect graduates with their university. Vice Chancellor Prof. Dr. Muhammad Abbas Chaudhary highlighted the core objectives of the Alumni Association and encouraged graduates to participate actively in university affairs."
+        },
+        {
+          "type": "paragraph",
+          "text": "He also encouraged alumni to visit the university regularly, contribute to research and academic activities, and participate in academic and administrative bodies. Alumni were invited to bring forward projects that could contribute to the development and improvement of the university."
+        },
+        {
+          "type": "subheading",
+          "className": "event-section-title",
+          "text": "Chief Guest and Recognition"
+        },
+        {
+          "type": "paragraph",
+          "text": "Prof. Ahsan Iqbal, Federal Minister and Deputy Chairman of the Planning Commission, was the chief guest. He appreciated the Alumni Association's efforts to bring graduates together and emphasized the importance of building strong relationships between alumni and the university. He also highlighted the value of alumni contributions and endowment funds in supporting students and strengthening educational institutions."
+        },
+        {
+          "type": "paragraph",
+          "text": "The ceremony concluded with the distribution of shields among alumni committee members and key contributors in recognition of their efforts and services to the Alumni Association."
+        }
+      ],
+      "galleryHeading": "Event Gallery",
+      "galleryHeadingTag": "h3",
+      "gallerySubheading": "Explore memorable moments from the 3rd Alumni Reunion held at Avari, Lahore, in 2014. Click any photograph to view it in full size.",
+      "galleryItemClass": "",
+      "galleryImages": [
+        {
+          "thumbnail": "/Events/2014/Alumni/3rd-Alumni-Reunion/thumbnails/02.jpg",
+          "fullImage": "",
+          "alt": "3rd Alumni Reunion - Photo 02"
+        },
+        {
+          "thumbnail": "/Events/2014/Alumni/3rd-Alumni-Reunion/thumbnails/03.jpg",
+          "fullImage": "",
+          "alt": "3rd Alumni Reunion - Photo 03"
+        },
+        {
+          "thumbnail": "/Events/2014/Alumni/3rd-Alumni-Reunion/thumbnails/04.jpg",
+          "fullImage": "",
+          "alt": "3rd Alumni Reunion - Photo 04"
+        },
+        {
+          "thumbnail": "/Events/2014/Alumni/3rd-Alumni-Reunion/thumbnails/05.jpg",
+          "fullImage": "",
+          "alt": "3rd Alumni Reunion - Photo 05"
+        },
+        {
+          "thumbnail": "/Events/2014/Alumni/3rd-Alumni-Reunion/thumbnails/07.jpg",
+          "fullImage": "",
+          "alt": "3rd Alumni Reunion - Photo 07"
+        },
+        {
+          "thumbnail": "/Events/2014/Alumni/3rd-Alumni-Reunion/thumbnails/08.jpg",
+          "fullImage": "",
+          "alt": "3rd Alumni Reunion - Photo 08"
+        },
+        {
+          "thumbnail": "/Events/2014/Alumni/3rd-Alumni-Reunion/thumbnails/09.jpg",
+          "fullImage": "",
+          "alt": "3rd Alumni Reunion - Photo 09"
+        },
+        {
+          "thumbnail": "/Events/2014/Alumni/3rd-Alumni-Reunion/thumbnails/10.jpg",
+          "fullImage": "",
+          "alt": "3rd Alumni Reunion - Photo 10"
+        },
+        {
+          "thumbnail": "/Events/2014/Alumni/3rd-Alumni-Reunion/thumbnails/11.jpg",
+          "fullImage": "",
+          "alt": "3rd Alumni Reunion - Photo 11"
+        },
+        {
+          "thumbnail": "/Events/2014/Alumni/3rd-Alumni-Reunion/thumbnails/12.jpg",
+          "fullImage": "",
+          "alt": "3rd Alumni Reunion - Photo 12"
+        },
+        {
+          "thumbnail": "/Events/2014/Alumni/3rd-Alumni-Reunion/thumbnails/13.jpg",
+          "fullImage": "",
+          "alt": "3rd Alumni Reunion - Photo 13"
+        },
+        {
+          "thumbnail": "/Events/2014/Alumni/3rd-Alumni-Reunion/thumbnails/14.jpg",
+          "fullImage": "",
+          "alt": "3rd Alumni Reunion - Photo 14"
+        },
+        {
+          "thumbnail": "/Events/2014/Alumni/3rd-Alumni-Reunion/thumbnails/15.jpg",
+          "fullImage": "",
+          "alt": "3rd Alumni Reunion - Photo 15"
+        },
+        {
+          "thumbnail": "/Events/2014/Alumni/3rd-Alumni-Reunion/thumbnails/16.jpg",
+          "fullImage": "",
+          "alt": "3rd Alumni Reunion - Photo 16"
+        },
+        {
+          "thumbnail": "/Events/2014/Alumni/3rd-Alumni-Reunion/thumbnails/17.jpg",
+          "fullImage": "",
+          "alt": "3rd Alumni Reunion - Photo 17"
+        },
+        {
+          "thumbnail": "/Events/2014/Alumni/3rd-Alumni-Reunion/thumbnails/18.jpg",
+          "fullImage": "",
+          "alt": "3rd Alumni Reunion - Photo 18"
+        },
+        {
+          "thumbnail": "/Events/2014/Alumni/3rd-Alumni-Reunion/thumbnails/19.jpg",
+          "fullImage": "",
+          "alt": "3rd Alumni Reunion - Photo 19"
+        },
+        {
+          "thumbnail": "/Events/2014/Alumni/3rd-Alumni-Reunion/thumbnails/20.jpg",
+          "fullImage": "",
+          "alt": "3rd Alumni Reunion - Photo 20"
+        },
+        {
+          "thumbnail": "/Events/2014/Alumni/3rd-Alumni-Reunion/thumbnails/21.jpg",
+          "fullImage": "",
+          "alt": "3rd Alumni Reunion - Photo 21"
+        },
+        {
+          "thumbnail": "/Events/2014/Alumni/3rd-Alumni-Reunion/thumbnails/22.jpg",
+          "fullImage": "",
+          "alt": "3rd Alumni Reunion - Photo 22"
+        },
+        {
+          "thumbnail": "/Events/2014/Alumni/3rd-Alumni-Reunion/thumbnails/23.jpg",
+          "fullImage": "",
+          "alt": "3rd Alumni Reunion - Photo 23"
+        },
+        {
+          "thumbnail": "/Events/2014/Alumni/3rd-Alumni-Reunion/thumbnails/24.jpg",
+          "fullImage": "",
+          "alt": "3rd Alumni Reunion - Photo 24"
+        },
+        {
+          "thumbnail": "/Events/2014/Alumni/3rd-Alumni-Reunion/thumbnails/25.jpg",
+          "fullImage": "",
+          "alt": "3rd Alumni Reunion - Photo 25"
+        },
+        {
+          "thumbnail": "/Events/2014/Alumni/3rd-Alumni-Reunion/thumbnails/26.jpg",
+          "fullImage": "",
+          "alt": "3rd Alumni Reunion - Photo 26"
+        },
+        {
+          "thumbnail": "/Events/2014/Alumni/3rd-Alumni-Reunion/thumbnails/27.jpg",
+          "fullImage": "",
+          "alt": "3rd Alumni Reunion - Photo 27"
+        },
+        {
+          "thumbnail": "/Events/2014/Alumni/3rd-Alumni-Reunion/thumbnails/28.jpg",
+          "fullImage": "",
+          "alt": "3rd Alumni Reunion - Photo 28"
+        },
+        {
+          "thumbnail": "/Events/2014/Alumni/3rd-Alumni-Reunion/thumbnails/29.jpg",
+          "fullImage": "",
+          "alt": "3rd Alumni Reunion - Photo 29"
+        },
+        {
+          "thumbnail": "/Events/2014/Alumni/3rd-Alumni-Reunion/thumbnails/30.jpg",
+          "fullImage": "",
+          "alt": "3rd Alumni Reunion - Photo 30"
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "displayOrder": 1,
+      "question": "What is the Alumni Association of UET TAXILA?",
+      "answer": "The Alumni Association OF UET Taxila is a dynamic link between UET Taxila graduates and University. The Alumni Association's mission is \"to encourage, in partnership with the University, a lifelong relationship between alumni association and their university\". The Association, a separate society being established under the society Act , makes its home at UET Taxila campus. On behalf of the Alumni Association, Alumni staff will work to deliver quality events, services, and communications aimed to stimulate interest, cultivate involvement in the prosperity of the university, and inspire feelings of loyalty and pride among alumni and current students."
+    },
+    {
+      "displayOrder": 2,
+      "question": "How do I become a member of the Alumni Association?",
+      "answer": "Once you graduate from UET Taxila with a degree, certificate or diploma, you are automatically a lifetime member of the Alumni Association of UET Taxila. There is no annual fee. Welcome!"
+    },
+    {
+      "displayOrder": 3,
+      "question": "How is the UET Alumni Association connected with the UET TAXILA?",
+      "answer": "It is independent organization being established under the societies act and its council will be elected as per procedure of society act."
+    },
+    {
+      "displayOrder": 4,
+      "question": "What can the Alumni Association do for me?",
+      "answer": "<p>The Association can serve you in several ways. We keep you up-to-date with and connected to the University of Engineering Taxila wherever you live through this website. Alumni will publish online magazine which will be circulated free of charge to all Alumni members. Alumni will,</p> <ul> <li>publish on line directory to find friends or update your information. </li> <li>a permanent e-mail forwarding address in the form of yourname@uett-alumni.com </li> <li>travel and relocation advice from members around the world</li> <li>business card exchange where you can advertise and search for services and products offered by alumni</li> <li>career advice for current students and graduates from alumni mentors on-line, plus job and resume posting through Alumni website.</li> </ul> <p>The Alumni Services office will organize a number of alumni events throughout the year. Give us your e-mail address and we will send you an e-invitation to alumni events planned for your community. Email your address to <a href=\"mailto:alumni@uettaxila.edu.pk\" style=\"color: #176B87; text-decoration: underline; font-weight: bold;\"> alumni@uettaxila.edu.pk </a> so that we can help you and your class organize reunions and social events. </p>"
+    },
+    {
+      "displayOrder": 5,
+      "question": "What is an Alumni Benefits Card?",
+      "answer": "<p>Alumni will issue Alumni benefit card to you. This card will give you access to a wide range of university services as well as many local business discounts. The card cost will be determined later and it will be valid for one year from the date of purchase or renewal. All new graduates of the University of Taxila will receive a complimentary card.</p> <p>For an up-to-date listing of all card benefits, keep visiting Alumni website. Graduates of other post secondary institutions are eligible to purchase an Alumni Benefits Card (some benefits excluded). Interested individuals will be required to show proof of graduation from this institution.</p>"
+    },
+    {
+      "displayOrder": 6,
+      "question": "How can I get involved with my Alumni Association?",
+      "answer": "<p>This is your university, your association, and your voice on campus. We welcome your involvement! Volunteer opportunities to become involved with the Association exist in almost any capacity and time commitment that suits you are available. There are opportunities to become an on-line community mentor, to sit on a committee, to help with university student recruitment, or to welcome new grads to the Association.</p> <p> To learn more about volunteering or becoming involved with the Alumni Association, contact us at <a href=\"mailto:alumni@uettaxila.edu.pk\"> alumni@uettaxila.edu.pk </a>. </p>"
+    },
+    {
+      "displayOrder": 7,
+      "question": "How old alumni before 2008 can get themselves registered?",
+      "answer": "<p>The process is very simple. Just visit alumni webpage under the heading of main sites at www.uettaxila.edu.pk.Go to registration and fill the form. After filling the form take a printout and submitted Rs.1000 at alumni account # 19157900193503. Title of account is \"<b>Alumni Association UET Taxila</b>\". Send deposit slip by one of the following options which suits you best.</p> <ul> <li>Send scanned copy of deposit slip Via email at <li> Send a scanned copy of the deposit slip via email to <a href=\"mailto:muhammad.arslan@uettaxila.edu.pk\"> muhammad.arslan@uettaxila.edu.pk </a> </li> </li> <li style=\"list-style-type: none\">OR</li> <li>Send original deposit slip by hand or by courier at Alumni Office Administration Block UET Taxila.</li> </ul>"
+    }
+  ],
+  "settings": {
+    "associationName": "Alumni Association",
+    "universityName": "University of Engineering and Technology, Taxila",
+    "logo": "/images/Alumni/logo.png",
+    "contactTitle": "Contact Us",
+    "contactPerson": "Deputy Director (Alumni)",
+    "email": "alumni@uettaxila.edu.pk",
+    "phone": "+92-51-9047-444",
+    "quickLinksTitle": "Quick Links",
+    "quickLinks": [
+      {
+        "text": "Convocations",
+        "url": "/Convocations/Convocation.html",
+        "newTab": true
+      },
+      {
+        "text": "Examinations",
+        "url": "/Examinations.html",
+        "newTab": false
+      },
+      {
+        "text": "Posts Vacant",
+        "url": "/PostVacancy.html",
+        "newTab": false
+      }
+    ],
+    "externalLinksTitle": "External Links",
+    "externalLinks": [
+      {
+        "text": "HEC",
+        "url": "https://hec.gov.pk/english/Pages/Home.aspx",
+        "newTab": true
+      },
+      {
+        "text": "PEC",
+        "url": "https://www.pec.org.pk/",
+        "newTab": true
+      },
+      {
+        "text": "PEEF",
+        "url": "https://www.peef.org.pk/",
+        "newTab": true
+      }
+    ],
+    "socialTitle": "Connect with Us",
+    "socialLinks": [
+      {
+        "name": "Facebook",
+        "url": "https://www.facebook.com/profile.php?id=61554737883281",
+        "iconClass": "fa fa-facebook",
+        "color": "#3b5999"
+      },
+      {
+        "name": "LinkedIn",
+        "url": "https://www.linkedin.com/company/uettaxilaofficial/",
+        "iconClass": "fa fa-linkedin",
+        "color": "#0a66c2"
+      },
+      {
+        "name": "Instagram",
+        "url": "https://www.instagram.com/uettaxilaofficial",
+        "iconClass": "fa fa-instagram",
+        "color": "#517fa4"
+      },
+      {
+        "name": "X",
+        "url": "https://x.com/uettofficial",
+        "iconClass": "fa fa-twitter",
+        "color": "#000"
+      }
+    ],
+    "copyrightText": "© 2026 University of Engineering and Technology, Taxila.",
+    "navLinks": [
+      {
+        "text": "Home",
+        "path": "/"
+      },
+      {
+        "text": "Events",
+        "path": "/events"
+      },
+      {
+        "text": "About",
+        "path": "/about"
+      },
+      {
+        "text": "FAQs",
+        "path": "/faqs"
+      },
+      {
+        "text": "Executive Committee",
+        "path": "/executive-committee"
+      },
+      {
+        "text": "Success Stories",
+        "path": "/success-stories"
+      },
+      {
+        "text": "Generous Contributions",
+        "path": "/generous-contributions"
+      },
+      {
+        "text": "Contact us",
+        "path": "/contact-us"
+      },
+      {
+        "text": "Alumni Association Elections 2026",
+        "path": "/alumni-association-elections-2026"
+      }
+    ]
+  }
+}

@@ -1,0 +1,1177 @@
+/* AUTO-GENERATED from the original event pages (see tools/scope_event_css.py).
+   Each block only affects its own event page. */
+
+/* ===== 3rd-Alumni-Reunion ===== */
+.event-page-3rd-Alumni-Reunion .page_title2 #EventTitle {
+            color: #234b70;
+            text-align: center;
+            font-size: 28px;
+            font-weight: 600;
+            line-height: 1.4;
+            margin: 0;
+        }
+.event-page-3rd-Alumni-Reunion .event-description {
+            max-width: 1100px;
+            margin: 25px auto 35px;
+            padding: 28px 32px;
+            background: #ffffff;
+            border: 1px solid #e4e9f0;
+            border-left: 4px solid #234b70;
+            border-radius: 8px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+            color: #444444;
+            font-size: 15px;
+            line-height: 1.9;
+            box-sizing: border-box;
+        }
+.event-page-3rd-Alumni-Reunion .event-card-title {
+            color: #234b70;
+            font-size: 25px;
+            font-weight: 600;
+            line-height: 1.5;
+            text-align: center;
+            margin: 0 0 22px;
+            padding-bottom: 18px;
+            border-bottom: 2px solid #e7edf3;
+        }
+.event-page-3rd-Alumni-Reunion .event-section-title {
+            color: #234b70;
+            font-size: 19px;
+            font-weight: 600;
+            line-height: 1.5;
+            margin: 25px 0 10px;
+        }
+.event-page-3rd-Alumni-Reunion .event-description p {
+            margin: 0 0 18px;
+            text-align: justify;
+        }
+.event-page-3rd-Alumni-Reunion .event-description p:last-child {
+            margin-bottom: 0;
+        }
+.event-page-3rd-Alumni-Reunion #imagesDiv {
+            margin: 40px auto 25px;
+        }
+.event-page-3rd-Alumni-Reunion .gallery-heading {
+            color: #234b70;
+            font-size: 26px;
+            font-weight: 600;
+            text-align: center;
+            margin: 0 0 8px;
+        }
+.event-page-3rd-Alumni-Reunion .gallery-subheading {
+            color: #777777;
+            font-size: 14px;
+            line-height: 1.7;
+            text-align: center;
+            margin: 0 0 28px;
+        }
+.event-page-3rd-Alumni-Reunion .eventdetailsulimages {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+            width: 100%;
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+        }
+.event-page-3rd-Alumni-Reunion .eventdetailsulimages li {
+            list-style: none;
+            display: block;
+            float: none;
+            width: calc(25% - 15px);
+            padding: 8px;
+            margin: 0;
+            background: #ffffff;
+            border: 1px solid #e5e9ef;
+            border-radius: 8px;
+            box-shadow: 0 3px 12px rgba(0, 0, 0, 0.07);
+            box-sizing: border-box;
+            transition: transform 0.25s ease,
+                box-shadow 0.25s ease;
+        }
+.event-page-3rd-Alumni-Reunion .eventdetailsulimages li:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 8px 20px rgba(35, 75, 112, 0.16);
+        }
+.event-page-3rd-Alumni-Reunion .eventdetailsulimages li a {
+            display: block !important;
+            overflow: hidden;
+            border-radius: 5px;
+        }
+.event-page-3rd-Alumni-Reunion .eventdetailsulimages li img {
+            display: block !important;
+            float: none;
+            width: 100%;
+            height: 180px;
+            max-width: 100%;
+            max-height: none;
+            object-fit: cover;
+            border-radius: 5px;
+            box-shadow: none;
+            transition: transform 0.3s ease;
+        }
+.event-page-3rd-Alumni-Reunion .eventdetailsulimages li:hover img {
+            transform: scale(1.04);
+        }
+.event-page-3rd-Alumni-Reunion .nopadding {
+            padding: 0 !important;
+        }
+.event-page-3rd-Alumni-Reunion .clearClass {
+            clear: none;
+        }
+@media (max-width: 991px) {
+.event-page-3rd-Alumni-Reunion .eventdetailsulimages li {
+                width: calc(33.333% - 14px);
+            }
+.event-page-3rd-Alumni-Reunion .eventdetailsulimages li img {
+                height: 165px;
+            }
+.event-page-3rd-Alumni-Reunion .event-description {
+                padding: 24px;
+            }
+}
+@media (max-width: 600px) {
+.event-page-3rd-Alumni-Reunion .event-description {
+                padding: 18px;
+                font-size: 14px;
+                line-height: 1.8;
+            }
+.event-page-3rd-Alumni-Reunion .event-card-title {
+                font-size: 21px;
+            }
+.event-page-3rd-Alumni-Reunion .event-description p {
+                text-align: left;
+            }
+.event-page-3rd-Alumni-Reunion .event-section-title {
+                font-size: 17px;
+            }
+.event-page-3rd-Alumni-Reunion .page_title2 #EventTitle {
+                font-size: 23px;
+            }
+.event-page-3rd-Alumni-Reunion .eventdetailsulimages {
+                gap: 12px;
+            }
+.event-page-3rd-Alumni-Reunion .eventdetailsulimages li {
+                width: calc(50% - 6px);
+                padding: 5px;
+            }
+.event-page-3rd-Alumni-Reunion .eventdetailsulimages li img {
+                height: 125px;
+            }
+.event-page-3rd-Alumni-Reunion .gallery-heading {
+                font-size: 22px;
+            }
+.event-page-3rd-Alumni-Reunion .gallery-subheading {
+                padding: 0 10px;
+                font-size: 13px;
+            }
+}
+@media (max-width: 360px) {
+.event-page-3rd-Alumni-Reunion .eventdetailsulimages li {
+                width: 100%;
+            }
+.event-page-3rd-Alumni-Reunion .eventdetailsulimages li img {
+                height: 190px;
+            }
+}
+
+/* ===== 3rd-meeting-of-Alumni-Association-Executive-Committee ===== */
+.event-page-3rd-meeting-of-Alumni-Association-Executive-Committee .event-description {
+            max-width: 1100px;
+            margin: 25px auto 35px;
+            padding: 28px 32px;
+            background: #ffffff;
+            border: 1px solid #e4e9f0;
+            border-left: 4px solid #234b70;
+            border-radius: 8px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+            color: #444444;
+            font-size: 15px;
+            line-height: 1.9;
+            box-sizing: border-box;
+        }
+.event-page-3rd-meeting-of-Alumni-Association-Executive-Committee .event-card-title {
+            color: #234b70;
+            font-size: 27px;
+            font-weight: 600;
+            line-height: 1.5;
+            text-align: center;
+            margin: 0 0 22px;
+            padding-bottom: 18px;
+            border-bottom: 2px solid #e7edf3;
+        }
+.event-page-3rd-meeting-of-Alumni-Association-Executive-Committee .event-description p {
+            margin: 0 0 18px;
+            text-align: justify;
+        }
+.event-page-3rd-meeting-of-Alumni-Association-Executive-Committee .event-description p:last-child {
+            margin-bottom: 0;
+        }
+.event-page-3rd-meeting-of-Alumni-Association-Executive-Committee .event-description h4 {
+            color: #234b70;
+            font-size: 19px;
+            font-weight: 600;
+            margin: 25px 0 10px;
+            padding-bottom: 8px;
+            border-bottom: 1px solid #e7edf3;
+        }
+.event-page-3rd-meeting-of-Alumni-Association-Executive-Committee .meeting-highlight {
+            padding: 16px 20px;
+            margin-bottom: 22px;
+            background: #f2f6fa;
+            border-left: 3px solid #d5a928;
+            border-radius: 5px;
+            color: #234b70;
+        }
+.event-page-3rd-meeting-of-Alumni-Association-Executive-Committee .meeting-highlight strong {
+            display: block;
+            margin-bottom: 4px;
+        }
+.event-page-3rd-meeting-of-Alumni-Association-Executive-Committee #imagesDiv {
+            margin: 40px auto 25px;
+        }
+.event-page-3rd-meeting-of-Alumni-Association-Executive-Committee .gallery-heading {
+            color: #234b70;
+            font-size: 26px;
+            font-weight: 600;
+            text-align: center;
+            margin: 0 0 8px;
+        }
+.event-page-3rd-meeting-of-Alumni-Association-Executive-Committee .gallery-subheading {
+            color: #777777;
+            font-size: 14px;
+            line-height: 1.7;
+            text-align: center;
+            margin: 0 0 28px;
+        }
+.event-page-3rd-meeting-of-Alumni-Association-Executive-Committee .eventdetailsulimages {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+            width: 100%;
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+        }
+.event-page-3rd-meeting-of-Alumni-Association-Executive-Committee .eventdetailsulimages li {
+            float: none;
+            display: block;
+            width: calc(25% - 15px);
+            padding: 8px;
+            margin: 0;
+            list-style: none;
+            background: #ffffff;
+            border: 1px solid #e5e9ef;
+            border-radius: 8px;
+            box-shadow: 0 3px 12px rgba(0, 0, 0, 0.07);
+            box-sizing: border-box;
+            transition: transform 0.25s ease,
+                box-shadow 0.25s ease;
+        }
+.event-page-3rd-meeting-of-Alumni-Association-Executive-Committee .eventdetailsulimages li:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 8px 20px rgba(35, 75, 112, 0.16);
+        }
+.event-page-3rd-meeting-of-Alumni-Association-Executive-Committee .eventdetailsulimages li a {
+            display: block !important;
+            overflow: hidden;
+            border-radius: 5px;
+        }
+.event-page-3rd-meeting-of-Alumni-Association-Executive-Committee .eventdetailsulimages li img {
+            display: block !important;
+            float: none;
+            width: 100%;
+            height: 180px;
+            max-width: 100%;
+            max-height: none;
+            object-fit: cover;
+            border-radius: 5px;
+            box-shadow: none;
+            transition: transform 0.3s ease;
+        }
+.event-page-3rd-meeting-of-Alumni-Association-Executive-Committee .eventdetailsulimages li:hover img {
+            transform: scale(1.04);
+        }
+.event-page-3rd-meeting-of-Alumni-Association-Executive-Committee .nopadding {
+            padding: 0 !important;
+        }
+.event-page-3rd-meeting-of-Alumni-Association-Executive-Committee .clearClass {
+            clear: none;
+        }
+@media (max-width: 991px) {
+.event-page-3rd-meeting-of-Alumni-Association-Executive-Committee .eventdetailsulimages li {
+                width: calc(33.333% - 14px);
+            }
+.event-page-3rd-meeting-of-Alumni-Association-Executive-Committee .eventdetailsulimages li img {
+                height: 165px;
+            }
+.event-page-3rd-meeting-of-Alumni-Association-Executive-Committee .event-description {
+                padding: 24px;
+            }
+}
+@media (max-width: 600px) {
+.event-page-3rd-meeting-of-Alumni-Association-Executive-Committee .event-description {
+                padding: 18px;
+                font-size: 14px;
+                line-height: 1.8;
+            }
+.event-page-3rd-meeting-of-Alumni-Association-Executive-Committee .event-card-title {
+                font-size: 21px;
+                line-height: 1.4;
+            }
+.event-page-3rd-meeting-of-Alumni-Association-Executive-Committee .event-description p {
+                text-align: left;
+            }
+.event-page-3rd-meeting-of-Alumni-Association-Executive-Committee .event-description h4 {
+                font-size: 17px;
+            }
+.event-page-3rd-meeting-of-Alumni-Association-Executive-Committee .eventdetailsulimages {
+                gap: 12px;
+            }
+.event-page-3rd-meeting-of-Alumni-Association-Executive-Committee .eventdetailsulimages li {
+                width: calc(50% - 6px);
+                padding: 5px;
+            }
+.event-page-3rd-meeting-of-Alumni-Association-Executive-Committee .eventdetailsulimages li img {
+                height: 125px;
+            }
+.event-page-3rd-meeting-of-Alumni-Association-Executive-Committee .gallery-heading {
+                font-size: 22px;
+            }
+.event-page-3rd-meeting-of-Alumni-Association-Executive-Committee .gallery-subheading {
+                padding: 0 10px;
+                font-size: 13px;
+            }
+}
+@media (max-width: 360px) {
+.event-page-3rd-meeting-of-Alumni-Association-Executive-Committee .eventdetailsulimages li {
+                width: 100%;
+            }
+.event-page-3rd-meeting-of-Alumni-Association-Executive-Committee .eventdetailsulimages li img {
+                height: 190px;
+            }
+}
+
+/* ===== 5th-Alumni-Reunion ===== */
+.event-page-5th-Alumni-Reunion .page_title2 #EventTitle {
+            color: #234b70;
+            text-align: center;
+            font-size: 28px;
+            font-weight: 600;
+            line-height: 1.4;
+            margin: 0;
+        }
+.event-page-5th-Alumni-Reunion .event-description {
+            max-width: 1100px;
+            margin: 25px auto 35px;
+            padding: 28px 32px;
+            background: #ffffff;
+            border: 1px solid #e4e9f0;
+            border-left: 4px solid #234b70;
+            border-radius: 8px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+            color: #444444;
+            font-size: 15px;
+            line-height: 1.9;
+            box-sizing: border-box;
+        }
+.event-page-5th-Alumni-Reunion .event-card-title {
+            color: #234b70;
+            font-size: 25px;
+            font-weight: 600;
+            line-height: 1.5;
+            text-align: center;
+            margin: 0 0 22px;
+            padding-bottom: 18px;
+            border-bottom: 2px solid #e7edf3;
+        }
+.event-page-5th-Alumni-Reunion .event-description p {
+            margin: 0 0 18px;
+            text-align: justify;
+        }
+.event-page-5th-Alumni-Reunion .event-description p:last-child {
+            margin-bottom: 0;
+        }
+.event-page-5th-Alumni-Reunion .event-description ul {
+            padding-left: 25px;
+            margin: 0 0 18px;
+            line-height: 1.9;
+        }
+.event-page-5th-Alumni-Reunion .event-description li {
+            margin-bottom: 6px;
+        }
+.event-page-5th-Alumni-Reunion .event-section-title {
+            color: #234b70;
+            font-size: 19px;
+            font-weight: 600;
+            line-height: 1.5;
+            margin: 25px 0 12px;
+        }
+.event-page-5th-Alumni-Reunion #imagesDiv {
+            margin: 40px auto 25px;
+        }
+.event-page-5th-Alumni-Reunion .gallery-heading {
+            color: #234b70;
+            font-size: 26px;
+            font-weight: 600;
+            text-align: center;
+            margin: 0 0 8px;
+        }
+.event-page-5th-Alumni-Reunion .gallery-subheading {
+            color: #777777;
+            font-size: 14px;
+            line-height: 1.7;
+            text-align: center;
+            margin: 0 0 28px;
+        }
+.event-page-5th-Alumni-Reunion .eventdetailsulimages {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+            width: 100%;
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+        }
+.event-page-5th-Alumni-Reunion .eventdetailsulimages li {
+            list-style: none;
+            display: block;
+            float: none !important;
+            clear: none !important;
+            width: calc(25% - 15px);
+            padding: 8px;
+            margin: 0;
+            background: #ffffff;
+            border: 1px solid #e5e9ef;
+            border-radius: 8px;
+            box-shadow: 0 3px 12px rgba(0, 0, 0, 0.07);
+            box-sizing: border-box;
+            transition: transform 0.25s ease,
+                box-shadow 0.25s ease;
+        }
+.event-page-5th-Alumni-Reunion .eventdetailsulimages li:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 8px 20px rgba(35, 75, 112, 0.16);
+        }
+.event-page-5th-Alumni-Reunion .eventdetailsulimages li a {
+            display: block !important;
+            overflow: hidden;
+            border-radius: 5px;
+        }
+.event-page-5th-Alumni-Reunion .eventdetailsulimages li img {
+            display: block !important;
+            float: none !important;
+            width: 100%;
+            height: 180px;
+            max-width: 100%;
+            max-height: none;
+            object-fit: cover;
+            border-radius: 5px;
+            box-shadow: none;
+            transition: transform 0.3s ease;
+        }
+.event-page-5th-Alumni-Reunion .eventdetailsulimages li:hover img {
+            transform: scale(1.04);
+        }
+.event-page-5th-Alumni-Reunion .nopadding {
+            padding: 0 !important;
+        }
+.event-page-5th-Alumni-Reunion .clearClass {
+            clear: none !important;
+        }
+@media (max-width: 991px) {
+.event-page-5th-Alumni-Reunion .eventdetailsulimages li {
+                width: calc(33.333% - 14px);
+            }
+.event-page-5th-Alumni-Reunion .eventdetailsulimages li img {
+                height: 165px;
+            }
+.event-page-5th-Alumni-Reunion .event-description {
+                padding: 24px;
+            }
+}
+@media (max-width: 600px) {
+.event-page-5th-Alumni-Reunion .event-description {
+                padding: 18px;
+                font-size: 14px;
+                line-height: 1.8;
+            }
+.event-page-5th-Alumni-Reunion .event-card-title {
+                font-size: 21px;
+            }
+.event-page-5th-Alumni-Reunion .event-description p {
+                text-align: left;
+            }
+.event-page-5th-Alumni-Reunion .page_title2 #EventTitle {
+                font-size: 23px;
+            }
+.event-page-5th-Alumni-Reunion .eventdetailsulimages {
+                gap: 12px;
+            }
+.event-page-5th-Alumni-Reunion .eventdetailsulimages li {
+                width: calc(50% - 6px);
+                padding: 5px;
+            }
+.event-page-5th-Alumni-Reunion .eventdetailsulimages li img {
+                height: 125px;
+            }
+.event-page-5th-Alumni-Reunion .gallery-heading {
+                font-size: 22px;
+            }
+.event-page-5th-Alumni-Reunion .gallery-subheading {
+                padding: 0 10px;
+                font-size: 13px;
+            }
+}
+@media (max-width: 360px) {
+.event-page-5th-Alumni-Reunion .eventdetailsulimages li {
+                width: 100%;
+            }
+.event-page-5th-Alumni-Reunion .eventdetailsulimages li img {
+                height: 190px;
+            }
+}
+
+/* ===== 6th-Alumni-Reunion ===== */
+.event-page-6th-Alumni-Reunion .page_title2 #EventTitle {
+            color: #234b70;
+            text-align: center;
+            font-size: 28px;
+            font-weight: 600;
+            line-height: 1.4;
+            margin: 0;
+        }
+.event-page-6th-Alumni-Reunion .event-description {
+            max-width: 1100px;
+            margin: 25px auto 35px;
+            padding: 28px 32px;
+            background: #ffffff;
+            border: 1px solid #e4e9f0;
+            border-left: 4px solid #234b70;
+            border-radius: 8px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+            color: #444444;
+            font-size: 15px;
+            line-height: 1.9;
+            box-sizing: border-box;
+        }
+.event-page-6th-Alumni-Reunion .event-card-title {
+            color: #234b70;
+            font-size: 25px;
+            font-weight: 600;
+            line-height: 1.5;
+            text-align: center;
+            margin: 0 0 22px;
+            padding-bottom: 18px;
+            border-bottom: 2px solid #e7edf3;
+        }
+.event-page-6th-Alumni-Reunion .event-description p {
+            margin: 0 0 18px;
+            text-align: justify;
+        }
+.event-page-6th-Alumni-Reunion .event-description p:last-child {
+            margin-bottom: 0;
+        }
+.event-page-6th-Alumni-Reunion #imagesDiv {
+            margin: 40px auto 25px;
+        }
+.event-page-6th-Alumni-Reunion .gallery-heading {
+            color: #234b70;
+            font-size: 26px;
+            font-weight: 600;
+            text-align: center;
+            margin: 0 0 8px;
+        }
+.event-page-6th-Alumni-Reunion .gallery-subheading {
+            color: #777777;
+            font-size: 14px;
+            line-height: 1.7;
+            text-align: center;
+            margin: 0 0 28px;
+        }
+.event-page-6th-Alumni-Reunion .eventdetailsulimages {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+            width: 100%;
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+        }
+.event-page-6th-Alumni-Reunion .eventdetailsulimages li {
+            list-style: none;
+            display: block;
+            float: none;
+            width: calc(25% - 15px);
+            padding: 8px;
+            margin: 0;
+            background: #ffffff;
+            border: 1px solid #e5e9ef;
+            border-radius: 8px;
+            box-shadow: 0 3px 12px rgba(0, 0, 0, 0.07);
+            box-sizing: border-box;
+            transition: transform 0.25s ease,
+                box-shadow 0.25s ease;
+        }
+.event-page-6th-Alumni-Reunion .eventdetailsulimages li:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 8px 20px rgba(35, 75, 112, 0.16);
+        }
+.event-page-6th-Alumni-Reunion .eventdetailsulimages li a {
+            display: block !important;
+            overflow: hidden;
+            border-radius: 5px;
+        }
+.event-page-6th-Alumni-Reunion .eventdetailsulimages li img {
+            display: block !important;
+            float: none;
+            width: 100%;
+            height: 180px;
+            max-width: 100%;
+            max-height: none;
+            object-fit: cover;
+            border-radius: 5px;
+            box-shadow: none;
+            transition: transform 0.3s ease;
+        }
+.event-page-6th-Alumni-Reunion .eventdetailsulimages li:hover img {
+            transform: scale(1.04);
+        }
+.event-page-6th-Alumni-Reunion .nopadding {
+            padding: 0 !important;
+        }
+.event-page-6th-Alumni-Reunion .clearClass {
+            clear: none;
+        }
+@media (max-width: 991px) {
+.event-page-6th-Alumni-Reunion .eventdetailsulimages li {
+                width: calc(33.333% - 14px);
+            }
+.event-page-6th-Alumni-Reunion .eventdetailsulimages li img {
+                height: 165px;
+            }
+.event-page-6th-Alumni-Reunion .event-description {
+                padding: 24px;
+            }
+}
+@media (max-width: 600px) {
+.event-page-6th-Alumni-Reunion .event-description {
+                padding: 18px;
+                font-size: 14px;
+                line-height: 1.8;
+            }
+.event-page-6th-Alumni-Reunion .event-card-title {
+                font-size: 21px;
+            }
+.event-page-6th-Alumni-Reunion .event-description p {
+                text-align: left;
+            }
+.event-page-6th-Alumni-Reunion .page_title2 #EventTitle {
+                font-size: 23px;
+            }
+.event-page-6th-Alumni-Reunion .eventdetailsulimages {
+                gap: 12px;
+            }
+.event-page-6th-Alumni-Reunion .eventdetailsulimages li {
+                width: calc(50% - 6px);
+                padding: 5px;
+            }
+.event-page-6th-Alumni-Reunion .eventdetailsulimages li img {
+                height: 125px;
+            }
+.event-page-6th-Alumni-Reunion .gallery-heading {
+                font-size: 22px;
+            }
+.event-page-6th-Alumni-Reunion .gallery-subheading {
+                padding: 0 10px;
+                font-size: 13px;
+            }
+}
+@media (max-width: 360px) {
+.event-page-6th-Alumni-Reunion .eventdetailsulimages li {
+                width: 100%;
+            }
+.event-page-6th-Alumni-Reunion .eventdetailsulimages li img {
+                height: 190px;
+            }
+}
+
+/* ===== 7th-Alumni-Reunion ===== */
+.event-page-7th-Alumni-Reunion .event-description {
+            max-width: 1100px;
+            margin: 25px auto 35px;
+            padding: 28px 32px;
+            background: #ffffff;
+            border: 1px solid #e4e9f0;
+            border-left: 4px solid #234b70;
+            border-radius: 8px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+            color: #444444;
+            font-size: 15px;
+            line-height: 1.9;
+            box-sizing: border-box;
+        }
+.event-page-7th-Alumni-Reunion .event-card-title {
+            color: #234b70;
+            font-size: 27px;
+            font-weight: 600;
+            line-height: 1.5;
+            text-align: center;
+            margin: 0 0 22px;
+            padding-bottom: 18px;
+            border-bottom: 2px solid #e7edf3;
+        }
+.event-page-7th-Alumni-Reunion .event-description p {
+            margin: 0 0 18px;
+            text-align: justify;
+        }
+.event-page-7th-Alumni-Reunion .event-description p:last-child {
+            margin-bottom: 0;
+        }
+.event-page-7th-Alumni-Reunion #imagesDiv {
+            margin: 40px auto 25px;
+        }
+.event-page-7th-Alumni-Reunion .gallery-heading {
+            color: #234b70;
+            font-size: 26px;
+            font-weight: 600;
+            text-align: center;
+            margin: 0 0 8px;
+        }
+.event-page-7th-Alumni-Reunion .gallery-subheading {
+            color: #777777;
+            font-size: 14px;
+            line-height: 1.7;
+            text-align: center;
+            margin: 0 0 28px;
+        }
+.event-page-7th-Alumni-Reunion .eventdetailsulimages {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+            width: 100%;
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+        }
+.event-page-7th-Alumni-Reunion .eventdetailsulimages li {
+            list-style-type: none;
+            display: block;
+            float: none;
+
+            width: calc(25% - 15px);
+
+            padding: 8px;
+            margin: 0;
+
+            background: #ffffff;
+            border: 1px solid #e5e9ef;
+            border-radius: 8px;
+
+            box-shadow: 0 3px 12px rgba(0, 0, 0, 0.07);
+
+            box-sizing: border-box;
+
+            transition: transform 0.25s ease,
+                box-shadow 0.25s ease;
+        }
+.event-page-7th-Alumni-Reunion .eventdetailsulimages li:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 8px 20px rgba(35, 75, 112, 0.16);
+        }
+.event-page-7th-Alumni-Reunion .eventdetailsulimages li a {
+            display: block !important;
+            overflow: hidden;
+            border-radius: 5px;
+        }
+.event-page-7th-Alumni-Reunion .eventdetailsulimages li img {
+            display: block !important;
+            float: none;
+
+            width: 100%;
+            height: 180px;
+
+            max-width: 100%;
+            max-height: none;
+
+            object-fit: cover;
+
+            border-radius: 5px;
+            box-shadow: none;
+
+            transition: transform 0.3s ease;
+        }
+.event-page-7th-Alumni-Reunion .eventdetailsulimages li:hover img {
+            transform: scale(1.04);
+        }
+.event-page-7th-Alumni-Reunion .nopadding {
+            padding: 0px !important;
+        }
+.event-page-7th-Alumni-Reunion .clearClass {
+            clear: none;
+        }
+.event-page-7th-Alumni-Reunion .eventdetailsulimages li:nth-child(13), .event-page-7th-Alumni-Reunion .eventdetailsulimages li:nth-child(14), .event-page-7th-Alumni-Reunion .eventdetailsulimages li:nth-child(15) {
+            width: calc(25% - 15px);
+        }
+@media (max-width: 991px) {
+.event-page-7th-Alumni-Reunion .eventdetailsulimages li {
+                width: calc(33.333% - 14px);
+            }
+.event-page-7th-Alumni-Reunion .eventdetailsulimages li:nth-child(13), .event-page-7th-Alumni-Reunion .eventdetailsulimages li:nth-child(14), .event-page-7th-Alumni-Reunion .eventdetailsulimages li:nth-child(15) {
+                width: calc(33.333% - 14px);
+            }
+.event-page-7th-Alumni-Reunion .eventdetailsulimages li img {
+                height: 165px;
+            }
+.event-page-7th-Alumni-Reunion .event-description {
+                padding: 24px;
+            }
+}
+@media (max-width: 600px) {
+.event-page-7th-Alumni-Reunion .event-description {
+                padding: 18px;
+                font-size: 14px;
+                line-height: 1.8;
+            }
+.event-page-7th-Alumni-Reunion .event-card-title {
+                font-size: 21px;
+                line-height: 1.4;
+            }
+.event-page-7th-Alumni-Reunion .event-description p {
+                text-align: left;
+            }
+.event-page-7th-Alumni-Reunion .eventdetailsulimages {
+                gap: 12px;
+            }
+.event-page-7th-Alumni-Reunion .eventdetailsulimages li {
+                width: calc(50% - 6px);
+                padding: 5px;
+            }
+.event-page-7th-Alumni-Reunion .eventdetailsulimages li:nth-child(13), .event-page-7th-Alumni-Reunion .eventdetailsulimages li:nth-child(14), .event-page-7th-Alumni-Reunion .eventdetailsulimages li:nth-child(15) {
+                width: calc(50% - 6px);
+            }
+.event-page-7th-Alumni-Reunion .eventdetailsulimages li img {
+                height: 125px;
+            }
+.event-page-7th-Alumni-Reunion .gallery-heading {
+                font-size: 22px;
+            }
+.event-page-7th-Alumni-Reunion .gallery-subheading {
+                padding: 0 10px;
+                font-size: 13px;
+            }
+}
+@media (max-width: 360px) {
+.event-page-7th-Alumni-Reunion .eventdetailsulimages li {
+                width: 100%;
+            }
+.event-page-7th-Alumni-Reunion .eventdetailsulimages li:nth-child(13), .event-page-7th-Alumni-Reunion .eventdetailsulimages li:nth-child(14), .event-page-7th-Alumni-Reunion .eventdetailsulimages li:nth-child(15) {
+                width: 100%;
+            }
+.event-page-7th-Alumni-Reunion .eventdetailsulimages li img {
+                height: 190px;
+            }
+}
+
+/* ===== Alumni-Association-UET-Taxila-Hosts-Iftar-Dinner-for-Hostel-Students ===== */
+.event-page-Alumni-Association-UET-Taxila-Hosts-Iftar-Dinner-for-Hostel-Students .event-description {
+            max-width: 1100px;
+            margin: 25px auto 35px;
+            padding: 28px 32px;
+            background: #ffffff;
+            border: 1px solid #e4e9f0;
+            border-left: 4px solid #234b70;
+            border-radius: 6px;
+            color: #444444;
+            font-size: 15px;
+            line-height: 1.9;
+            box-sizing: border-box;
+        }
+.event-page-Alumni-Association-UET-Taxila-Hosts-Iftar-Dinner-for-Hostel-Students .event-description p {
+            margin: 0 0 18px;
+            text-align: justify;
+        }
+.event-page-Alumni-Association-UET-Taxila-Hosts-Iftar-Dinner-for-Hostel-Students .event-description h4 {
+            color: #234b70;
+            font-size: 19px;
+            font-weight: 600;
+            margin: 26px 0 12px;
+            padding-bottom: 8px;
+            border-bottom: 1px solid #e7edf3;
+        }
+.event-page-Alumni-Association-UET-Taxila-Hosts-Iftar-Dinner-for-Hostel-Students .event-summary {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+            margin-bottom: 28px;
+            padding: 18px;
+            background: #f2f6fa;
+            border-radius: 6px;
+            box-sizing: border-box;
+        }
+.event-page-Alumni-Association-UET-Taxila-Hosts-Iftar-Dinner-for-Hostel-Students .summary-item {
+            flex: 1 1 180px;
+            padding: 5px 12px;
+            border-left: 3px solid #d5a928;
+        }
+.event-page-Alumni-Association-UET-Taxila-Hosts-Iftar-Dinner-for-Hostel-Students .summary-item strong, .event-page-Alumni-Association-UET-Taxila-Hosts-Iftar-Dinner-for-Hostel-Students .summary-item span {
+            display: block;
+        }
+.event-page-Alumni-Association-UET-Taxila-Hosts-Iftar-Dinner-for-Hostel-Students .summary-item strong {
+            color: #234b70;
+            margin-bottom: 5px;
+            font-size: 14px;
+        }
+.event-page-Alumni-Association-UET-Taxila-Hosts-Iftar-Dinner-for-Hostel-Students .summary-item span {
+            color: #555555;
+            font-size: 14px;
+            line-height: 1.6;
+        }
+.event-page-Alumni-Association-UET-Taxila-Hosts-Iftar-Dinner-for-Hostel-Students #imagesDiv {
+            margin: 40px auto 25px;
+        }
+.event-page-Alumni-Association-UET-Taxila-Hosts-Iftar-Dinner-for-Hostel-Students .gallery-heading {
+            color: #234b70;
+            font-size: 25px;
+            font-weight: 600;
+            text-align: center;
+            margin: 0 0 8px;
+        }
+.event-page-Alumni-Association-UET-Taxila-Hosts-Iftar-Dinner-for-Hostel-Students .gallery-subheading {
+            color: #777777;
+            font-size: 14px;
+            text-align: center;
+            line-height: 1.6;
+            margin: 0 0 28px;
+        }
+.event-page-Alumni-Association-UET-Taxila-Hosts-Iftar-Dinner-for-Hostel-Students .eventdetailsulimages {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+            padding: 0;
+            margin: 0;
+            width: 100%;
+            box-sizing: border-box;
+        }
+.event-page-Alumni-Association-UET-Taxila-Hosts-Iftar-Dinner-for-Hostel-Students .eventdetailsulimages li {
+            float: none;
+            display: block;
+            width: calc(25% - 15px);
+            padding: 8px;
+            margin: 0;
+            list-style: none;
+            background: #ffffff;
+            border: 1px solid #e5e9ef;
+            border-radius: 8px;
+            box-shadow: 0 3px 12px rgba(0, 0, 0, 0.07);
+            box-sizing: border-box;
+            transition: transform 0.25s ease, box-shadow 0.25s ease;
+        }
+.event-page-Alumni-Association-UET-Taxila-Hosts-Iftar-Dinner-for-Hostel-Students .eventdetailsulimages li:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 8px 20px rgba(35, 75, 112, 0.16);
+        }
+.event-page-Alumni-Association-UET-Taxila-Hosts-Iftar-Dinner-for-Hostel-Students .eventdetailsulimages li a {
+            display: block !important;
+            overflow: hidden;
+            border-radius: 5px;
+        }
+.event-page-Alumni-Association-UET-Taxila-Hosts-Iftar-Dinner-for-Hostel-Students .eventdetailsulimages li img {
+            display: block !important;
+            float: none;
+            width: 100%;
+            height: 180px;
+            max-height: none;
+            max-width: 100%;
+            object-fit: cover;
+            border-radius: 5px;
+            box-shadow: none;
+            transition: transform 0.3s ease;
+        }
+.event-page-Alumni-Association-UET-Taxila-Hosts-Iftar-Dinner-for-Hostel-Students .eventdetailsulimages li:hover img {
+            transform: scale(1.04);
+        }
+.event-page-Alumni-Association-UET-Taxila-Hosts-Iftar-Dinner-for-Hostel-Students .nopadding {
+            padding: 0 !important;
+        }
+.event-page-Alumni-Association-UET-Taxila-Hosts-Iftar-Dinner-for-Hostel-Students .clearClass {
+            clear: none;
+        }
+@media (max-width: 991px) {
+.event-page-Alumni-Association-UET-Taxila-Hosts-Iftar-Dinner-for-Hostel-Students .eventdetailsulimages li {
+                width: calc(33.333% - 14px);
+            }
+.event-page-Alumni-Association-UET-Taxila-Hosts-Iftar-Dinner-for-Hostel-Students .eventdetailsulimages li img {
+                height: 165px;
+            }
+.event-page-Alumni-Association-UET-Taxila-Hosts-Iftar-Dinner-for-Hostel-Students .event-description {
+                padding: 24px;
+            }
+}
+@media (max-width: 600px) {
+.event-page-Alumni-Association-UET-Taxila-Hosts-Iftar-Dinner-for-Hostel-Students .event-description {
+                padding: 18px;
+                font-size: 14px;
+                line-height: 1.8;
+            }
+.event-page-Alumni-Association-UET-Taxila-Hosts-Iftar-Dinner-for-Hostel-Students .event-description p {
+                text-align: left;
+            }
+.event-page-Alumni-Association-UET-Taxila-Hosts-Iftar-Dinner-for-Hostel-Students .event-description h4 {
+                font-size: 17px;
+            }
+.event-page-Alumni-Association-UET-Taxila-Hosts-Iftar-Dinner-for-Hostel-Students .event-summary {
+                padding: 12px;
+                gap: 12px;
+            }
+.event-page-Alumni-Association-UET-Taxila-Hosts-Iftar-Dinner-for-Hostel-Students .summary-item {
+                flex-basis: 100%;
+            }
+.event-page-Alumni-Association-UET-Taxila-Hosts-Iftar-Dinner-for-Hostel-Students .eventdetailsulimages {
+                gap: 12px;
+            }
+.event-page-Alumni-Association-UET-Taxila-Hosts-Iftar-Dinner-for-Hostel-Students .eventdetailsulimages li {
+                width: calc(50% - 6px);
+                padding: 5px;
+            }
+.event-page-Alumni-Association-UET-Taxila-Hosts-Iftar-Dinner-for-Hostel-Students .eventdetailsulimages li img {
+                height: 125px;
+            }
+.event-page-Alumni-Association-UET-Taxila-Hosts-Iftar-Dinner-for-Hostel-Students .gallery-heading {
+                font-size: 22px;
+            }
+.event-page-Alumni-Association-UET-Taxila-Hosts-Iftar-Dinner-for-Hostel-Students .gallery-subheading {
+                font-size: 13px;
+                padding: 0 10px;
+            }
+}
+@media (max-width: 360px) {
+.event-page-Alumni-Association-UET-Taxila-Hosts-Iftar-Dinner-for-Hostel-Students .eventdetailsulimages li {
+                width: 100%;
+            }
+.event-page-Alumni-Association-UET-Taxila-Hosts-Iftar-Dinner-for-Hostel-Students .eventdetailsulimages li img {
+                height: 190px;
+            }
+}
+
+/* ===== Delegation-of-1st-batch-of-Civil-Alumni-visited-UET-Taxila ===== */
+.event-page-Delegation-of-1st-batch-of-Civil-Alumni-visited-UET-Taxila .event-description {
+            background: #f7f9fc;
+            border-left: 5px solid #234b70;
+            padding: 25px 30px;
+            margin: 20px 0 30px;
+            border-radius: 6px;
+            box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+            line-height: 1.8;
+            color: #444;
+            text-align: justify;
+        }
+.event-page-Delegation-of-1st-batch-of-Civil-Alumni-visited-UET-Taxila .event-description h4 {
+            color: #234b70;
+            margin-top: 0;
+            margin-bottom: 15px;
+            font-size: 22px;
+            font-weight: 600;
+        }
+.event-page-Delegation-of-1st-batch-of-Civil-Alumni-visited-UET-Taxila .event-description p {
+            margin-bottom: 14px;
+            font-size: 15px;
+        }
+.event-page-Delegation-of-1st-batch-of-Civil-Alumni-visited-UET-Taxila .event-label {
+            display: inline-block;
+            background: #e9f0f7;
+            color: #234b70;
+            padding: 6px 13px;
+            border-radius: 20px;
+            font-size: 13px;
+            font-weight: 600;
+            margin-bottom: 15px;
+        }
+.event-page-Delegation-of-1st-batch-of-Civil-Alumni-visited-UET-Taxila .gallery-heading {
+            text-align: center;
+            color: #234b70;
+            font-size: 26px;
+            font-weight: 600;
+            margin: 35px 0 8px;
+        }
+.event-page-Delegation-of-1st-batch-of-Civil-Alumni-visited-UET-Taxila .gallery-subtitle {
+            text-align: center;
+            color: #666;
+            font-size: 15px;
+            margin-bottom: 25px;
+        }
+.event-page-Delegation-of-1st-batch-of-Civil-Alumni-visited-UET-Taxila .eventdetailsulimages {
+            display: flex;
+            flex-wrap: wrap;
+            padding: 0;
+            margin: 0 -10px;
+            list-style: none;
+        }
+.event-page-Delegation-of-1st-batch-of-Civil-Alumni-visited-UET-Taxila .eventdetailsulimages li {
+            list-style: none;
+            width: 25%;
+            padding: 10px;
+            box-sizing: border-box;
+        }
+.event-page-Delegation-of-1st-batch-of-Civil-Alumni-visited-UET-Taxila .eventdetailsulimages li a {
+            display: block;
+            overflow: hidden;
+            background: #fff;
+            border-radius: 8px;
+            box-shadow: 0 3px 12px rgba(0, 0, 0, 0.12);
+            transition: transform 0.25s ease, box-shadow 0.25s ease;
+        }
+.event-page-Delegation-of-1st-batch-of-Civil-Alumni-visited-UET-Taxila .eventdetailsulimages li a:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 7px 18px rgba(0, 0, 0, 0.2);
+        }
+.event-page-Delegation-of-1st-batch-of-Civil-Alumni-visited-UET-Taxila .eventdetailsulimages li img {
+            display: block !important;
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+            border-radius: 8px;
+            transition: transform 0.3s ease;
+        }
+.event-page-Delegation-of-1st-batch-of-Civil-Alumni-visited-UET-Taxila .eventdetailsulimages li a:hover img {
+            transform: scale(1.04);
+        }
+.event-page-Delegation-of-1st-batch-of-Civil-Alumni-visited-UET-Taxila .clearClass {
+            clear: none;
+        }
+.event-page-Delegation-of-1st-batch-of-Civil-Alumni-visited-UET-Taxila .nopadding {
+            padding: 0 !important;
+        }
+@media (max-width: 991px) {
+.event-page-Delegation-of-1st-batch-of-Civil-Alumni-visited-UET-Taxila .eventdetailsulimages li {
+                width: 33.333%;
+            }
+}
+@media (max-width: 767px) {
+.event-page-Delegation-of-1st-batch-of-Civil-Alumni-visited-UET-Taxila .event-description {
+                padding: 20px;
+            }
+.event-page-Delegation-of-1st-batch-of-Civil-Alumni-visited-UET-Taxila .eventdetailsulimages li {
+                width: 50%;
+            }
+.event-page-Delegation-of-1st-batch-of-Civil-Alumni-visited-UET-Taxila .eventdetailsulimages li img {
+                height: 160px;
+            }
+.event-page-Delegation-of-1st-batch-of-Civil-Alumni-visited-UET-Taxila .gallery-heading {
+                font-size: 23px;
+            }
+}
+@media (max-width: 420px) {
+.event-page-Delegation-of-1st-batch-of-Civil-Alumni-visited-UET-Taxila .eventdetailsulimages li {
+                width: 100%;
+            }
+.event-page-Delegation-of-1st-batch-of-Civil-Alumni-visited-UET-Taxila .eventdetailsulimages li img {
+                height: 220px;
+            }
+}

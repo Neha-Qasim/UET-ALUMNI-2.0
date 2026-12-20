@@ -1,0 +1,1946 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1" />
+    <title>Events | University of Engineering and Technology, Taxila</title>
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css?family=Open+Sans:300,300italic,400,400italic,600,600italic,700,700italic,800,800italic"
+        type="text/css" />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Raleway:100,200,300,400,500,600,700,800,900"
+        type="text/css" />
+    <link rel="stylesheet" href="../cssuetauto/reset.css" type="text/css" />
+    <link rel="stylesheet" href="../cssuetauto/style.css?s=11" type="text/css" />
+    <link rel="stylesheet" href="../cssuetauto/uetautomated.css?s=6" type="text/css" />
+    <link rel="stylesheet" href="../cssuetauto/font-awesome/css/font-awesome.min.css" />
+    <!-- responsive devices styles -->
+    <link rel="stylesheet" href="../cssuetauto/responsive-leyouts.css" type="text/css" media="screen" />
+    <!-- animations -->
+    <link rel="stylesheet" href="../cssuetauto/animations/css/animations.min.css" type="text/css" media="all" />
+    <!-- mega menu -->
+    <link rel="stylesheet" href="../cssuetauto/mainmenu/stickytwo.css?s=2" type="text/css" />
+    <link rel="stylesheet" href="../cssuetauto/mainmenu/bootstrap.min.css" type="text/css" />
+    <link rel="stylesheet" href="../cssuetauto/mainmenu/demo.css?a=1" type="text/css" />
+    <link rel="stylesheet" href="../cssuetauto/mainmenu/menu.css" type="text/css" />
+    <!-- slide panel -->
+    <link rel="stylesheet" type="text/css" href="../cssuetauto/slidepanel/slidepanel.css" />
+    <!-- carousel -->
+    <link rel="stylesheet" href="../cssuetauto/carousel/flexslider.css" type="text/css" media="screen" />
+    <link rel="stylesheet" href="../cssuetauto/carousel/skin.css" type="text/css" />
+    <link rel="stylesheet" href="../cssuetauto/lightbox/jquery.fancybox.css" type="text/css" media="screen" />
+    <style type="text/css">
+        #header {
+            box-shadow: 0 1px 5px rgba(0, 0, 0, 0.1);
+        }
+
+        /* Keep logo, university name and external links in one row */
+        #header .logoarea>.container-fluid {
+            display: flex;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        /* Logo and university name: left side */
+        #header .logoarea>.container-fluid>.col-md-7 {
+            display: flex;
+            align-items: center;
+            width: 58.333333%;
+            float: none;
+        }
+
+        /* External links: right side */
+        #header .logoarea>.container-fluid>.right_links {
+            width: 41.666667%;
+            float: none;
+        }
+
+        #header .right_links ul {
+            display: flex;
+            justify-content: flex-end;
+            align-items: center;
+            flex-wrap: wrap;
+            list-style: none;
+            padding-left: 0;
+            margin: 5px 0;
+        }
+
+        #header .right_links ul li {
+            float: none;
+            width: auto;
+            padding: 3px 5px;
+        }
+
+        /* Center the main navigation bar */
+        #header .navbar-collapse {
+            text-align: center;
+        }
+
+        #header .navbar-nav {
+            float: none;
+            display: inline-block;
+            vertical-align: top;
+        }
+
+        #header .navbar-nav>li {
+            float: none;
+            display: inline-block;
+        }
+
+        /* Responsive layout */
+        @media (max-width: 991px) {
+            #header .logoarea>.container-fluid {
+                display: block;
+            }
+
+            #header .logoarea>.container-fluid>.col-md-7,
+            #header .logoarea>.container-fluid>.right_links {
+                width: 100%;
+            }
+
+            #header .right_links ul {
+                justify-content: center;
+            }
+        }
+
+        @media (max-width: 767px) {
+            #header .logoarea>.container-fluid>.col-md-7 {
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+
+            #header .logoarea .logo-text {
+                text-align: center;
+            }
+
+            #header .navbar-nav {
+                display: block;
+            }
+
+            #header .navbar-nav>li {
+                display: block;
+            }
+        }
+    </style>
+
+    <!-- ######### JS FILES ######### -->
+    <script src="../jsuetauto/universal/jquery.js" type="b746fba4b7e7088f5dfe2d66-text/javascript"></script>
+    <script src="../jsuetauto/masterslider/jquery.easing.min.js"
+        type="b746fba4b7e7088f5dfe2d66-text/javascript"></script>
+    <script src="../jsuetauto/mainmenu/bootstrap.min.js" type="b746fba4b7e7088f5dfe2d66-text/javascript"></script>
+    <script src="../jsuetauto/scrolltotop/totop.js" type="b746fba4b7e7088f5dfe2d66-text/javascript"></script>
+    <script src="../jsuetauto/tabs/assets/js/responsive-tabs.min.js"
+        type="b746fba4b7e7088f5dfe2d66-text/javascript"></script>
+    <script src="../jsuetauto/accordion/custom.js" type="b746fba4b7e7088f5dfe2d66-text/javascript"></script>
+    <script type="b746fba4b7e7088f5dfe2d66-text/javascript">
+
+        $(document).ready(function () {
+            if ($('#licertification').length > 0) {
+                $('#licertification').trigger('click');
+            }
+            if ($('#ContentPlaceHolder1_gvNotices tr').length > 0) {
+                var stIndex = $('#ContentPlaceHolder1_gvNotices tr').length - 3;
+                $('#ContentPlaceHolder1_gvNotices tr').each(function (index, item) {
+                    if (index >= stIndex)
+                        $(this).find('img').remove()
+                });
+            }
+        });
+    
+        </script>
+</head>
+
+<body>
+    <header id="header">
+        <div class="wrapper">
+            <div class="logoarea row" style="margin: 0px">
+                <div class="container-fluid">
+                    <div class="col-md-7 col-sm-12 col-xs-12" style="padding: 0px">
+                        <div class="col-md-2 col-sm-12 col-xs-12 logodiv">
+                            <a href="/" id="logo" title="Home Page">
+                                <img src="../images/Logos/uettaxila_logo.png" alt="University Logo" class="logo-img">
+                            </a>
+                        </div>
+                        <div class="col-md-10 col-sm-12 col-xs-12 logo-text" style="">
+                            <span class="logofulltext">University of Engineering and Technology, Taxila</span>
+                        </div>
+                    </div>
+                    <div class="col-md-5 col-sm-12 col-xs-12 right_links">
+                        <ul class="row center" style="width: 100%">
+                            <li class="link col-md-2 col-sm-2 col-xs-2">
+                                <a href="http://amsys.uettaxila.edu.pk/" class="bordered" target="_blank"
+                                    title="Academic Management System">AMSYS</a>
+                            </li>
+                            <li class="link col-md-2 col-sm-2 col-xs-2">
+                                <a href="http://erp.uettaxila.edu.pk/" class="bordered" target="_blank"
+                                    title="ERP">ERP</a>
+                            </li>
+                            <li class="link col-md-2 col-sm-2 col-xs-2">
+                                <a href="https://aka.ms/devtoolsforteaching" class="bordered" target="_blank"
+                                    title="Software">Software</a>
+                            </li>
+                            <li class="link col-md-2 col-sm-2 col-xs-2">
+                                <a href="http://helpdesk.uettaxila.edu.pk" class="bordered" target="_blank"
+                                    title="Help Desk">Help</a>
+                            </li>
+                            <li style="display: none">
+                                <div class="weatherdata">
+                                    <a href="https://web.uettaxila.edu.pk/Weather_Data">
+                                        <span style="color: #fff; font-size: 16px; display: block">
+                                            <img src="../images/MainPage/weatherData.png" alt="Weather Data" width="28"
+                                                height="29" style="vertical-align: middle" title="Weather Data">Weather
+                                            Data
+
+                                        </span>
+                                    </a>
+                                </div>
+                            </li>
+                        </ul>
+                        <ul class="row center" style="width: 100%">
+                            <li class="link col-md-2 col-sm-2 col-xs-2">
+                                <a href="https://outlook.office.com/mail/" class="bordered" target="_blank"
+                                    title="Mail">Mail</a>
+                            </li>
+                            <li class="link col-md-2 col-sm-2 col-xs-2">
+                                <a href="https://web.uettaxila.edu.pk/ITservices" class="bordered" target="_blank"
+                                    title="IT Services">IT Services</a>
+                            </li>
+                            <li class="link col-md-2 col-sm-2 col-xs-2">
+                                <a href="https://web.uettaxila.edu.pk/Alumni/Index" class="bordered" target="_blank"
+                                    title="Alumni">Alumni</a>
+                            </li>
+                            <li class="link col-md-2 col-sm-2 col-xs-2">
+                                <a href="https://library-koha.uettaxila.edu.pk:9016/" class="bordered" target="_blank"
+                                    title="Alumni">Library iPortal</a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="menu_main" style="clear: both;">
+                <div class="container-fluid">
+                    <div class="navbar yamm navbar-default">
+                        <div class="container-fluid">
+                            <div class="navbar-header">
+                                <div class="navbar-toggle .navbar-collapse .pull-right " data-toggle="collapse"
+                                    data-target="#navbar-collapse-1">
+                                    <span>Menu</span>
+                                    <button type="button" aria-label="Menu">
+                                        <i class="fa fa-bars"></i>
+                                    </button>
+                                </div>
+                            </div>
+                            <div id="navbar-collapse-1" class="navbar-collapse collapse">
+                                <ul class="nav navbar-nav">
+                                    <li>
+                                        <a href="/" class="active">Home</a>
+                                    </li>
+                                    <li class="dropdown yamm-fw">
+                                        <a href="#" data-toggle="dropdown" class="dropdown-toggle"
+                                            title="About">About</a>
+                                        <ul class="dropdown-menu">
+                                            <li>
+                                                <div class="yamm-content">
+                                                    <div class="row">
+                                                        <ul class="col-sm-6 col-md-3 list-unstyled ">
+                                                            <li>
+                                                                <p>About</p>
+                                                            </li>
+                                                            <li>
+                                                                <img src="../images/Menu/menuAbout.jpg" alt="About"
+                                                                    class="img_left4">
+                                                                <br>
+                                                                <br>
+                                                                <br>
+                                                                <br>
+                                                                <br>
+                                                                <br>
+                                                            </li>
+                                                        </ul>
+                                                        <ul class="col-sm-6 col-md-3 list-unstyled ">
+                                                            <li>
+                                                                <p>Overview</p>
+                                                            </li>
+                                                            <li>
+                                                                <a href="/AboutUs" title="About Us">
+                                                                    <i class="fa fa-angle-right"></i>
+                                                                    About UET Taxila
+                                                                </a>
+                                                            </li>
+                                                            <li>
+                                                                <a href="/Mission_Vision" title="Mission Vision">
+                                                                    <i class="fa fa-angle-right"></i>
+                                                                    Vision, Mission & Core Values
+                                                                </a>
+                                                            </li>
+                                                            <li>
+                                                                <a href="/Rules" title="Rules">
+                                                                    <i class="fa fa-angle-right"></i>
+                                                                    Rules, Regulations & Statutes
+                                                                </a>
+                                                            </li>
+                                                            <li>
+                                                                <a href="/Womenact" title="Women Act">
+                                                                    <i class="fa fa-angle-right"></i>
+                                                                    Women Harassment Act 2010
+                                                                </a>
+                                                            </li>
+                                                            <li>
+                                                                <a href="/CodeofConduct" title="Code of Conduct">
+                                                                    <i class="fa fa-angle-right"></i>
+                                                                    Code of Conduct Peace &amp;Security
+                                                                </a>
+                                                            </li>
+                                                            <li>
+                                                                <a href="/Budget" title="Budget">
+                                                                    <i class="fa fa-angle-right"></i>
+                                                                    Budget
+                                                                </a>
+                                                            </li>
+                                                        </ul>
+                                                        <ul class="col-sm-6 col-md-3 list-unstyled ">
+                                                            <li>
+                                                                <p>Administrative Bodies</p>
+                                                            </li>
+                                                            <li>
+                                                                <a href="/Syndicate.aspx" title="Syndicate">
+                                                                    <i class="fa fa-angle-right"></i>
+                                                                    Syndicate
+                                                                </a>
+                                                            </li>
+                                                            <li>
+                                                                <a href="/AcademicCouncil.aspx"
+                                                                    title="Academic Council">
+                                                                    <i class="fa fa-angle-right"></i>
+                                                                    Academic Council
+                                                                </a>
+                                                            </li>
+                                                            <li>
+                                                                <a href="/SelectionBoard.aspx" title="Selection Board">
+                                                                    <i class="fa fa-angle-right"></i>
+                                                                    Selection Board
+                                                                </a>
+                                                            </li>
+                                                            <li>
+                                                                <a href="/BoardofFaculties.aspx"
+                                                                    title="Board of Faculties">
+                                                                    <i class="fa fa-angle-right"></i>
+                                                                    Board of Faculties
+                                                                </a>
+                                                            </li>
+                                                            <li>
+                                                                <a href="/BoardofStudies.aspx" title="Board of Studies">
+                                                                    <i class="fa fa-angle-right"></i>
+                                                                    Board of Studies
+                                                                </a>
+                                                            </li>
+                                                            <li>
+                                                                <a href="/MinutesofMeetings.aspx"
+                                                                    title="Minutes of Meetings">
+                                                                    <i class="fa fa-angle-right"></i>
+                                                                    Minutes of Meetings
+                                                                </a>
+                                                            </li>
+                                                        </ul>
+                                                        <ul class="col-sm-6 col-md-3 list-unstyled ">
+                                                            <li>
+                                                                <p>Administration</p>
+                                                            </li>
+                                                            <li>
+                                                                <a href="vcoffice.aspx" title="VC Office">
+                                                                    <i class="fa fa-angle-right"></i>
+                                                                    About Vice Chancellor
+                                                                </a>
+                                                            </li>
+                                                            <li>
+                                                                <a href="/Leadership.aspx" title="Leadership">
+                                                                    <i class="fa fa-angle-right"></i>
+                                                                    Leadership & Core Team
+                                                                </a>
+                                                            </li>
+                                                            <li>
+                                                                <a href="/VCOffice.aspx" title="VC Office">
+                                                                    <i class="fa fa-angle-right"></i>
+                                                                    Vice Chancellor's Office
+                                                                </a>
+                                                            </li>
+                                                            <li>
+                                                                <a href="/RegistrarOffice.aspx"
+                                                                    title="Registrar Office">
+                                                                    <i class="fa fa-angle-right"></i>
+                                                                    Registrar Office
+                                                                </a>
+                                                            </li>
+                                                            <li>
+                                                                <a href="/TreasurerOffice.aspx"
+                                                                    title="Treasurer Office">
+                                                                    <i class="fa fa-angle-right"></i>
+                                                                    Treasurer Office
+                                                                </a>
+                                                            </li>
+                                                            <li>
+                                                                <a href="/NARC.aspx" title="NARC">
+                                                                    <i class="fa fa-angle-right"></i>
+                                                                    NARC Office
+                                                                </a>
+                                                            </li>
+                                                            <li>
+                                                                <a href="/ControllerExamOffice.aspx"
+                                                                    title="Controller Exam Office">
+                                                                    <i class="fa fa-angle-right"></i>
+                                                                    Controller of Examinations Office
+                                                                </a>
+                                                            </li>
+                                                            <li>
+                                                                <a href="/PDOffice.aspx" title="PD Office">
+                                                                    <i class="fa fa-angle-right"></i>
+                                                                    Planning & Development Office
+                                                                </a>
+                                                            </li>
+                                                            <li>
+                                                                <a href="/EstateOffice.aspx" title="Estate Office">
+                                                                    <i class="fa fa-angle-right"></i>
+                                                                    Estate Office
+                                                                </a>
+                                                            </li>
+                                                        </ul>
+                                                    </div>
+                                                </div>
+                                            </li>
+                                        </ul>
+                                    </li>
+                                    <li class="dropdown yamm-fw">
+                                        <a href="/#" data-toggle="dropdown" class="dropdown-toggle"
+                                            title="Admissions">Admissions</a>
+                                        <ul class="dropdown-menu">
+                                            <li>
+                                                <div class="yamm-content">
+                                                    <div class="row">
+                                                        <ul class="col-sm-6 col-md-3 list-unstyled ">
+                                                            <li>
+                                                                <p>Admissions</p>
+                                                            </li>
+                                                            <li>
+                                                                <img src="../images/Menu/menuAdmissions.jpg?s=1"
+                                                                    alt="Admissions" class="img_left4">
+                                                                <br>
+                                                                <br>
+                                                                <br>
+                                                                <br>
+                                                                <br>
+                                                                <br>
+                                                            </li>
+                                                        </ul>
+                                                        <ul class="col-sm-6 col-md-3 list-unstyled ">
+                                                            <li>
+                                                                <p>Programs</p>
+                                                            </li>
+                                                            <li>
+                                                                <a href="/UGprogram.aspx" title="UG Program">
+                                                                    <i class="fa fa-angle-right"></i>
+                                                                    Undergraduate Programs
+                                                                </a>
+                                                            </li>
+                                                            <li>
+                                                                <a href="/PGprogram.aspx" title="PG Program">
+                                                                    <i class="fa fa-angle-right"></i>
+                                                                    Graduate/Post Graduate
+                                                                </a>
+                                                            </li>
+                                                            <li>
+                                                                <a href="/PhDprogram.aspx" title="PhD Program">
+                                                                    <i class="fa fa-angle-right"></i>
+                                                                    Doctoral
+                                                                </a>
+                                                            </li>
+                                                            <li>
+                                                                <a href="/Certifications.aspx" title="Certifications">
+                                                                    <i class="fa fa-angle-right"></i>
+                                                                    Certifications
+                                                                </a>
+                                                            </li>
+                                                        </ul>
+                                                        <ul class="col-sm-6 col-md-3 list-unstyled ">
+                                                            <li>
+                                                                <p>Procedures</p>
+                                                            </li>
+                                                            <li>
+                                                                <a href="http://admissions.uettaxila.edu.pk/ProcedureAndRequirements.php"
+                                                                    title="How to Apply for admission">
+                                                                    <i class="fa fa-angle-right"></i>
+                                                                    How to Apply
+                                                                </a>
+                                                            </li>
+                                                            <li>
+                                                                <a href="http://admissions.uettaxila.edu.pk/My_UET.php"
+                                                                    title="Apply for Admissions">
+                                                                    <i class="fa fa-angle-right"></i>
+                                                                    Online Admissions
+                                                                </a>
+                                                            </li>
+                                                            <li>
+                                                                <a href="http://admissions.uettaxila.edu.pk/Seats_Allocation.php"
+                                                                    title="Seats Allocation">
+                                                                    <i class="fa fa-angle-right"></i>
+                                                                    Categories & Seats
+                                                                </a>
+                                                            </li>
+                                                            <li>
+                                                                <a href="http://admissions.uettaxila.edu.pk/Fees.php"
+                                                                    title="Fees">
+                                                                    <i class="fa fa-angle-right"></i>
+                                                                    Fee
+                                                                </a>
+                                                            </li>
+                                                        </ul>
+                                                        <ul class="col-sm-6 col-md-3 list-unstyled ">
+                                                            <li>
+                                                                <p>Information</p>
+                                                            </li>
+                                                            <li>
+                                                                <a href="http://admissions.uettaxila.edu.pk/Merit_List.php"
+                                                                    title="Merit Lists">
+                                                                    <i class="fa fa-angle-right"></i>
+                                                                    Merit Lists
+                                                                </a>
+                                                            </li>
+                                                            <li>
+                                                                <a href="/MigrationRules.aspx" title="Migration Rules">
+                                                                    <i class="fa fa-angle-right"></i>
+                                                                    Migration Rules
+                                                                </a>
+                                                            </li>
+                                                            <li>
+                                                                <a href="http://admissions.uettaxila.edu.pk"
+                                                                    title="Admission Notices">
+                                                                    <i class="fa fa-angle-right"></i>
+                                                                    Admission Notices
+                                                                </a>
+                                                            </li>
+                                                            <li>
+                                                                <a href="http://admissions.uettaxila.edu.pk/Schedule.php"
+                                                                    title="Admission Schedule">
+                                                                    <i class="fa fa-angle-right"></i>
+                                                                    Admission Schedule
+                                                                </a>
+                                                            </li>
+                                                            <li>
+                                                                <a href="http://admissions.uettaxila.edu.pk/ProcedureAndRequirements2.php"
+                                                                    title="Entry Test Requirements">
+                                                                    <i class="fa fa-angle-right"></i>
+                                                                    Entry Test
+                                                                </a>
+                                                            </li>
+                                                            <li>
+                                                                <a href="https://admissions.uettaxila.edu.pk/ProspectusAvailability.php"
+                                                                    title="Undergraduate Prospectus">
+                                                                    <i class="fa fa-angle-right"></i>
+                                                                    Undergraduate Prospectus
+                                                                </a>
+                                                            </li>
+                                                        </ul>
+                                                    </div>
+                                                </div>
+                                            </li>
+                                        </ul>
+                                    </li>
+                                    <li class="dropdown yamm-fw">
+                                        <a href="#" data-toggle="dropdown" class="dropdown-toggle"
+                                            title="Academics">Academics</a>
+                                        <ul class="dropdown-menu">
+                                            <li>
+                                                <div class="yamm-content">
+                                                    <div class="row">
+                                                        <ul class="col-sm-6 col-md-3 list-unstyled ">
+                                                            <li>
+                                                                <p>Academics</p>
+                                                            </li>
+                                                            <li>
+                                                                <img src="../images/Menu/menuAcademics.jpg"
+                                                                    alt="Academics" class="img_left4">
+                                                                <br>
+                                                                <br>
+                                                                <br>
+                                                                <br>
+                                                                <br>
+                                                                <br>
+                                                            </li>
+                                                        </ul>
+                                                        <ul class="col-sm-6 col-md-3 list-unstyled ">
+                                                            <li>
+                                                                <p>Main Links</p>
+                                                            </li>
+                                                            <li>
+                                                                <a href="/AcademicHeads.aspx" title="Academic Heads">
+                                                                    <i class="fa fa-angle-right"></i>
+                                                                    Academic Heads
+                                                                </a>
+                                                            </li>
+                                                            <li>
+                                                                <a href="/Departments.aspx" title="Departments">
+                                                                    <i class="fa fa-angle-right"></i>
+                                                                    Departments
+                                                                </a>
+                                                            </li>
+                                                            <li>
+                                                                <a href="/Programs.aspx" title="Programs">
+                                                                    <i class="fa fa-angle-right"></i>
+                                                                    Programs
+                                                                </a>
+                                                            </li>
+                                                            <li>
+                                                                <a href="https://web.uettaxila.edu.pk/iat/index.asp"
+                                                                    title="Institute of Applied Technologies">
+                                                                    <i class="fa fa-angle-right"></i>
+                                                                    Institute of Applied Technologies
+                                                                </a>
+                                                            </li>
+                                                            <li>
+                                                                <a href="/AcademicSchedule.aspx"
+                                                                    title="Academic Schedule">
+                                                                    <i class="fa fa-angle-right"></i>
+                                                                    Academic Schedule
+                                                                </a>
+                                                            </li>
+                                                            <li>
+                                                                <a href="http://amsys.uettaxila.edu.pk/"
+                                                                    title="Academics Management System">
+                                                                    <i class="fa fa-angle-right"></i>
+                                                                    AMSYS
+                                                                </a>
+                                                            </li>
+                                                            <li>
+                                                                <a href="http://erp.uettaxila.edu.pk/" title="ERP">
+                                                                    <i class="fa fa-angle-right"></i>
+                                                                    ERP Application
+                                                                </a>
+                                                            </li>
+                                                        </ul>
+                                                        <ul class="col-sm-6 col-md-3 list-unstyled ">
+                                                            <li>
+                                                                <p>Faculties</p>
+                                                            </li>
+                                                            <li>
+                                                                <a href="/Faculty/FBSH.aspx"
+                                                                    title="Faculty of Basic Sciences & Humanities">
+                                                                    <i class="fa fa-angle-right"></i>
+                                                                    Basic Sciences & Humanities
+                                                                </a>
+                                                            </li>
+                                                            <li>
+                                                                <a href="/Faculty/FCEE.aspx"
+                                                                    title="Faculty of Civil & Environmental Engineering">
+                                                                    <i class="fa fa-angle-right"></i>
+                                                                    Civil & Environmental Engineering
+                                                                </a>
+                                                            </li>
+                                                            <li>
+                                                                <a href="/Faculty/FEEE.aspx"
+                                                                    title="Faculty of Electronics & Electrical Engineering">
+                                                                    <i class="fa fa-angle-right"></i>
+                                                                    Electronics & Electrical Engineering
+                                                                </a>
+                                                            </li>
+                                                            <li>
+                                                                <a href="/Faculty/FMAE.aspx"
+                                                                    title="Faculty of Mechanical & Aeronautical Engineering">
+                                                                    <i class="fa fa-angle-right"></i>
+                                                                    Mechanical & Aeronautical Engineering
+                                                                </a>
+                                                            </li>
+                                                            <li>
+                                                                <a href="/Faculty/FTIE.aspx"
+                                                                    title="Faculty of Telecom & Information Engineering">
+                                                                    <i class="fa fa-angle-right"></i>
+                                                                    Telecom & Information Engineering
+                                                                </a>
+                                                            </li>
+                                                            <li>
+                                                                <a href="/Faculty/FIE.aspx"
+                                                                    title="Faculty of Industrial Engineering">
+                                                                    <i class="fa fa-angle-right"></i>
+                                                                    Industrial Engineering
+                                                                </a>
+                                                            </li>
+                                                        </ul>
+                                                        <ul class="col-sm-6 col-md-3 list-unstyled ">
+                                                            <li>
+                                                                <p>Information</p>
+                                                            </li>
+                                                            <li>
+                                                                <a href="http://lms.uettaxila.edu.pk/"
+                                                                    title="LMS Portal">
+                                                                    <i class="fa fa-angle-right"></i>
+                                                                    LMS Portal
+                                                                </a>
+                                                            </li>
+                                                            <li>
+                                                                <a href="/internationallinkages.aspx"
+                                                                    title="International Linkages">
+                                                                    <i class="fa fa-angle-right"></i>
+                                                                    International Linkages
+                                                                </a>
+                                                            </li>
+                                                            <li>
+                                                                <a href="https://dlsei.hec.gov.pk/"
+                                                                    title="Digital Learning & Skills Enrichment">
+                                                                    <i class="fa fa-angle-right"></i>
+                                                                    Digital Learning & Skills Enrichment
+                                                                </a>
+                                                            </li>
+                                                        </ul>
+                                                    </div>
+                                                </div>
+                                            </li>
+                                        </ul>
+                                    </li>
+                                    <li class="dropdown yamm-fw">
+                                        <a href="#" data-toggle="dropdown" class="dropdown-toggle"
+                                            title="Research">Research</a>
+                                        <ul class="dropdown-menu">
+                                            <li>
+                                                <div class="yamm-content">
+                                                    <div class="row">
+                                                        <ul class="col-sm-6 col-md-3 list-unstyled ">
+                                                            <li>
+                                                                <p>Research</p>
+                                                            </li>
+                                                            <li>
+                                                                <img src="../images/Menu/menuResearch.jpg"
+                                                                    alt="Research" class="img_left4">
+                                                                <br>
+                                                                <br>
+                                                                <br>
+                                                                <br>
+                                                                <br>
+                                                                <br>
+                                                            </li>
+                                                        </ul>
+                                                        <ul class="col-sm-6 col-md-3 list-unstyled ">
+                                                            <li>
+                                                                <p>Research Office</p>
+                                                            </li>
+                                                            <li>
+                                                                <a href="/ORIC.aspx" title="ORIC">
+                                                                    <i class="fa fa-angle-right"></i>
+                                                                    ORIC
+                                                                </a>
+                                                            </li>
+                                                            <li>
+                                                                <a href="/ASRTD.aspx" title="ASR & TD">
+                                                                    <i class="fa fa-angle-right"></i>
+                                                                    ASR & TD
+                                                                </a>
+                                                            </li>
+                                                            <li>
+                                                                <a href="http://tj.uettaxila.edu.pk/index.php/technical-journal"
+                                                                    title="Technical Journal">
+                                                                    <i class="fa fa-angle-right"></i>
+                                                                    Technical Journal
+                                                                </a>
+                                                            </li>
+                                                            <li>
+                                                                <a href="https://cpec-centre.pk" title="CoE-CPEC">
+                                                                    <i class="fa fa-angle-right"></i>
+                                                                    CoE-CPEC
+                                                                </a>
+                                                            </li>
+                                                        </ul>
+                                                        <ul class="col-sm-6 col-md-3 list-unstyled ">
+                                                            <li>
+                                                                <p>Research & Projects</p>
+                                                            </li>
+                                                            <li style="display: none;">
+                                                                <a href="http://publications.uettaxila.edu.pk/"
+                                                                    title="Research & Publications">
+                                                                    <i class="fa fa-angle-right"></i>
+                                                                    Research & Publications
+                                                                </a>
+                                                            </li>
+                                                            <li>
+                                                                <a href="#" title="Research Grants">
+                                                                    <i class="fa fa-angle-right"></i>
+                                                                    Research Grants
+                                                                </a>
+                                                            </li>
+                                                            <li>
+                                                                <a href="/PageContents/ASRTD/Faculty_Research_grants_finacial_year_14-15.doc"
+                                                                    title="Under Implementation">
+                                                                    <i class="fa fa-angle-right"></i>
+                                                                    Under Implementation
+                                                                </a>
+                                                            </li>
+                                                            <li>
+                                                                <a href="/PageContents/ASRTD/Faculty_Research_grants_finacial_year_15-16.doc"
+                                                                    title="Approved for Year 2015-16">
+                                                                    <i class="fa fa-angle-right"></i>
+                                                                    Approved for Year 2015-16
+                                                                </a>
+                                                            </li>
+                                                            <li>
+                                                                <a href="/PageContents/ASRTD/Factulty_Research_Proposal_Performa.doc"
+                                                                    title="Forms & Guidelines">
+                                                                    <i class="fa fa-angle-right"></i>
+                                                                    Forms & Guidelines
+                                                                </a>
+                                                            </li>
+                                                        </ul>
+                                                        <ul class="col-sm-6 col-md-3 list-unstyled ">
+                                                            <li>
+                                                                <p>HEC Databases</p>
+                                                            </li>
+                                                            <li>
+                                                                <a href="/HECDatabases.aspx" title="HEC Databases">
+                                                                    <i class="fa fa-angle-right"></i>
+                                                                    HEC Databases
+                                                                </a>
+                                                            </li>
+                                                        </ul>
+                                                    </div>
+                                                </div>
+                                            </li>
+                                        </ul>
+                                    </li>
+                                    <li class="dropdown yamm-fw">
+                                        <a href="#" data-toggle="dropdown" class="dropdown-toggle"
+                                            title="Students">Students</a>
+                                        <ul class="dropdown-menu">
+                                            <li>
+                                                <div class="yamm-content">
+                                                    <div class="row">
+                                                        <ul class="col-sm-6 col-md-3 list-unstyled ">
+                                                            <li>
+                                                                <p>At UET Taxila</p>
+                                                            </li>
+                                                            <li>
+                                                                <img src="../images/Menu/menuLifetUETT.jpg"
+                                                                    alt="Students" class="img_left4">
+                                                                <br>
+                                                                <br>
+                                                                <br>
+                                                                <br>
+                                                                <br>
+                                                                <br>
+                                                            </li>
+                                                        </ul>
+                                                        <ul class="col-sm-6 col-md-3 list-unstyled ">
+                                                            <li>
+                                                                <p>Students</p>
+                                                            </li>
+                                                            <li>
+                                                                <a href="/DuesSection.aspx"
+                                                                    title="Dues & Financial Aid Services">
+                                                                    <i class="fa fa-angle-right"></i>
+                                                                    Dues & Financial Aid Services
+                                                                </a>
+                                                            </li>
+                                                            <li>
+                                                                <a href="/ScholarshipsNotices.aspx"
+                                                                    title="Scholarships">
+                                                                    <i class="fa fa-angle-right"></i>
+                                                                    Scholarships
+                                                                </a>
+                                                            </li>
+                                                            <li>
+                                                                <a href="/DSA/index"
+                                                                    title="Directorate of Students Affairs">
+                                                                    <i class="fa fa-angle-right"></i>
+                                                                    Directorate of Students Affairs
+                                                                </a>
+                                                            </li>
+                                                            <li>
+                                                                <a href="/DSA/Societies" title="Societies">
+                                                                    <i class="fa fa-angle-right"></i>
+                                                                    Societies
+                                                                </a>
+                                                            </li>
+                                                            <li>
+                                                                <a href="/DSA/societydetails?societyId=7"
+                                                                    title="Rashid Cheema Health and Blood Donors Society">
+                                                                    <i class="fa fa-angle-right"></i>
+                                                                    Rashid Cheema Health and Blood Donors Society
+                                                                </a>
+                                                            </li>
+                                                            <li>
+                                                                <a href="/AcademicSchedule.aspx"
+                                                                    title="Academic Schedule Notification">
+                                                                    <i class="fa fa-angle-right"></i>
+                                                                    Academic Schedule Notification
+                                                                </a>
+                                                            </li>
+                                                            <li>
+                                                                <a href="/ds/students/default.asp"
+                                                                    title=">Students Reistrations">
+                                                                    <i class="fa fa-angle-right"></i>
+                                                                    Students Reistrations
+                                                                </a>
+                                                            </li>
+                                                            <li>
+                                                                <a href="/AcademicCalendar.aspx"
+                                                                    title="Academic Calendar">
+                                                                    <i class="fa fa-angle-right"></i>
+                                                                    Academic Calendar
+                                                                </a>
+                                                            </li>
+                                                        </ul>
+                                                        <ul class="col-sm-6 col-md-3 list-unstyled ">
+                                                            <li>
+                                                                <p>Main Events</p>
+                                                            </li>
+                                                            <li>
+                                                                <img src="images/newicon.gif"
+                                                                    style="float: left;margin-top: 2px;" title="New">
+                                                                <a href="Huawei-ICT-Competition-UET-Taxila-2025-26"
+                                                                    title="Huawei ICT Competition UET Taxila 2025-26">
+                                                                    <i class="fa fa-angle-right"></i>
+                                                                    Huawei ICT Competition UET Taxila 2025-26
+                                                                </a>
+                                                            </li>
+                                                            <li>
+                                                                <a href="/Events/Conference" title="Conferences">
+                                                                    <i class="fa fa-angle-right"></i>
+                                                                    Conferences
+                                                                </a>
+                                                            </li>
+                                                            <li>
+                                                                <a href="/Events/Workshop" title="Workshops">
+                                                                    <i class="fa fa-angle-right"></i>
+                                                                    Workshops
+                                                                </a>
+                                                            </li>
+                                                            <li>
+                                                                <a href="/Events/CEOtalk" title="CEO Talks">
+                                                                    <i class="fa fa-angle-right"></i>
+                                                                    CEO Talks
+                                                                </a>
+                                                            </li>
+                                                            <li>
+                                                                <a href="/Events/Convocation" title="Convocations">
+                                                                    <i class="fa fa-angle-right"></i>
+                                                                    Convocations
+                                                                </a>
+                                                            </li>
+                                                            <li>
+                                                                <a href="/Events/Seminar" title="Seminars">
+                                                                    <i class="fa fa-angle-right"></i>
+                                                                    Seminars
+                                                                </a>
+                                                            </li>
+                                                            <li>--------------------------------------</li>
+                                                            <li>
+                                                                <a href="/Events/All" title="All Events">
+                                                                    <i class="fa fa-angle-right"></i>
+                                                                    <strong>All Events</strong>
+                                                                </a>
+                                                            </li>
+                                                        </ul>
+                                                        <ul class="col-sm-6 col-md-3 list-unstyled ">
+                                                            <li>
+                                                                <p>On Campus Facilities</p>
+                                                            </li>
+                                                            <li>
+                                                                <a href="/Library.aspx" title="Library">
+                                                                    <i class="fa fa-angle-right"></i>
+                                                                    Library
+                                                                </a>
+                                                            </li>
+                                                            <li>
+                                                                <a href="/Cafeteria.aspx" title="Cafeterias">
+                                                                    <i class="fa fa-angle-right"></i>
+                                                                    Cafeterias
+                                                                </a>
+                                                            </li>
+                                                            <li>
+                                                                <a href="/Hostels.aspx" title="Hostels">
+                                                                    <i class="fa fa-angle-right"></i>
+                                                                    Hostels
+                                                                </a>
+                                                            </li>
+                                                            <li>
+                                                                <a href="/MedicalFacilities.aspx"
+                                                                    title="Medical Centre">
+                                                                    <i class="fa fa-angle-right"></i>
+                                                                    Medical Centre
+                                                                </a>
+                                                            </li>
+                                                            <li>
+                                                                <a href="/Transport.aspx" title="Transport">
+                                                                    <i class="fa fa-angle-right"></i>
+                                                                    Transport
+                                                                </a>
+                                                            </li>
+                                                            <li>
+                                                                <p>Activities</p>
+                                                            </li>
+                                                            <li>
+                                                                <a href="/Sports.aspx" title="Sports">
+                                                                    <i class="fa fa-angle-right"></i>
+                                                                    Sports
+                                                                </a>
+                                                            </li>
+                                                            <li>
+                                                                <a href="/LiteraryOlympaid2015.aspx"
+                                                                    title="Activities at UET">
+                                                                    <i class="fa fa-angle-right"></i>
+                                                                    Activities at UET
+                                                                </a>
+                                                            </li>
+                                                        </ul>
+                                                    </div>
+                                                </div>
+                                            </li>
+                                        </ul>
+                                    </li>
+                                    <li class="dropdown yamm-fw">
+                                        <a href="#" data-toggle="dropdown" class="dropdown-toggle"
+                                            title="Advertisements">Advertisements</a>
+                                        <ul class="dropdown-menu">
+                                            <li>
+                                                <div class="yamm-content">
+                                                    <div class="row">
+                                                        <ul class="col-sm-6 col-md-3 list-unstyled ">
+                                                            <li>
+                                                                <p>Advertisements</p>
+                                                            </li>
+                                                            <li>
+                                                                <img src="../images/Menu/menuAdvertisement.jpg"
+                                                                    alt="Advertisements" class="img_left4">
+                                                                <br>
+                                                                <br>
+                                                                <br>
+                                                                <br>
+                                                                <br>
+                                                                <br>
+                                                            </li>
+                                                        </ul>
+                                                        <ul class="col-sm-6 col-md-3 list-unstyled ">
+                                                            <li>
+                                                                <p>Posts Vacant</p>
+                                                            </li>
+                                                            <li>
+                                                                <a href="https://web.uettaxila.edu.pk/OR/postsVacant.asp"
+                                                                    title="Admin Positions">
+                                                                    <i class="fa fa-angle-right"></i>
+                                                                    Admin Positions
+                                                                </a>
+                                                            </li>
+                                                            <li>
+                                                                <a href="https://web.uettaxila.edu.pk/OR/postsVacant.asp"
+                                                                    title="Faculty Positions">
+                                                                    <i class="fa fa-angle-right"></i>
+                                                                    Faculty Positions
+                                                                </a>
+                                                            </li>
+                                                            <li>
+                                                                <a href="https://web.uettaxila.edu.pk/OR/postsVacant.asp"
+                                                                    title="Staff Required">
+                                                                    <i class="fa fa-angle-right"></i>
+                                                                    Staff Required
+                                                                </a>
+                                                            </li>
+                                                        </ul>
+                                                        <ul class="col-sm-6 col-md-3 list-unstyled ">
+                                                            <li>
+                                                                <p>Tenders</p>
+                                                            </li>
+                                                            <li>
+                                                                <a href="/Tenders" title="Central Purchase Committee">
+                                                                    <i class="fa fa-angle-right"></i>
+                                                                    Central Purchase Committee
+                                                                </a>
+                                                            </li>
+                                                        </ul>
+                                                        <ul class="col-sm-6 col-md-3 list-unstyled ">
+                                                            <li>
+                                                                <p>Tenders/Pre-Qualification</p>
+                                                            </li>
+                                                            <li>
+                                                                <a href="https://web.uettaxila.edu.pk/BWD/tenders.asp#tenders"
+                                                                    title="Building & Works">
+                                                                    <i class="fa fa-angle-right"></i>
+                                                                    Building & Works
+                                                                </a>
+                                                            </li>
+                                                        </ul>
+                                                    </div>
+                                                </div>
+                                            </li>
+                                        </ul>
+                                    </li>
+                                    <li class="dropdown yamm-fw">
+                                        <a href="#" data-toggle="dropdown" class="dropdown-toggle"
+                                            title="Projects">Projects</a>
+                                        <ul class="dropdown-menu">
+                                            <li>
+                                                <div class="yamm-content">
+                                                    <div class="row">
+                                                        <ul class="col-sm-6 col-md-3 list-unstyled ">
+                                                            <li>
+                                                                <p>Development Projects</p>
+                                                            </li>
+                                                            <li>
+                                                                <img src="../images/Menu/menuSubCampus.jpg"
+                                                                    alt="Projects" class="img_left4">
+                                                                <br>
+                                                                <br>
+                                                                <br>
+                                                                <br>
+                                                                <br>
+                                                                <br>
+                                                            </li>
+                                                        </ul>
+                                                        <ul class="col-sm-6 col-md-3 list-unstyled ">
+                                                            <li>
+                                                                <p style="font-size: 13px;">Strengthening and
+                                                                    UpGradation of UET Taxila and its Sub Campus</p>
+                                                            </li>
+                                                            <li>
+                                                                <a href="/SAUG.aspx" title="300-Boys Hostel">
+                                                                    <i class="fa fa-angle-right"></i>
+                                                                    300-Boys Hostel
+                                                                </a>
+                                                            </li>
+                                                            <li>
+                                                                <a href="/SAUG.aspx" title="Combined Academic Block">
+                                                                    <i class="fa fa-angle-right"></i>
+                                                                    Combined Academic Block
+                                                                </a>
+                                                            </li>
+                                                            <li>
+                                                                <a href="/SAUG.aspx"
+                                                                    title="Overhead/ Underground Water Tank">
+                                                                    <i class="fa fa-angle-right"></i>
+                                                                    Overhead/ Underground Water Tank
+                                                                </a>
+                                                            </li>
+                                                            <li>
+                                                                <a href="/SAUG.aspx" title="Sewerage & Disposal">
+                                                                    <i class="fa fa-angle-right"></i>
+                                                                    Sewerage & Disposal
+                                                                </a>
+                                                            </li>
+                                                        </ul>
+                                                        <ul class="col-sm-6 col-md-3 list-unstyled ">
+                                                            <li>
+                                                                <p style="font-size: 13px;">Provision of Basic
+                                                                    Infrastructure & Establishment of Telecom Engg.
+                                                                    Dept.</p>
+                                                            </li>
+                                                            <li>
+                                                                <a href="/PBET.aspx" title="About Project">
+                                                                    <i class="fa fa-angle-right"></i>
+                                                                    About Project
+                                                                </a>
+                                                            </li>
+                                                        </ul>
+                                                    </div>
+                                                </div>
+                                            </li>
+                                        </ul>
+                                    </li>
+                                    <li class="dropdown yamm-fw">
+                                        <a href="#" data-toggle="dropdown" class="dropdown-toggle"
+                                            title="Main Sites">Main Sites</a>
+                                        <ul class="dropdown-menu">
+                                            <li>
+                                                <div class="yamm-content">
+                                                    <div class="row">
+                                                        <ul class="col-sm-6 col-md-3 list-unstyled ">
+                                                            <li>
+                                                                <p>Main Sites</p>
+                                                            </li>
+                                                            <li>
+                                                                <img src="../images/Menu/menuAbout.jpg" alt="Main Sites"
+                                                                    class="img_left4">
+                                                                <br>
+                                                                <br>
+                                                                <br>
+                                                                <br>
+                                                                <br>
+                                                                <br>
+                                                            </li>
+                                                        </ul>
+                                                        <ul class="col-sm-6 col-md-3 list-unstyled ">
+                                                            <li>
+                                                                <p>Sub-Campuses</p>
+                                                            </li>
+                                                            <li>
+                                                                <a href="#" title="Sub-Campus PD Khan">
+                                                                    <i class="fa fa-angle-right"></i>
+                                                                    Sub-Campus PD Khan
+                                                                </a>
+                                                            </li>
+                                                        </ul>
+                                                        <ul class="col-sm-6 col-md-3 list-unstyled ">
+                                                            <li>
+                                                                <p>Main Sites</p>
+                                                            </li>
+                                                            <li>
+                                                                <a href="http://e-filing.uettaxila.edu.pk/"
+                                                                    title="File Tracking System">
+                                                                    <i class="fa fa-angle-right"></i>
+                                                                    File Tracking System
+                                                                </a>
+                                                            </li>
+                                                            <li>
+                                                                <a href="https://web.uettaxila.edu.pk/OR/index.asp?pageLink=link_A#a"
+                                                                    title="Registrar Office">
+                                                                    <i class="fa fa-angle-right"></i>
+                                                                    Registrar Office
+                                                                </a>
+                                                            </li>
+                                                            <li>
+                                                                <a href="http://tj.uettaxila.edu.pk/index.php/technical-journal"
+                                                                    title=">Technical Journal">
+                                                                    <i class="fa fa-angle-right"></i>
+                                                                    Technical Journal
+                                                                </a>
+                                                            </li>
+                                                            <li>
+                                                                <a href="https://web.uettaxila.edu.pk/qec/aboutQEC.htm"
+                                                                    title="Quality Enhancement Cell">
+                                                                    <i class="fa fa-angle-right"></i>
+                                                                    Quality Enhancement Cell
+                                                                </a>
+                                                            </li>
+                                                            <li>
+                                                                <a href="https://web.uettaxila.edu.pk/BWD/index.asp"
+                                                                    title="Building and Works">
+                                                                    <i class="fa fa-angle-right"></i>
+                                                                    Building and Works
+                                                                </a>
+                                                            </li>
+                                                            <li>
+                                                                <a href="https://web.uettaxila.edu.pk/PDD/index.asp"
+                                                                    title="Planning & Development">
+                                                                    <i class="fa fa-angle-right"></i>
+                                                                    Planning & Development
+                                                                </a>
+                                                            </li>
+                                                        </ul>
+                                                        <ul class="col-sm-6 col-md-3 list-unstyled ">
+                                                            <li>
+                                                                <p>Main Sites</p>
+                                                            </li>
+                                                            <li>
+                                                                <a href="https://web.uettaxila.edu.pk/Alumni/Index"
+                                                                    title="Alumni UET Taxila">
+                                                                    <i class="fa fa-angle-right"></i>
+                                                                    Alumni UET Taxila
+                                                                </a>
+                                                            </li>
+                                                            <li>
+                                                                <a href="https://web.uettaxila.edu.pk/ieee/index.html"
+                                                                    title="IEEE Student Branch">
+                                                                    <i class="fa fa-angle-right"></i>
+                                                                    IEEE Student Branch
+                                                                </a>
+                                                            </li>
+                                                            <li>
+                                                                <a href="http://uettaxila.rozee.pk/"
+                                                                    title="Career Development">
+                                                                    <i class="fa fa-angle-right"></i>
+                                                                    Career Development
+                                                                </a>
+                                                            </li>
+                                                            <li>
+                                                                <a href="/CenterSocialEntrepreneurship.aspx"
+                                                                    title="Center for Social Entrepreneurship">
+                                                                    <i class="fa fa-angle-right"></i>
+                                                                    Center for Social Entrepreneurship
+                                                                </a>
+                                                            </li>
+                                                        </ul>
+                                                    </div>
+                                                </div>
+                                            </li>
+                                        </ul>
+                                    </li>
+                                    <li class="dropdown yamm-fw">
+                                        <a href="#" data-toggle="dropdown" class="dropdown-toggle"
+                                            title="Examinations">Examinations</a>
+                                        <ul class="dropdown-menu">
+                                            <li>
+                                                <div class="yamm-content">
+                                                    <div class="row">
+                                                        <ul class="col-sm-6 col-md-3 list-unstyled ">
+                                                            <li>
+                                                                <p>Examinations</p>
+                                                            </li>
+                                                            <li>
+                                                                <img src="../images/Menu/menuExamination.jpg"
+                                                                    alt="Examinations" class="img_left4">
+                                                                <br>
+                                                                <br>
+                                                                <br>
+                                                                <br>
+                                                                <br>
+                                                                <br>
+                                                            </li>
+                                                        </ul>
+                                                        <ul class="col-sm-6 col-md-3 list-unstyled ">
+                                                            <li>
+                                                                <p>Main</p>
+                                                            </li>
+                                                            <li>
+                                                                <a href="/Examinations.aspx" title="Introduction">
+                                                                    <i class="fa fa-angle-right"></i>
+                                                                    Introduction
+                                                                </a>
+                                                            </li>
+                                                            <li>
+                                                                <a href="/ControllerExamOffice.aspx"
+                                                                    title="Controller of Examinations">
+                                                                    <i class="fa fa-angle-right"></i>
+                                                                    Controller of Examinations
+                                                                </a>
+                                                            </li>
+                                                            <li>
+                                                                <a href="/AcademicSchedule.aspx"
+                                                                    title="Academic Schedule">
+                                                                    <i class="fa fa-angle-right"></i>
+                                                                    Academic Schedule
+                                                                </a>
+                                                            </li>
+                                                            <li>
+                                                                <a href="/Events/Convocation.aspx" title="Convocations">
+                                                                    <i class="fa fa-angle-right"></i>
+                                                                    Convocations
+                                                                </a>
+                                                            </li>
+                                                            <li style="display: none">
+                                                                <a href="https://web.uettaxila.edu.pk/ExaminationsNews.asp"
+                                                                    title="News">
+                                                                    <i class="fa fa-angle-right"></i>
+                                                                    News
+                                                                </a>
+                                                            </li>
+                                                            <li>
+                                                                <a href="/DownloadExaminationForms"
+                                                                    title="Downloads (Forms/Formats)">
+                                                                    <i class="fa fa-angle-right"></i>
+                                                                    Downloads (Forms/Formats)
+                                                                </a>
+                                                            </li>
+                                                        </ul>
+                                                        <ul class="col-sm-6 col-md-3 list-unstyled ">
+                                                            <li>
+                                                                <p>Date Sheets</p>
+                                                            </li>
+                                                            <li>
+                                                                <a href="/Examinations/Results"
+                                                                    title=">Date Sheet BSc Engineering">
+                                                                    <i class="fa fa-angle-right"></i>
+                                                                    Date Sheet BSc Engineering
+                                                                </a>
+                                                            </li>
+                                                            <li>
+                                                                <a href="/Examinations/Results"
+                                                                    title="Date Sheet MSc/MS/PhD">
+                                                                    <i class="fa fa-angle-right"></i>
+                                                                    Date Sheet MSc/MS/PhD
+                                                                </a>
+                                                            </li>
+                                                            <li>
+                                                                <a href="/ExamsFAQ.aspx"
+                                                                    style="font-size: 1.1em; font-weight: bold;"
+                                                                    title="Exams FAQs">
+                                                                    <i class="fa fa-angle-right"></i>
+                                                                    Exams FAQs
+                                                                </a>
+                                                            </li>
+                                                        </ul>
+                                                    </div>
+                                                </div>
+                                            </li>
+                                        </ul>
+                                    </li>
+                                    <li class="dropdown yamm-fw">
+                                        <a href="#" data-toggle="dropdown" class="dropdown-toggle"
+                                            title="Contact">Contact</a>
+                                        <ul class="dropdown-menu">
+                                            <li>
+                                                <div class="yamm-content">
+                                                    <div class="row">
+                                                        <ul class="col-sm-6 col-md-3 list-unstyled ">
+                                                            <li>
+                                                                <p>Contact Information</p>
+                                                            </li>
+                                                            <li>
+                                                                <img src="../images/Menu/menuContact.jpg" alt="Contact"
+                                                                    class="img_left4">
+                                                                <br>
+                                                                <br>
+                                                                <br>
+                                                                <br>
+                                                                <br>
+                                                                <br>
+                                                            </li>
+                                                        </ul>
+                                                        <ul class="col-sm-6 col-md-3 list-unstyled ">
+                                                            <li>
+                                                                <p>Directory</p>
+                                                            </li>
+                                                            <li>
+                                                                <a href="/TelephoneDirectory.aspx"
+                                                                    title="Telephone Directory">
+                                                                    <i class="fa fa-angle-right"></i>
+                                                                    Telephone Directory
+                                                                </a>
+                                                            </li>
+                                                        </ul>
+                                                        <ul class="col-sm-6 col-md-3 list-unstyled ">
+                                                            <li>
+                                                                <p>Map</p>
+                                                            </li>
+                                                            <li>
+                                                                <a href="/ContactUs.aspx" title="Google Map">
+                                                                    <i class="fa fa-angle-right"></i>
+                                                                    Google Map
+                                                                </a>
+                                                            </li>
+                                                        </ul>
+                                                    </div>
+                                                </div>
+                                            </li>
+                                        </ul>
+                                    </li>
+                                    <li class="dropdown yamm-fw">
+                                        <a href="/RTI">RTI</a>
+                                    </li>
+                                    <li class="dropdown yamm-fw">
+                                        <a href="/Home/Downloads">Downloads</a>
+                                    </li>
+                                    <li class="dropdown yamm-fw" style="display: none">
+                                        <a href="#" data-toggle="dropdown" class="dropdown-toggle"
+                                            title="Convocation">Convocation</a>
+                                        <ul class="dropdown-menu">
+                                            <li>
+                                                <div class="yamm-content">
+                                                    <div class="row">
+                                                        <ul class="col-sm-6 col-md-3 list-unstyled ">
+                                                            <li>
+                                                                <p>Convocations</p>
+                                                            </li>
+                                                            <li>
+                                                                <img src="../images/Menu/menuConvocation.jpg"
+                                                                    alt="Convocation" class="img_left4">
+                                                                <br>
+                                                                <br>
+                                                                <br>
+                                                                <br>
+                                                                <br>
+                                                                <br>
+                                                            </li>
+                                                        </ul>
+                                                        <ul class="col-sm-6 col-md-3 list-unstyled ">
+                                                            <li>
+                                                                <p>Events</p>
+                                                            </li>
+                                                            <li>
+                                                                <a href="/21stConvocation2024"
+                                                                    title="21st Convocation 2024">
+                                                                    <i class="fa fa-angle-right"></i>
+                                                                    21st Convocation 2024
+                                                                </a>
+                                                            </li>
+                                                            <li>
+                                                                <a href="/Events/Convocation"
+                                                                    title="Previous Convocations">
+                                                                    <i class="fa fa-angle-right"></i>
+                                                                    Previous Convocations
+                                                                </a>
+                                                            </li>
+                                                        </ul>
+                                                    </div>
+                                                </div>
+                                            </li>
+                                        </ul>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <img src="images/newicon.gif" style="float: left;margin-top: 2px; display: none" title="New">
+    </header>
+
+    <style type="text/css">
+        .fancytable {
+            padding: 10px;
+            width: 100%;
+        }
+
+        .fancytable th {
+            background-color: green !important;
+            color: white !important;
+            font-weight: bold !important;
+            padding: 20px !important;
+        }
+
+        .fancytable td {
+            padding: 20px !important;
+        }
+
+        .fancytable td a,
+        .fancytable td a:link {
+            color: green;
+            font-weight: bold;
+        }
+    </style>
+
+    <div class="content_fullwidth">
+        <div class="container">
+
+            <div class="page_title2">
+                <div class="container">
+                    <h3 id="EventType">Convocation</h3>
+                </div>
+            </div>
+
+            <br />
+
+            <div class="features_sec42 two">
+                <div class="container">
+
+                    <div class="col-sm-12" data-anim-type="fadeInUp">
+                        <table class="table table-striped fancytable" style="border-collapse: collapse;">
+
+                            <thead>
+                                <tr>
+                                    <th>Event</th>
+                                    <th>Date</th>
+                                </tr>
+                            </thead>
+
+                            <tbody>
+                                <tr>
+                                    <td class="col-sm-10">
+                                        <a href="../EventDetails/22nd-Convocation-2025">
+                                            22nd Convocation 2025
+                                        </a>
+                                    </td>
+                                    <td class="col-sm-2">
+                                        <span style="font-weight: bold">01-12-2025</span>
+                                    </td>
+                                </tr>
+
+                                <tr>
+                                    <td>
+                                        <a href="../EventDetails/21st-Convocation-2024">
+                                            21st Convocation 2024
+                                        </a>
+                                    </td>
+                                    <td><span style="font-weight: bold">06-01-2024</span></td>
+                                </tr>
+
+                                <tr>
+                                    <td>
+                                        <a href="../EventDetails/20th-Convocation-2023">
+                                            20th Convocation 2023
+                                        </a>
+                                    </td>
+                                    <td><span style="font-weight: bold">23-02-2023</span></td>
+                                </tr>
+
+                                <tr>
+                                    <td>
+                                        <a href="../EventDetails/19th-Convocation-2022">
+                                            19th Convocation 2022
+                                        </a>
+                                    </td>
+                                    <td><span style="font-weight: bold">06-01-2022</span></td>
+                                </tr>
+
+                                <tr>
+                                    <td>
+                                        <a href="../EventDetails/18th-Convocation-2020">
+                                            18th Convocation 2020
+                                        </a>
+                                    </td>
+                                    <td><span style="font-weight: bold">24-02-2020</span></td>
+                                </tr>
+
+                                <tr>
+                                    <td>
+                                        <a href="../EventDetails/17th-Convocation-2017">
+                                            17th Convocation 2017
+                                        </a>
+                                    </td>
+                                    <td><span style="font-weight: bold">03-11-2017</span></td>
+                                </tr>
+
+                                <tr>
+                                    <td>
+                                        <a href="../EventDetails/16th-Convocation-2016">
+                                            16th Convocation 2016
+                                        </a>
+                                    </td>
+                                    <td><span style="font-weight: bold">10-12-2016</span></td>
+                                </tr>
+
+                                <tr>
+                                    <td>
+                                        <a href="../EventDetails/15th-Convocation-2016">
+                                            15th Convocation 2016
+                                        </a>
+                                    </td>
+                                    <td><span style="font-weight: bold">04-03-2016</span></td>
+                                </tr>
+
+                                <tr>
+                                    <td>
+                                        <a href="../EventDetails/14th-Convocation-2015">
+                                            14th Convocation 2015
+                                        </a>
+                                    </td>
+                                    <td><span style="font-weight: bold">08-12-2015</span></td>
+                                </tr>
+
+                                <tr>
+                                    <td>
+                                        <a href="../EventDetails/13th-Convocation-2013">
+                                            13th Convocation 2013
+                                        </a>
+                                    </td>
+                                    <td><span style="font-weight: bold">10-12-2013</span></td>
+                                </tr>
+
+                                <tr>
+                                    <td>
+                                        <a href="../EventDetails/12th-Convocation-2013">
+                                            12th Convocation 2013
+                                        </a>
+                                    </td>
+                                    <td><span style="font-weight: bold">02-02-2013</span></td>
+                                </tr>
+
+                                <tr>
+                                    <td>
+                                        <a href="../EventDetails/11th-Convocation-2012">
+                                            11th Convocation 2012
+                                        </a>
+                                    </td>
+                                    <td><span style="font-weight: bold">10-12-2012</span></td>
+                                </tr>
+
+                                <tr>
+                                    <td>
+                                        <a href="../EventDetails/10th-Convocation-2011">
+                                            10th Convocation 2011
+                                        </a>
+                                    </td>
+                                    <td><span style="font-weight: bold">11-10-2011</span></td>
+                                </tr>
+
+                                <tr>
+                                    <td>
+                                        <a href="../EventDetails/9th-Convocation-2011">
+                                            9th Convocation 2011
+                                        </a>
+                                    </td>
+                                    <td><span style="font-weight: bold">18-04-2011</span></td>
+                                </tr>
+
+                                <!-- 8th Convocation -->
+                                <tr>
+                                    <td>
+                                        <a href="../EventDetails/8th-Convocation">
+                                            8th Convocation
+                                        </a>
+                                    </td>
+                                    <td><span style="font-weight: bold">Date</span></td>
+                                </tr>
+
+                                <!-- 7th Convocation -->
+                                <tr>
+                                    <td>
+                                        <a href="../EventDetails/7th-Convocation">
+                                            7th Convocation
+                                        </a>
+                                    </td>
+                                    <td><span style="font-weight: bold">Date</span></td>
+                                </tr>
+
+                                <!-- 6th Convocation -->
+                                <tr>
+                                    <td>
+                                        <a href="../EventDetails/6th-Convocation">
+                                            6th Convocation
+                                        </a>
+                                    </td>
+                                    <td><span style="font-weight: bold">Date</span></td>
+                                </tr>
+
+                                <!-- 5th Convocation -->
+                                <tr>
+                                    <td>
+                                        <a href="../EventDetails/5th-Convocation">
+                                            5th Convocation
+                                        </a>
+                                    </td>
+                                    <td><span style="font-weight: bold">Date</span></td>
+                                </tr>
+
+                                <!-- 4th Convocation -->
+                                <tr>
+                                    <td>
+                                        <a href="../EventDetails/4th-Convocation">
+                                            4th Convocation
+                                        </a>
+                                    </td>
+                                    <td><span style="font-weight: bold">Date</span></td>
+                                </tr>
+
+                                <!-- 3rd Convocation -->
+                                <tr>
+                                    <td>
+                                        <a href="../EventDetails/3rd-Convocation">
+                                            3rd Convocation
+                                        </a>
+                                    </td>
+                                    <td><span style="font-weight: bold">Date</span></td>
+                                </tr>
+
+                                <!-- 2nd Convocation -->
+                                <tr>
+                                    <td>
+                                        <a href="../EventDetails/2nd-Convocation">
+                                            2nd Convocation
+                                        </a>
+                                    </td>
+                                    <td><span style="font-weight: bold">Date</span></td>
+                                </tr>
+
+                                <!-- 1st Convocation -->
+                                <tr>
+                                    <td>
+                                        <a href="../EventDetails/1st-Convocation">
+                                            1st Convocation
+                                        </a>
+                                    </td>
+                                    <td><span style="font-weight: bold">Date</span></td>
+                                </tr>
+
+                            </tbody>
+                        </table>
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="clearfix divider_dashed2"></div>
+
+        </div>
+    </div>
+
+    <!-- Footer -->
+
+    <style>
+        .uetfooter {
+            background: #0b1f3a !important;
+            color: #ffffff;
+            padding: 20px 0 10px;
+            margin-top: 25px;
+            width: 100%;
+            display: block;
+            clear: both;
+        }
+
+        .uetfooter h3 {
+            color: #ffffff !important;
+        }
+
+        .uetfooter address {
+            color: rgba(255, 255, 255, 0.82);
+        }
+
+        .uetfooter a {
+            color: rgba(255, 255, 255, 0.82);
+        }
+
+        .uetfooter a:hover {
+            color: #d4af37;
+        }
+
+        .uetfooter .footer-copyright {
+            border-top: 1px solid rgba(255, 255, 255, 0.16);
+            margin-top: 15px;
+            padding-top: 12px;
+        }
+    </style>
+
+    <div class="uetfooter">
+
+        <div class="container">
+            <div class="row">
+
+                <!-- Contact Us -->
+                <div class="col-lg-3 col-md-3 col-sm-6 col-xs-12 footer-contact-column">
+                    <h3>Contact Us</h3>
+
+                    <address>
+                        Deputy Director (Alumni)<br />
+                        Email:
+                        <a href="../cdn-cgi/l/email-protection" class="__cf_email__"
+                            data-cfemail="7b1a170e1615123b0e1e0f0f1a0312171a551e1f0e550b10">
+                            [email protected]
+                        </a><br />
+                        Phone: +92-51-9047-444
+                    </address>
+                </div>
+
+                <!-- Quick Links -->
+                <div class="col-lg-3 col-md-3 col-sm-6 col-xs-12 footerlinkitems compact-footer-column">
+                    <h3>Quick Links</h3>
+
+                    <ul>
+                        <li>
+                            <a href="https://web.uettaxila.edu.pk/Events/Convocation" target="_blank"
+                                rel="noopener noreferrer">
+                                Convocations
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="../Examinations.html">
+                                Examinations
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="../PostVacancy.html">
+                                Posts Vacant
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- External Links -->
+                <div class="col-lg-3 col-md-3 col-sm-6 col-xs-12 footerlinkitems compact-footer-column">
+                    <h3>External Links</h3>
+
+                    <ul>
+                        <li>
+                            <a href="https://hec.gov.pk/english/Pages/Home.aspx" target="_blank"
+                                rel="noopener noreferrer">
+                                HEC
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="https://www.pec.org.pk/" target="_blank" rel="noopener noreferrer">
+                                PEC
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="https://www.peef.org.pk/" target="_blank" rel="noopener noreferrer">
+                                PEEF
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Social Media -->
+                <div class="col-lg-3 col-md-3 col-sm-6 col-xs-12 footer-social-column">
+                    <h3>Connect with Us</h3>
+
+                    <ul class="socialiconsmain">
+
+                        <li style="background-color:#3b5999;">
+                            <a href="https://www.facebook.com/profile.php?id=61554737883281" target="_blank"
+                                rel="noopener noreferrer" aria-label="Facebook">
+                                <i class="fa fa-facebook"></i>
+                            </a>
+                        </li>
+
+                        <li style="background-color:#0a66c2;">
+                            <a href="https://www.linkedin.com/company/uettaxilaofficial/" target="_blank"
+                                rel="noopener noreferrer" aria-label="LinkedIn">
+                                <i class="fa fa-linkedin"></i>
+                            </a>
+                        </li>
+
+                        <li style="background-color:#517fa4;">
+                            <a href="https://www.instagram.com/uettaxilaofficial" target="_blank"
+                                rel="noopener noreferrer" aria-label="Instagram">
+                                <i class="fa fa-instagram"></i>
+                            </a>
+                        </li>
+
+                        <li style="background-color:#000;">
+                            <a href="https://x.com/uettofficial" target="_blank" rel="noopener noreferrer"
+                                aria-label="X">
+                                <i class="fa fa-twitter"></i>
+                            </a>
+                        </li>
+
+                    </ul>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- Copyright -->
+        <div class="container">
+            <div class="row center footer-copyright">
+                &copy; 2026 University of Engineering and Technology, Taxila.
+            </div>
+        </div>
+
+    </div>
+
+    <!-- end footer -->
+
+    <a href="#" class="scrollup">Scroll</a>
+
+    <!-- end scroll to top of the page -->
+    <script src="../cdn-cgi/scripts/7d0fa10a/cloudflare-static/rocket-loader.min.js"
+        data-cf-settings="b746fba4b7e7088f5dfe2d66-|49" defer></script>
+    <script>
+        (function () {
+            function c() {
+                var b = a.contentDocument || (a.contentWindow && a.contentWindow.document);
+                if (b) {
+                    var d = b.createElement('script');
+                    d.innerHTML = "window.__CF$cv$params={r:'a4df25e7df14a703',t:'MTc5MjU3NDAyNA=='};var a=document.createElement('script');a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";
+                    b.getElementsByTagName('head')[0].appendChild(d)
+                }
+            }
+            if (document.body) {
+                var a = document.createElement('iframe');
+                a.height = 1;
+                a.width = 1;
+                a.style.position = 'absolute';
+                a.style.top = 0;
+                a.style.left = 0;
+                a.style.border = 'none';
+                a.style.visibility = 'hidden';
+                document.body.appendChild(a);
+                if ('loading' !== document.readyState)
+                    c();
+                else if (window.addEventListener)
+                    document.addEventListener('DOMContentLoaded', c);
+                else {
+                    var e = document.onreadystatechange || function () { }
+                        ;
+                    document.onreadystatechange = function (b) {
+                        e(b);
+                        'loading' !== document.readyState && (document.onreadystatechange = e,
+                            c())
+                    }
+                }
+            }
+        }
+        )();
+    </script>
+    <script type="module"
+        src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092"
+        integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw=="
+        data-cf-beacon='{"version":"2024.11.0","token":"d8564f6d5b4e410eb202d13f98326329","r":1,"spa":2}'
+        crossorigin="anonymous"></script>
+</body>
+
+</html>

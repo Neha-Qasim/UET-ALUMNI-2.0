@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # UET Taxila Alumni Association – MERN version
 
 Modules converted: **Home, About, Events, Event Details, FAQs, Footer** (plus the small shared Header they need).
@@ -54,3 +55,6 @@ tools/                 one-time Python helpers used to extract content/CSS (not 
 | GET / PUT | /api/settings | header + footer content |
 
 The write routes (POST/PUT/DELETE) have no login, because you asked for no complicated authentication.
+=======
+# UET-ALUMNI-2.0 Version 2
+>>>>>>> 15750154fdc0089cb0d1f7704be9097ec48a872a

@@ -15,23 +15,32 @@ export function useStylesheets(hrefs) {
   }, []);
 }
 
-// Adds the text of a CSS file that lives in src/styles (imported with "?inline")
-// as a <style> tag while the page is open, and removes it when the page closes.
-// Needed because Examinations.css / PostVacancy.css contain global rules (body, *, .uetheader ...)
-// that must NOT affect the other pages.
+// Injects page CSS as a <style> tag and KEEPS it last in <head>
+// so other CSS cannot overwrite the Examinations layout.
 export function useInlineStyles(cssText) {
   useEffect(() => {
     const el = document.createElement("style");
     el.setAttribute("data-page-style", "");
     el.textContent = cssText;
     document.head.appendChild(el);
-    return () => el.remove();
+
+    const keepLast = () => {
+      if (el.parentNode === document.head) {
+        document.head.appendChild(el);
+      }
+    };
+    const intervalId = setInterval(keepLast, 150);
+    const timeoutId = setTimeout(() => clearInterval(intervalId), 4000);
+
+    return () => {
+      clearInterval(intervalId);
+      clearTimeout(timeoutId);
+      el.remove();
+    };
   }, [cssText]);
 }
 
-// Turns OFF the global stylesheets from index.html (alumni.css, bootstrap 3.4 ...) while a
-// full-page design (Examinations / PostVacancy) is open, then turns them back ON when it closes.
-// index.html itself is not edited.
+// Turns OFF alumni/bootstrap CSS while Examinations / PostVacancy is open.
 export function useDisabledStylesheets(parts) {
   useEffect(() => {
     const links = [...document.querySelectorAll('link[rel="stylesheet"]')].filter((l) =>
@@ -43,7 +52,8 @@ export function useDisabledStylesheets(parts) {
   }, []);
 }
 
-// Replaces the <title> each original HTML page had
 export function useDocumentTitle(title) {
-  useEffect(() => { document.title = title; }, [title]);
+  useEffect(() => {
+    document.title = title;
+  }, [title]);
 }

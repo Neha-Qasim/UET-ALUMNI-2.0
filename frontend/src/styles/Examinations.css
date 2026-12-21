@@ -161,3 +161,77 @@ a { transition: color 0.2s ease, background-color 0.2s ease; }
   .exam-page .navbar-collapse { display: none; }
   .exam-page .navbar-collapse.in { display: block; }
 }
+/* ===== FORCE 2-COLUMN LAYOUT (Vision/Mission left, Values/Notice right) ===== */
+.exam-page .content_fullwidth {
+  padding: 32px 0 45px !important;
+  background: var(--exam-light-cream) !important;
+  width: 100% !important;
+  float: none !important;
+  clear: both !important;
+}
+
+.exam-page .exam-page-container {
+  width: 100% !important;
+  max-width: 1170px !important;
+  padding: 0 15px !important;
+  margin: 0 auto !important;
+  float: none !important;
+  clear: both !important;
+  box-sizing: border-box !important;
+}
+
+.exam-page .exam-layout {
+  display: grid !important;
+  grid-template-columns: minmax(0, 2fr) minmax(250px, 0.95fr) !important;
+  gap: 24px !important;
+  align-items: start !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  float: none !important;
+  clear: both !important;
+  box-sizing: border-box !important;
+}
+
+.exam-page .exam-main-cards,
+.exam-page .exam-sidebar {
+  display: grid !important;
+  gap: 20px !important;
+  min-width: 0 !important;
+  width: auto !important;
+  max-width: 100% !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  float: none !important;
+  position: relative !important;
+  left: auto !important;
+  right: auto !important;
+  box-sizing: border-box !important;
+}
+
+.exam-page .exam-card,
+.exam-page .exam-values,
+.exam-page .exam-notice {
+  float: none !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  box-sizing: border-box !important;
+  position: relative !important;
+  left: auto !important;
+  right: auto !important;
+}
+
+@media (max-width: 991px) {
+  .exam-page .exam-layout {
+    grid-template-columns: minmax(0, 1.6fr) minmax(230px, 1fr) !important;
+    gap: 18px !important;
+  }
+}
+
+@media (max-width: 767px) {
+  .exam-page .exam-layout {
+    grid-template-columns: 1fr !important;
+    gap: 18px !important;
+  }
+}

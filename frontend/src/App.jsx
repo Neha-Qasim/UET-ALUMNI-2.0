@@ -22,17 +22,20 @@ function App() {
 
         <Route path="/" element={<HomePage />} />
         <Route path="/about" element={<AboutPage />} />
-
         <Route path="/events" element={<EventsPage />} />
         <Route path="/events/:slug" element={<EventDetailsPage />} />
-
         <Route path="/faqs" element={<FAQsPage />} />
-        {/* Pages of the other team members will be added here */}
-        <<Route path="/executive-committee" element={<ExecutiveCommittee />} />
-<Route path="/success-stories" element={<S />} />
-<Route path="/generous-contributions" element={<GenerousContributions />} />
-<Route path="/contact-us" element={<ContactUs />} />
-<Route path="/alumni-association-elections-2026" element={<Alumni-Association-Elections-2026/>} />
+
+        <Route path="/executive-committee" element={<ExecutiveCommittee />} />
+        <Route path="/success-stories" element={<SuccessStories />} />
+        <Route path="/generous-contributions" element={<GenerousContributions />} />
+        <Route path="/contact-us" element={<ContactUs />} />
+
+        <Route path="/alumni-association-elections-2026" element={<Alumni_Association_Elections_2026 />} />
+
+        <Route path="/examinations" element={<Examinations />} />
+        <Route path="/post-vacancy" element={<PostVacancy />} />
+
       </Route>
     </Routes>
   );

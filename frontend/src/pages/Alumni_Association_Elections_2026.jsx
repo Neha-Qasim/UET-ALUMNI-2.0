@@ -1,5 +1,5 @@
 import { useDocumentTitle } from "../hooks.js";
-import "../styles/Alumni-Association-Elections-2026.css";
+import "../styles/Alumni_Association_Elections_2026.css";
 import { ELECTION_DOCS } from "../data/site.js";
 
 export default function Elections() {

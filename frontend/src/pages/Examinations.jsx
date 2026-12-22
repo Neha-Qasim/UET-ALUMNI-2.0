@@ -6,13 +6,8 @@ import { getData, getCached } from "../api.js";
 
 // Same stylesheets, same order as the original Examinations.html
 const EXAM_CSS = [
-  "https://fonts.googleapis.com/css?family=Raleway:400,600,700&display=swap", // font used by this page (not in index.html)
-  "/cssuetauto/reset.css", "/cssuetauto/style.css", "/cssuetauto/uetautomated.css",
-  "/cssuetauto/font-awesome/css/font-awesome.min.css", "/cssuetauto/responsive-leyouts.css",
-  "/cssuetauto/mainmenu/stickytwo.css", "/cssuetauto/mainmenu/bootstrap.min.css",
-  "/cssuetauto/mainmenu/demo.css", "/cssuetauto/mainmenu/menu.css",
-  "/cssuetauto/slidepanel/slidepanel.css", "/cssuetauto/carousel/flexslider.css",
-  "/cssuetauto/carousel/skin.css", "/cssuetauto/lightbox/jquery.fancybox.css",
+  "https://fonts.googleapis.com/css?family=Raleway:400,600,700&display=swap",
+  "/cssuetauto/font-awesome/css/font-awesome.min.css",
 ];
 
 // index.html loads these for the alumni pages; this page has its own design, so they are switched off here

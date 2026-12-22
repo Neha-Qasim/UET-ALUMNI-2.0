@@ -11,7 +11,7 @@ import ExecutiveCommittee from './pages/ExecutiveCommittee.jsx';
 import SuccessStories from './pages/SuccessStories.jsx';
 import GenerousContributions from './pages/GenerousContributions.jsx';
 import ContactUs from './pages/ContactUs.jsx';
-import Elections from './pages/Alumni-Association-Elections-2026.jsx';
+import Alumni_Association_Elections_2026 from './pages/Alumni_Association_Elections_2026.jsx';
 import Examinations from './pages/Examinations.jsx';
 import PostVacancy from './pages/PostVacancy.jsx';
 
@@ -27,16 +27,12 @@ function App() {
         <Route path="/events/:slug" element={<EventDetailsPage />} />
 
         <Route path="/faqs" element={<FAQsPage />} />
-        <Route path="/executive-committee" element={<ExecutiveCommittee />} />
-        <Route path="/success-stories" element={<SuccessStories />} />
-        <Route path="/generous-contributions" element={<GenerousContributions />} />
-        <Route path="/contact-us" element={<ContactUs />} />
-
-        <Route path="/alumni-association-elections-2026" element={<Elections />} />
-
-        <Route path="/examinations" element={<Examinations />} />
-        <Route path="/post-vacancy" element={<PostVacancy />} />
-
+        {/* Pages of the other team members will be added here */}
+        <<Route path="/executive-committee" element={<ExecutiveCommittee />} />
+<Route path="/success-stories" element={<S />} />
+<Route path="/generous-contributions" element={<GenerousContributions />} />
+<Route path="/contact-us" element={<ContactUs />} />
+<Route path="/alumni-association-elections-2026" element={<Alumni-Association-Elections-2026/>} />
       </Route>
     </Routes>
   );
